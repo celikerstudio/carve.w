@@ -82,23 +82,27 @@ tips:
       title: "Not al"
       body: "Ağırlık, set ve tekrar. Ancak geçen sefer ne kaldırdığını biliyorsan zorlaştırabilirsin."
     film:
-      reviewed: "a3e6d34cf8c993ec"
       v: 2
+      reviewed: "4d5cdfb97397e0e6"
       nr: 13
-      vorm: kort
-      categorie: training
-      haak: { en: "What did you lift *last time?*", nl: "Wat tilde je *vorige keer?*", de: "Was hast du *letztes Mal* gehoben?", es: "¿Qué levantaste *la última vez?*", fr: "Qu'as-tu soulevé *la dernière fois ?*", pt: "O que levantaste *da última vez?*", tr: "*Geçen sefer* ne kaldırdın?" }
-      dacht: { en: "just remember it", nl: "het gewoon onthouden", de: "es dir merken", es: "acordarte de memoria", fr: "t'en souvenir", pt: "lembrar de cabeça", tr: "aklında tutmak" }
-      klopt: { en: "write down every set", nl: "elke set opschrijven", de: "jeden Satz aufschreiben", es: "anotar cada serie", fr: "noter chaque série", pt: "anotar cada série", tr: "her seti yazmak" }
-      zinnen:
-        aanloop: { en: "Growth *usually* needs more weight or reps.", nl: "Blijven groeien vraagt *vaak* meer gewicht of reps.", de: "Wer besser werden will, braucht *wohl* mehr.", es: "Para seguir mejorando, *probablemente* necesitas más.", fr: "Pour progresser, il faut *probablement* plus.", pt: "Para continuar a melhorar, precisas *provavelmente* de mais.", tr: "İlerlemeye devam etmek için *muhtemelen* daha fazlası gerekir." }
-        uitkomst: { en: "Making it harder takes *a logbook.*", nl: "Zwaarder maken vraagt *een logboek.*", de: "Steigern braucht *ein Trainingstagebuch.*", es: "Subir la carga pide *un registro.*", fr: "Progresser demande *un carnet.*", pt: "Aumentar a carga pede *um registo.*", tr: "Zorlaştırmak için *bir kayıt* gerekir." }
-      payoff: { en: "Write down *weight, sets and reps.*", nl: "Schrijf *gewicht, sets en reps* op.", de: "Schreib *Gewicht, Sätze und Wiederholungen* auf.", es: "Anota *peso, series y repeticiones.*", fr: "Note *poids, séries et répétitions.*", pt: "Anota *peso, séries e repetições.*", tr: "*Ağırlığı, setleri ve tekrarları* yaz." }
-      sub: { en: "On paper or in an app.", nl: "Op papier of in een app.", de: "Auf Papier oder in einer App.", es: "En papel o en una app.", fr: "Sur papier ou dans une appli.", pt: "Em papel ou numa app.", tr: "Kâğıda ya da uygulamaya." }
-      vakjes:
-        bewijs:
-          ref: 2
-          bron: "raising the demand, for example with more weight, sets or reps, is likely needed if you want to keep improving over the longer term … You can only raise the demand if you know what you lifted last time"
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Should you write down your workouts?", nl: "Moet je je trainingen opschrijven?", de: "Solltest du dein Training aufschreiben?", es: "¿Deberías apuntar tus entrenamientos?", fr: "Faut-il noter tes séances ?", pt: "Deves anotar os teus treinos?", tr: "Antrenmanlarını yazmalı mısın?" }
+      regels:
+        - { en: "*Yes,* every single session.", nl: "*Ja,* elke training.", de: "*Ja,* jedes einzelne Training.", es: "*Sí,* cada sesión.", fr: "*Oui,* à chaque séance.", pt: "*Sim,* em cada treino.", tr: "*Evet,* her antrenmanda." }
+        - { en: "Weight, sets and reps, *every exercise.*", nl: "Gewicht, sets en herhalingen, *elke oefening.*", de: "Gewicht, Sätze und Wiederholungen, *jede Übung.*", es: "Peso, series y repeticiones, *cada ejercicio.*", fr: "Poids, séries et répétitions, *chaque exercice.*", pt: "Peso, séries e repetições, *cada exercício.*", tr: "Ağırlık, set ve tekrar, *her egzersizde.*" }
+        - { en: "You can't beat a number *you don't know.*", nl: "Je verslaat geen getal *dat je niet kent.*", de: "Du schlägst keine Zahl, *die du nicht kennst.*", es: "No superas un número *que no conoces.*", fr: "Tu ne bats pas un chiffre *que tu ignores.*", pt: "Não bates um número *que não conheces.*", tr: "*Bilmediğin* bir sayıyı geçemezsin." }
+      payoff: { en: "Paper or app, *log every set.*", nl: "Papier of app, *noteer elke set.*", de: "Papier oder App, *notier jeden Satz.*", es: "Papel o app, *apunta cada serie.*", fr: "Papier ou appli, *note chaque série.*", pt: "Papel ou app, *anota cada série.*", tr: "Kâğıt ya da uygulama, *her seti yaz.*" }
+      scene:
+        sjabloon: "lijstje"
+        voorwerp: "notebook"
+        woorden:
+          - { en: "weight", nl: "gewicht", de: "Gewicht", es: "peso", fr: "poids", pt: "peso", tr: "ağırlık" }
+          - { en: "sets", nl: "sets", de: "Sätze", es: "series", fr: "séries", pt: "séries", tr: "set" }
+          - { en: "reps", nl: "herhalingen", de: "Wiederholungen", es: "repeticiones", fr: "répétitions", pt: "repetições", tr: "tekrar" }
+        regel: 2
+        nadruk: 3
+        vink: "payoff"
 
   - key: vijf-extra
     kind: fact
@@ -127,22 +131,25 @@ tips:
       title: "5 tekrar daha"
       body: "Son sette rahatça beş tekrar daha yapabilir miydin? O zaman ağırlık o tekrar aralığı için hafif."
     film:
-      reviewed: "967ea43baba4656b"
       v: 2
+      reviewed: "2c32dd864539d112"
       nr: 14
-      vorm: kort
-      categorie: training
-      haak: { en: "How hard should your *last set* be?", nl: "Hoe zwaar moet je *laatste set* zijn?", de: "Wie hart sollte dein *letzter Satz* sein?", es: "¿Qué tan dura debe ser tu *última serie?*", fr: "À quel point ta *dernière série* doit-elle être dure ?", pt: "Quão dura deve ser a tua *última série?*", tr: "*Son setin* ne kadar zor olmalı?" }
-      dacht: { en: "easy last reps", nl: "makkelijke laatste reps", de: "leichte letzte Wiederholungen", es: "últimas repeticiones fáciles", fr: "dernières reps faciles", pt: "últimas repetições fáceis", tr: "kolay son tekrarlar" }
-      klopt: { en: "slow, hard last reps", nl: "trage, zware laatste reps", de: "langsame, harte letzte Wiederholungen", es: "últimas repeticiones lentas y duras", fr: "dernières reps lentes et dures", pt: "últimas repetições lentas e duras", tr: "yavaş, zor son tekrarlar" }
-      zinnen:
-        uitkomst: { en: "Easily *five more?* Then it's too light.", nl: "Makkelijk *vijf* meer? Dan is het te licht.", de: "Locker *fünf* mehr? Dann ist es zu leicht.", es: "¿*Cinco* más con facilidad? Es demasiado ligero.", fr: "*Cinq* de plus sans effort ? C'est trop léger.", pt: "*Cinco* a mais com facilidade? É demasiado leve.", tr: "Kolayca *beş tekrar* daha? O zaman hafif." }
-      payoff: { en: "Make the weight *heavier.*", nl: "Maak het gewicht *zwaarder.*", de: "Nimm ein *schwereres* Gewicht.", es: "Sube el *peso.*", fr: "Alourdis la *charge.*", pt: "Aumenta o *peso.*", tr: "Ağırlığı *artır.*" }
-      sub: { en: "Until your last reps slow down.", nl: "Tot je laatste reps traag gaan.", de: "Bis deine letzten Wiederholungen langsam werden.", es: "Hasta que las últimas vayan lentas.", fr: "Jusqu'à ce que les dernières soient lentes.", pt: "Até as últimas irem lentas.", tr: "Son tekrarların yavaşlayana kadar." }
-      vakjes:
-        bewijs:
-          ref: 2
-          bron: "advises training with high effort, for example sets that end near failure or with 2 to 3 reps in reserve … the final reps should be slow and hard"
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "How do you know the weight is too light?", nl: "Hoe weet je of het gewicht te licht is?", de: "Woran merkst du, dass das Gewicht zu leicht ist?", es: "¿Cómo sabes si el peso es muy ligero?", fr: "Comment savoir si la charge est trop légère ?", pt: "Como sabes se o peso é leve demais?", tr: "Ağırlığın çok hafif olduğunu nasıl anlarsın?" }
+      regels:
+        - { en: "Look at your *last set.*", nl: "Kijk naar je *laatste set.*", de: "Schau auf deinen *letzten Satz.*", es: "Mira tu *última serie.*", fr: "Regarde ta *dernière série.*", pt: "Olha para a *última série.*", tr: "*Son setine* bak." }
+        - { en: "The final reps should be *slow and hard.*", nl: "De laatste herhalingen horen *traag en zwaar.*", de: "Die letzten Wiederholungen sollten *langsam und schwer* sein.", es: "Las últimas reps deben ser *lentas y duras.*", fr: "Les dernières reps doivent être *lentes et dures.*", pt: "As últimas reps devem ser *lentas e duras.*", tr: "Son tekrarlar *yavaş ve zor* olmalı." }
+        - { en: "Could you easily do *five more?*", nl: "Kon je makkelijk *nog vijf?*", de: "Gingen locker *noch fünf?*", es: "¿Podías hacer *cinco más* fácil?", fr: "Tu pouvais en faire *cinq de plus* ?", pt: "Fazias *mais cinco* à vontade?", tr: "Kolayca *beş tane daha* yapabilir miydin?" }
+        - { en: "Then the weight is *too light.*", nl: "Dan is het gewicht *te licht.*", de: "Dann ist das Gewicht *zu leicht.*", es: "Entonces el peso es *muy ligero.*", fr: "Alors la charge est *trop légère.*", pt: "Então o peso é *leve demais.*", tr: "O zaman ağırlık *çok hafif.*" }
+      payoff: { en: "Next session, *add weight.*", nl: "Volgende keer: *gewicht erbij.*", de: "Nächstes Mal *mehr Gewicht.*", es: "La próxima vez, *sube el peso.*", fr: "La prochaine fois, *ajoute du poids.*", pt: "Na próxima, *põe mais peso.*", tr: "Sonraki antrenmanda *ağırlık ekle.*" }
+      scene:
+        sjabloon: "optellen"
+        voorwerp: "dumbbell"
+        aantal: 5
+        stuk: { en: "easy", nl: "makkelijk", de: "locker", es: "fácil", fr: "facile", pt: "fácil", tr: "kolay" }
+        som: { en: "five more", nl: "nog vijf", de: "noch fünf", es: "cinco más", fr: "cinq de plus", pt: "mais cinco", tr: "beş daha" }
+        regel: 3
 
   - key: willekeurig-wisselen
     kind: myth
@@ -171,24 +178,31 @@ tips:
       title: "Yeni hareketler"
       body: "Efsane: yeni hareketler büyümeyi sürdürür. Sık ve rastgele değiştirmek frenleyebilir. Planlı çeşitlilik işe yarar."
     film:
-      reviewed: "eb1d162b1ff86c98"
       v: 2
+      reviewed: "4a288bdb66dce80a"
       nr: 15
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Constantly new exercises make you *grow more.*", nl: "Steeds nieuwe oefeningen laten je *meer groeien.*", de: "Ständig neue Übungen lassen dich *mehr wachsen.*", es: "Ejercicios nuevos todo el rato te hacen *crecer más.*", fr: "Changer sans cesse d'exercices te fait *plus progresser.*", pt: "Mudar sempre de exercícios faz-te *crescer mais.*", tr: "Sürekli yeni egzersizler seni *daha çok büyütür.*" }
-      dacht: { en: "swap often", nl: "vaak wisselen", de: "oft wechseln", es: "cambiar a menudo", fr: "changer souvent", pt: "mudar muitas vezes", tr: "sık değiştirmek" }
-      klopt: { en: "stick to a plan", nl: "een plan volhouden", de: "bei einem Plan bleiben", es: "seguir un plan", fr: "tenir un plan", pt: "manter um plano", tr: "plana bağlı kalmak" }
-      zinnen:
-        aanloop: { en: "A review of *eight studies* looked at this.", nl: "Een review van *acht studies* keek hiernaar.", de: "Ein Review von *acht Studien* prüfte das.", es: "Una revisión de *ocho estudios* lo miró.", fr: "Une revue de *huit études* a regardé ça.", pt: "Uma revisão de *oito estudos* analisou isto.", tr: "*Sekiz çalışmalık* bir derleme buna baktı." }
-        uitkomst: { en: "Random swapping *may hold back growth.*", nl: "Willekeurig wisselen *kan je groei remmen.*", de: "Zufälliges Wechseln *kann das Wachstum bremsen.*", es: "Cambiar al azar *puede frenar el crecimiento.*", fr: "Changer au hasard *peut freiner la croissance.*", pt: "Mudar ao acaso *pode travar o crescimento.*", tr: "Rastgele değiştirmek *büyümeyi yavaşlatabilir.*" }
-      payoff: { en: "Give a plan *a few months.*", nl: "Geef een plan *een paar maanden.*", de: "Gib einem Plan *ein paar Monate.*", es: "Dale a un plan *unos meses.*", fr: "Laisse à un plan *quelques mois.*", pt: "Dá a um plano *alguns meses.*", tr: "Bir plana *birkaç ay* ver." }
-      sub: { en: "Swap only for a reason, like pain.", nl: "Wissel alleen met reden, zoals pijn.", de: "Wechsle nur mit Grund, etwa bei Schmerz.", es: "Cambia solo con motivo, como dolor.", fr: "Change seulement pour une raison, comme une douleur.", pt: "Muda só com motivo, como dor.", tr: "Sadece nedenle değiştir, örneğin ağrıda." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Do new exercises keep you growing?", nl: "Blijf je groeien van nieuwe oefeningen?", de: "Lassen dich neue Übungen weiter wachsen?", es: "¿Los ejercicios nuevos te hacen crecer?", fr: "Les nouveaux exercices te font-ils progresser ?", pt: "Exercícios novos fazem-te crescer?", tr: "Yeni egzersizler seni büyütmeye devam eder mi?" }
+      regels:
+        - { en: "*Not if they're random.*", nl: "*Niet als het willekeurig is.*", de: "*Nicht, wenn es zufällig ist.*", es: "*No si son al azar.*", fr: "*Pas s'ils sont au hasard.*", pt: "*Não se forem ao acaso.*", tr: "*Rastgeleyse hayır.*" }
+        - { en: "Swapping too often may *hold you back.*", nl: "Te vaak wisselen kan *je remmen.*", de: "Zu oft wechseln kann *dich bremsen.*", es: "Cambiar demasiado puede *frenarte.*", fr: "Changer trop souvent peut *te freiner.*", pt: "Trocar demasiado pode *travar-te.*", tr: "Çok sık değiştirmek *seni yavaşlatabilir.*" }
+        - { en: "Planned changes *can help.*", nl: "Gepland variëren *kan helpen.*", de: "Geplante Wechsel *können helfen.*", es: "Variar con un plan *puede ayudar.*", fr: "Varier avec un plan *peut aider.*", pt: "Variar com um plano *pode ajudar.*", tr: "Planlı değişiklik *işe yarayabilir.*" }
+      payoff: { en: "So I'd only swap *with a plan.*", nl: "Dus ik wissel alleen *met een plan.*", de: "Ich wechsle also nur *mit Plan.*", es: "Así que solo cambio *con un plan.*", fr: "Alors je ne change *qu'avec un plan.*", pt: "Por isso só troco *com um plano.*", tr: "Ben sadece *planlı* değiştiririm." }
       vakjes:
         bewijs:
           ref: 6
           bron: "A review of eight studies in young men found that varying exercises in a planned way can help, but that swapping exercises too often and at random may actually hold back your progress"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "random", nl: "willekeurig", de: "zufällig", es: "al azar", fr: "au hasard", pt: "ao acaso", tr: "rastgele" }
+          waarde: 55
+          regel: 2
+        rechts:
+          label: { en: "planned", nl: "gepland", de: "geplant", es: "con plan", fr: "planifié", pt: "planeado", tr: "planlı" }
+          waarde: 100
+          regel: 3
 
   - key: plan-tijd-geven
     kind: fact

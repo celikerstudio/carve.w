@@ -28,24 +28,53 @@ tips:
       title: "Tükenişe kadar"
       body: "Efsane: tükenişe kadar çalışmak daha çok kas yapar. 15 çalışma hemen önce durmaya göre fayda bulmadı."
     film:
-      reviewed: "67e066081b50e82b"
       v: 2
+      reviewed: "e0583a7ca25ae213"
       nr: 7
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Training to failure builds *more muscle.*", nl: "Tot falen trainen bouwt *meer spier.*", de: "Bis zum Versagen trainieren baut *mehr Muskeln.*", es: "Entrenar hasta el fallo da *más músculo.*", fr: "Aller à l'échec fait *plus de muscle.*", pt: "Treinar até à falha dá *mais músculo.*", tr: "Tükenişe kadar çalışmak *daha çok kas* yapar." }
-      dacht: { en: "more muscle", nl: "meer spier", de: "mehr Muskeln", es: "más músculo", fr: "plus de muscle", pt: "mais músculo", tr: "daha çok kas" }
-      klopt: { en: "just as much muscle", nl: "net zo veel spier", de: "gleich viel Muskeln", es: "el mismo músculo", fr: "autant de muscle", pt: "o mesmo músculo", tr: "aynı kadar kas" }
-      zinnen:
-        aanloop: { en: "*15 studies* compared failure with stopping just short.", nl: "*15 studies* vergeleken falen met net ervoor.", de: "*15 Studien* verglichen Versagen mit knapp davor.", es: "*15 estudios* compararon el fallo con parar antes.", fr: "*15 études* ont comparé l'échec et l'arrêt juste avant.", pt: "*15 estudos* compararam a falha com parar antes.", tr: "*15 çalışma* tükenişi, hemen öncesinde durmakla kıyasladı." }
-        uitkomst: { en: "Stopping just short works *just as well.*", nl: "Net ervoor stoppen werkt *net zo goed.*", de: "Knapp davor aufhören wirkt *genauso gut.*", es: "Parar justo antes funciona *igual de bien.*", fr: "S'arrêter juste avant marche *aussi bien.*", pt: "Parar mesmo antes funciona *igualmente bem.*", tr: "Hemen öncesinde durmak *aynı kadar iyi* çalışır." }
-      payoff: { en: "Stop *2 or 3 reps* short of failure.", nl: "Stop *2 à 3 herhalingen* voor falen.", de: "Hör *2 bis 3 Wiederholungen* vor dem Versagen auf.", es: "Para *2 o 3 repeticiones* antes del fallo.", fr: "Arrête-toi *2 ou 3 reps* avant l'échec.", pt: "Para *2 ou 3 repetições* antes da falha.", tr: "Tükenişten *2-3 tekrar* önce dur." }
-      sub: { en: "Still hard: the last reps are slow.", nl: "Wel zwaar: de laatste gaan traag.", de: "Trotzdem hart: die letzten Wiederholungen sind langsam.", es: "Sigue siendo duro: las últimas van lentas.", fr: "Ça reste dur : les dernières sont lentes.", pt: "Continua a ser duro: as últimas vão lentas.", tr: "Yine de zor: son tekrarlar yavaş." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Do you need to train to failure?", nl: "Moet je tot falen trainen?", de: "Musst du bis zum Versagen trainieren?", es: "¿Hay que entrenar hasta el fallo?", fr: "Faut-il s'entraîner jusqu'à l'échec ?", pt: "Tens de treinar até à falha?", tr: "Tükenişe kadar çalışmak şart mı?" }
+      regels:
+        - { en: "*No.*", nl: "*Nee.*", de: "*Nein.*", es: "*No.*", fr: "*Non.*", pt: "*Não.*", tr: "*Hayır.*" }
+        - { en: "15 studies found *no extra growth* from it.", nl: "15 studies vonden *geen extra groei.*", de: "15 Studien fanden *kein extra Wachstum.*", es: "15 estudios no hallaron *más crecimiento.*", fr: "15 études n'ont trouvé *aucun gain en plus.*", pt: "15 estudos não viram *crescimento extra.*", tr: "15 çalışma *ek büyüme* bulmadı." }
+        - { en: "But sets should still end *close to it.*", nl: "Maar eindig je sets wel *er dichtbij.*", de: "Deine Sätze sollten aber *nah dran* enden.", es: "Pero tus series deben acabar *cerca.*", fr: "Mais finis tes séries *tout près.*", pt: "Mas as séries devem acabar *perto dela.*", tr: "Ama setler yine de *ona yakın* bitmeli." }
+      payoff: { en: "End your sets *just short* of failure.", nl: "Stop je sets *net voor* falen.", de: "Beende Sätze *knapp vor* dem Versagen.", es: "Termina las series *justo antes* del fallo.", fr: "Arrête tes séries *juste avant* l'échec.", pt: "Acaba as séries *mesmo antes* da falha.", tr: "Setleri tükenişin *hemen öncesinde* bitir." }
       vakjes:
         bewijs:
-          ref: 8
-          bron: "A 2023 meta-analysis of 15 studies in healthy adults, one of the reviews behind that ACSM finding, found no evidence that training to momentary failure beats stopping short of it … ending sets near failure or with 2 to 3 reps in reserve"
+          ref: 4
+          bron: "A 2023 meta-analysis of 15 studies in healthy adults, one of the reviews behind that ACSM finding, found no evidence that training to momentary failure beats stopping short of it."
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "reps left", nl: "reps over", de: "übrige Wdh.", es: "reps restantes", fr: "reps restantes", pt: "reps restantes", tr: "kalan tekrar" }
+          van: 0
+          tot: 10
+          streepjes:
+            - op: 0
+              label: "5"
+            - op: 2
+              label: "4"
+            - op: 4
+              label: "3"
+            - op: 6
+              label: "2"
+            - op: 8
+              label: "1"
+            - op: 10
+              label: "0"
+        lijn:
+          knik: 8
+          label: { en: "growth", nl: "groei", de: "Wachstum", es: "crecimiento", fr: "croissance", pt: "crescimento", tr: "büyüme" }
+          regel: 2
+        punt:
+          op: 10
+          label: { en: "failure", nl: "falen", de: "Versagen", es: "fallo", fr: "échec", pt: "falha", tr: "tükeniş" }
+          regel: 2
+        banden:
+          - van: 8
+            tot: 10
+            label: { en: "close", nl: "dichtbij", de: "nah dran", es: "cerca", fr: "tout près", pt: "perto", tr: "yakın" }
+            regel: 3
 
   - key: dichter-bij-falen
     kind: fact

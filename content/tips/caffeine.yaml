@@ -27,22 +27,51 @@ tips:
       title: "3-6 mg"
       body: "Kilo başına kafein, antrenmandan yaklaşık bir saat önce. Kilo başına 2 mg bile işe yarayabilir."
     film:
-      reviewed: "53c0313ffd7bdaad"
       v: 2
+      reviewed: "217ad027cde829df"
       nr: 20
-      vorm: kort
-      categorie: cafeine
-      haak: { en: "How much caffeine *before training?*", nl: "Hoeveel cafeïne *voor je training?*", de: "Wie viel Koffein *vor dem Training?*", es: "¿Cuánta cafeína *antes de entrenar?*", fr: "Combien de caféine *avant l'entraînement ?*", pt: "Quanta cafeína *antes do treino?*", tr: "Antrenmandan önce *ne kadar kafein?*" }
-      dacht: { en: "one dose for everyone", nl: "één dosis voor iedereen", de: "eine Dosis für alle", es: "una dosis para todos", fr: "une dose pour tous", pt: "uma dose para todos", tr: "herkes için tek doz" }
-      klopt: { en: "a dose per kilo", nl: "een dosis per kilo", de: "eine Dosis pro Kilo", es: "una dosis por kilo", fr: "une dose par kilo", pt: "uma dose por quilo", tr: "kilo başına bir doz" }
-      zinnen:
-        uitkomst: { en: "Studies use *3 to 6 mg* per kg.", nl: "Studies gebruiken *3 tot 6 mg* per kilo.", de: "Studien nutzen *3 bis 6 mg* pro kg.", es: "Los estudios usan *3 a 6 mg* por kg.", fr: "Les études utilisent *3 à 6 mg* par kg.", pt: "Os estudos usam *3 a 6 mg* por kg.", tr: "Çalışmalar kg başına *3-6 mg* kullanır." }
-      payoff: { en: "Dose by weight, max *200 mg* at once.", nl: "Reken per kilo, maximaal *200 mg* per keer.", de: "Rechne pro Kilo, höchstens *200 mg* auf einmal.", es: "Calcula por kilo, máximo *200 mg* de golpe.", fr: "Calcule par kilo, maximum *200 mg* d'un coup.", pt: "Calcula por quilo, máximo *200 mg* de uma vez.", tr: "Kiloya göre hesapla, en fazla *200 mg*." }
-      sub: { en: "60 minutes before. 2 mg per kg may already work.", nl: "60 minuten ervoor. 2 mg per kilo werkt misschien al.", de: "60 Minuten vorher. 2 mg pro kg wirken vielleicht schon.", es: "60 minutos antes. Quizá ya sirvan 2 mg por kg.", fr: "60 minutes avant. 2 mg par kg suffisent peut-être déjà.", pt: "60 minutos antes. Talvez 2 mg por kg já funcionem.", tr: "60 dakika önce. Kg başına 2 mg belki yeter." }
+      vorm: "verhaal"
+      categorie: "cafeine"
+      haak: { en: "How much caffeine before training?", nl: "Hoeveel cafeïne voor de training?", de: "Wie viel Koffein vor dem Training?", es: "¿Cuánta cafeína antes de entrenar?", fr: "Combien de caféine avant l'entraînement ?", pt: "Quanta cafeína antes do treino?", tr: "Antrenmandan önce ne kadar kafein?" }
+      regels:
+        - { en: "*3 to 6 mg* per kilo of bodyweight.", nl: "*3 tot 6 mg* per kilo lichaamsgewicht.", de: "*3 bis 6 mg* pro Kilo Körpergewicht.", es: "*3 a 6 mg* por kilo de peso.", fr: "*3 à 6 mg* par kilo de poids.", pt: "*3 a 6 mg* por quilo de peso.", tr: "Kilo başına *3 ila 6 mg.*" }
+        - { en: "Take it about *60 minutes* before.", nl: "Neem het zo'n *60 minuten* vooraf.", de: "Nimm es etwa *60 Minuten* vorher.", es: "Tómala unos *60 minutos* antes.", fr: "Prends-la environ *60 minutes* avant.", pt: "Toma-a uns *60 minutos* antes.", tr: "Yaklaşık *60 dakika* önce al." }
+        - { en: "But *2 mg* per kilo may already work.", nl: "Maar *2 mg* per kilo werkt misschien al.", de: "Aber *2 mg* pro Kilo wirken vielleicht schon.", es: "Pero *2 mg* por kilo quizá ya funcionen.", fr: "Mais *2 mg* par kilo suffisent peut-être.", pt: "Mas *2 mg* por quilo podem já resultar.", tr: "Ama kilo başına *2 mg* yetebilir." }
+        - { en: "And never over *200 mg* at once.", nl: "En nooit meer dan *200 mg* ineens.", de: "Und nie über *200 mg* auf einmal.", es: "Y nunca más de *200 mg* de golpe.", fr: "Et jamais plus de *200 mg* d'un coup.", pt: "E nunca mais de *200 mg* de uma vez.", tr: "Ve bir seferde asla *200 mg'ı* geçme." }
+      payoff: { en: "So I'd start *low* and build up.", nl: "Dus ik begin *laag* en bouw op.", de: "Ich fange also *niedrig* an.", es: "Así que empiezo *bajo* y subo.", fr: "Alors je commence *bas* et j'augmente.", pt: "Por isso começo *baixo* e subo.", tr: "Ben *düşük* başlar, artırırım." }
       vakjes:
         bewijs:
           ref: 1
           bron: "To improve a workout, studies use 3 to 6 mg per kg of bodyweight, usually about 60 minutes before … Take no more than 200 mg at once, whatever you weigh; 2 mg per kg may already work"
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "mg per kg", nl: "mg per kilo", de: "mg pro kg", es: "mg por kg", fr: "mg par kg", pt: "mg por kg", tr: "kg başına mg" }
+          van: 0
+          tot: 8
+          streepjes:
+            - op: 0
+            - op: 1
+            - op: 2
+            - op: 3
+            - op: 4
+            - op: 5
+            - op: 6
+            - op: 7
+            - op: 8
+        lijn:
+          knik: 3
+          label: { en: "effect", nl: "effect", de: "Wirkung", es: "efecto", fr: "effet", pt: "efeito", tr: "etki" }
+          regel: 1
+        punt:
+          op: 2
+          label: { en: "may work", nl: "werkt misschien", de: "wirkt vielleicht", es: "quizá funcione", fr: "peut suffire", pt: "pode resultar", tr: "yetebilir" }
+          regel: 3
+        banden:
+          - van: 3
+            tot: 6
+            label: { en: "studied", nl: "onderzocht", de: "untersucht", es: "estudiado", fr: "étudié", pt: "estudado", tr: "çalışılan" }
+            regel: 1
 
   - key: grens-per-keer
     kind: fact

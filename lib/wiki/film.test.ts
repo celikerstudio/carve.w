@@ -621,4 +621,54 @@ describe('lintFilm: vorm verhaal', () => {
     f.scene!.voorwerp = 'unicorn';
     expect(has(lintStory(f, 'fact'), 'voorwerp "unicorn"')).toBe(true);
   });
+
+  // Aanvulling 2026-11-18, tip 7 t/m 20: twee balken, een lijstje, en een liniaal op de as.
+  it('kent vergelijken: twee balken met een label, een waarde en een regel', () => {
+    const f: Film = {
+      ...goodStory(),
+      scene: {
+        sjabloon: 'vergelijken',
+        links: { label: all('1.6 g'), waarde: 0.1, regel: 2 },
+        rechts: { label: all('2.2 g'), waarde: 1.2, boven: all('more'), regel: 3 },
+      },
+      regels: [all('Short answer: *yes.*'), all('Gains stopped rising above *1.6 g.*'), all('So eat *1.6 to 2.2 g.*')],
+      vakjes: { bewijs: { ref: 1, bron: 'Gains stopped rising above about 1.6 g per kg, so eat 1.6 to 2.2 g per kg' } },
+    };
+    expect(lintStory(f, 'fact')).toEqual([]);
+    const half = { ...f, scene: { sjabloon: 'vergelijken', links: f.scene!.links } };
+    expect(has(lintStory(half, 'fact'), 'scene.rechts ontbreekt')).toBe(true);
+    const below = { ...f, scene: { ...f.scene!, rechts: { ...f.scene!.rechts!, waarde: -1 } } };
+    expect(has(lintStory(below, 'fact'), 'scene.rechts.waarde')).toBe(true);
+  });
+
+  it('controleert getallen in de labels van vergelijken', () => {
+    const f: Film = { ...goodStory(), scene: { sjabloon: 'vergelijken', links: { label: all('7 g'), waarde: 1, regel: 2 }, rechts: { label: all('more'), waarde: 2, regel: 3 } } };
+    expect(has(lintStory(f), 'verzonnen getal 7')).toBe(true);
+  });
+
+  it('kent lijstje: een voorwerp en 2 tot 4 woorden, met optioneel nadruk en vink', () => {
+    const f: Film = {
+      ...goodStory(),
+      scene: { sjabloon: 'lijstje', voorwerp: 'notebook', woorden: [all('weight'), all('sets'), all('reps')], regel: 2, nadruk: 3, vink: 'payoff' },
+    };
+    expect(lintStory(f)).toEqual([]);
+    expect(has(lintStory({ ...f, scene: { ...f.scene!, woorden: [all('weight')] } }), 'scene.woorden: 2 tot 4')).toBe(true);
+    expect(has(lintStory({ ...f, scene: { ...f.scene!, vink: 9 } }), 'scene.vink 9 bestaat niet')).toBe(true);
+    expect(has(lintStory({ ...f, scene: { ...f.scene!, voorwerp: 'unicorn' } }), 'voorwerp "unicorn"')).toBe(true);
+  });
+
+  it('laat een liniaal op de as door: drie of meer streepjes met een vaste stap', () => {
+    const f = goodStory();
+    f.scene!.as = { van: 0, tot: 10, streepjes: [0, 2, 4, 6, 8, 10].map((op) => ({ op })) };
+    expect(lintStory(f)).toEqual([]);
+    // Ook met labels die aftellen (reps left: 5 4 3 2 1 0).
+    f.scene!.as = { van: 0, tot: 10, streepjes: ['5', '4', '3', '2', '1', '0'].map((label, i) => ({ op: i * 2, label })) };
+    expect(lintStory(f)).toEqual([]);
+  });
+
+  it('maar geen streepjes zonder vaste stap: dan is elk getal een bewering', () => {
+    const f = goodStory();
+    f.scene!.as = { van: 0, tot: 800, streepjes: [0, 280, 560, 800].map((op) => ({ op })) };
+    expect(has(lintStory(f), 'verzonnen getal 280 in een streepje')).toBe(true);
+  });
 });

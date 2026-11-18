@@ -54,6 +54,35 @@ tips:
     tr:
       title: "2,4 g"
       body: "Açıkta kilo başına bu kadar protein erkeklere 1,2 kg yağsız kütle kazandırdı. 1,2 g ile sadece korudular."
+    film:
+      v: 2
+      reviewed: "b5b96380864ffd1b"
+      nr: 16
+      vorm: "verhaal"
+      categorie: "eiwit"
+      haak: { en: "Does more protein matter when you cut?", nl: "Helpt meer eiwit tijdens een cut?", de: "Bringt mehr Protein etwas in der Diät?", es: "¿Importa más proteína en déficit?", fr: "Plus de protéines, ça compte en sèche ?", pt: "Mais proteína faz diferença num défice?", tr: "Kalori açığında fazla protein fark eder mi?" }
+      regels:
+        - { en: "In one study, *yes.*", nl: "In één studie *wel.*", de: "In einer Studie *schon.*", es: "En un estudio, *sí.*", fr: "Dans une étude, *oui.*", pt: "Num estudo, *sim.*", tr: "Bir çalışmada *evet.*" }
+        - { en: "On 1.2 g, men *kept their lean mass.*", nl: "Met 1,2 g *hielden mannen hun vetvrije massa.*", de: "Mit 1,2 g *hielten Männer ihre Magermasse.*", es: "Con 1,2 g, *mantuvieron su masa magra.*", fr: "À 1,2 g, ils *gardaient leur masse maigre.*", pt: "Com 1,2 g, *mantiveram a massa magra.*", tr: "1,2 g ile *yağsız kütleyi korudular.*" }
+        - { en: "On 2.4 g, they *gained 1.2 kg.*", nl: "Met 2,4 g *kwam er 1,2 kg bij.*", de: "Mit 2,4 g *kamen 1,2 kg dazu.*", es: "Con 2,4 g *ganaron 1,2 kg.*", fr: "À 2,4 g, ils *ont pris 1,2 kg.*", pt: "Com 2,4 g *ganharam 1,2 kg.*", tr: "2,4 g ile *1,2 kg kazandılar.*" }
+        - { en: "It was *4 weeks* in overweight men.", nl: "Het was *4 weken,* bij mannen met overgewicht.", de: "Es waren *4 Wochen* mit übergewichtigen Männern.", es: "Fueron *4 semanas* en hombres con sobrepeso.", fr: "C'était *4 semaines,* chez des hommes en surpoids.", pt: "Foram *4 semanas* em homens com excesso de peso.", tr: "Fazla kilolu erkeklerde *4 hafta* sürdü." }
+      payoff: { en: "In a cut, I'd *eat more protein.*", nl: "In een cut eet ik *meer eiwit.*", de: "In der Diät esse ich *mehr Protein.*", es: "En déficit, comería *más proteína.*", fr: "En sèche, je mangerais *plus de protéines.*", pt: "Num défice, comia *mais proteína.*", tr: "Açıktayken *daha çok protein* yerdim." }
+      vakjes:
+        bewijs:
+          ref: 3
+          bron: "In one 4-week trial, 20 young men with overweight or obesity who ate about 40% below their needs and trained six days a week … The group on 2.4 g per kg a day gained 1.2 kg of lean mass and lost 4.8 kg of fat. The group on 1.2 g per kg kept its lean mass (+0.1 kg) and lost 3.5 kg of fat"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "1.2 g", nl: "1,2 g", de: "1,2 g", es: "1,2 g", fr: "1,2 g", pt: "1,2 g", tr: "1,2 g" }
+          waarde: 0.1
+          boven: { en: "+0.1 kg", nl: "+0,1 kg", de: "+0,1 kg", es: "+0,1 kg", fr: "+0,1 kg", pt: "+0,1 kg", tr: "+0,1 kg" }
+          regel: 2
+        rechts:
+          label: { en: "2.4 g", nl: "2,4 g", de: "2,4 g", es: "2,4 g", fr: "2,4 g", pt: "2,4 g", tr: "2,4 g" }
+          waarde: 1.2
+          boven: { en: "+1.2 kg", nl: "+1,2 kg", de: "+1,2 kg", es: "+1,2 kg", fr: "+1,2 kg", pt: "+1,2 kg", tr: "+1,2 kg" }
+          regel: 3
 
   - key: vetvrij-is-geen-spier
     kind: fact

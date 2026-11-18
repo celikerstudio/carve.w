@@ -27,6 +27,42 @@ tips:
     tr:
       title: "%10-20"
       body: "Bulk için koruma kalorisinin bu kadar üstü yeter. 2.800 kcal'de 280-560 kcal fazlası demek."
+    film:
+      v: 2
+      reviewed: "d20ea3740e9cd34f"
+      nr: 18
+      vorm: "verhaal"
+      categorie: "eiwit"
+      haak: { en: "How big should your surplus be?", nl: "Hoe groot moet je overschot zijn?", de: "Wie groß sollte dein Überschuss sein?", es: "¿Qué tamaño debe tener tu superávit?", fr: "Quel surplus viser ?", pt: "Que tamanho deve ter o teu excedente?", tr: "Kalori fazlan ne kadar olmalı?" }
+      regels:
+        - { en: "About *10 to 20%* above maintenance.", nl: "Zo'n *10 tot 20%* boven onderhoud.", de: "Etwa *10 bis 20 %* über Erhalt.", es: "Un *10 a 20 %* sobre mantenimiento.", fr: "Environ *10 à 20 %* au-dessus du maintien.", pt: "Cerca de *10 a 20%* acima da manutenção.", tr: "İdamenin *%10 ila 20* üstü." }
+        - { en: "On 2,800 kcal, that's *280 to 560 extra.*", nl: "Bij 2.800 kcal: *280 tot 560 extra.*", de: "Bei 2.800 kcal sind das *280 bis 560 mehr.*", es: "Con 2.800 kcal, son *280 a 560 extra.*", fr: "Soit *280 à 560 kcal* de plus par jour.", pt: "Com 2.800 kcal, são *280 a 560 a mais.*", tr: "2.800 kcal'de bu *280 ila 560 fazla.*" }
+        - { en: "Trained lifters turn more of it *into fat.*", nl: "Bij getrainde lifters wordt meer *vet.*", de: "Bei Trainierten wird mehr davon *zu Fett.*", es: "Si estás entrenado, más se vuelve *grasa.*", fr: "Plus tu es entraîné, plus ça *devient du gras.*", pt: "Quem é treinado transforma mais *em gordura.*", tr: "Antrenmanlıysan daha fazlası *yağa döner.*" }
+      payoff: { en: "Start *small,* then adjust.", nl: "Begin *klein,* stuur dan bij.", de: "Fang *klein* an, dann anpassen.", es: "Empieza *pequeño* y ajusta.", fr: "Commence *petit,* puis ajuste.", pt: "Começa *pequeno* e ajusta.", tr: "*Küçük* başla, sonra ayarla." }
+      vakjes:
+        bewijs:
+          ref: 5
+          bron: "A review written for natural bodybuilders gives 10 to 20% … For a person who maintains on 2,800 kcal, 10% is 280 kcal and 20% is 560 kcal."
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "extra kcal", nl: "extra kcal", de: "extra kcal", es: "kcal extra", fr: "kcal en plus", pt: "kcal extra", tr: "ek kcal" }
+          van: 0
+          tot: 840
+          streepjes:
+            - op: 0
+            - op: 280
+            - op: 560
+            - op: 840
+        lijn:
+          knik: 840
+          label: { en: "fat", nl: "vet", de: "Fett", es: "grasa", fr: "gras", pt: "gordura", tr: "yağ" }
+          regel: 3
+        banden:
+          - van: 280
+            tot: 560
+            label: { en: "10–20%", nl: "10–20%", de: "10–20 %", es: "10–20 %", fr: "10–20 %", pt: "10–20%", tr: "%10–20" }
+            regel: 1
 
   - key: tempo
     kind: fact
@@ -55,23 +91,39 @@ tips:
       title: "0,2-0,4 kg"
       body: "80 kiloda yeni ve orta seviye için iyi haftalık artış. Vücut ağırlığının %0,25-0,5'i."
     film:
-      reviewed: "4cf9a0bf616128c3"
       v: 2
+      reviewed: "e27b6dea625a2f13"
       nr: 19
-      vorm: kort
-      categorie: training
-      haak: { en: "How fast should you *gain weight?*", nl: "Hoe snel moet je *aankomen?*", de: "Wie schnell solltest du *zunehmen?*", es: "¿Qué tan rápido debes *subir de peso?*", fr: "À quelle vitesse *prendre du poids ?*", pt: "Quão depressa deves *ganhar peso?*", tr: "Ne kadar hızlı *kilo almalısın?*" }
-      dacht: { en: "the faster the better", nl: "hoe sneller, hoe beter", de: "je schneller, desto besser", es: "cuanto más rápido, mejor", fr: "plus vite, mieux c'est", pt: "quanto mais depressa, melhor", tr: "hızlı olan daha iyi" }
-      klopt: { en: "0.25 to 0.5% a week", nl: "0,25 tot 0,5% per week", de: "0,25 bis 0,5% pro Woche", es: "0,25 a 0,5% por semana", fr: "0,25 à 0,5% par semaine", pt: "0,25 a 0,5% por semana", tr: "haftada %0,25-0,5" }
-      zinnen:
-        aanloop: { en: "This is advice for *novice and intermediate lifters.*", nl: "Dit advies is voor *beginners en gevorderden.*", de: "Das ist ein Rat für *Anfänger und Fortgeschrittene.*", es: "Es un consejo para *principiantes e intermedios.*", fr: "C'est un conseil pour *débutants et intermédiaires.*", pt: "É um conselho para *iniciantes e intermédios.*", tr: "Tavsiye *yeni başlayan ve orta seviye* içindir." }
-        uitkomst: { en: "Experts advise *0.25 to 0.5%* bodyweight weekly.", nl: "Experts adviseren *0,25 tot 0,5%* lichaamsgewicht per week.", de: "Experten raten zu *0,25 bis 0,5%* Körpergewicht pro Woche.", es: "Expertos aconsejan *0,25 a 0,5%* del peso semanal.", fr: "Les experts conseillent *0,25 à 0,5%* du poids par semaine.", pt: "Especialistas aconselham *0,25 a 0,5%* do peso semanal.", tr: "Uzmanlar haftalık *%0,25-0,5* kilo artışı öneriyor." }
-      payoff: { en: "Compare your *weekly averages.*", nl: "Vergelijk je *weekgemiddelden.*", de: "Vergleiche deine *Wochendurchschnitte.*", es: "Compara tus *medias semanales.*", fr: "Compare tes *moyennes hebdomadaires.*", pt: "Compara as tuas *médias semanais.*", tr: "*Haftalık ortalamalarını* karşılaştır." }
-      sub: { en: "At 80 kg, that is 0.2 to 0.4 kg.", nl: "Bij 80 kilo is dat 0,2 tot 0,4 kilo.", de: "Bei 80 kg sind das 0,2 bis 0,4 kg.", es: "Con 80 kg son 0,2 a 0,4 kg.", fr: "À 80 kg, ça fait 0,2 à 0,4 kg.", pt: "Com 80 kg são 0,2 a 0,4 kg.", tr: "80 kg'da bu 0,2-0,4 kg eder." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "How fast should you gain on a bulk?", nl: "Hoe snel moet je aankomen in een bulk?", de: "Wie schnell solltest du im Aufbau zunehmen?", es: "¿A qué ritmo deberías subir en volumen?", fr: "À quel rythme grossir en prise de masse ?", pt: "A que ritmo deves ganhar peso no bulk?", tr: "Bulk'ta ne hızla kilo almalısın?" }
+      regels:
+        - { en: "*0.25 to 0.5%* of bodyweight a week.", nl: "*0,25 tot 0,5%* van je gewicht per week.", de: "*0,25 bis 0,5 %* des Gewichts pro Woche.", es: "*0,25 a 0,5 %* del peso por semana.", fr: "*0,25 à 0,5 %* du poids par semaine.", pt: "*0,25 a 0,5%* do peso por semana.", tr: "Haftada vücut ağırlığının *%0,25 ila 0,5'i.*" }
+        - { en: "At 80 kg, that's *0.2 to 0.4 kg.*", nl: "Bij 80 kg: *0,2 tot 0,4 kg.*", de: "Bei 80 kg sind das *0,2 bis 0,4 kg.*", es: "Con 80 kg, son *0,2 a 0,4 kg.*", fr: "À 80 kg, ça fait *0,2 à 0,4 kg.*", pt: "Com 80 kg, são *0,2 a 0,4 kg.*", tr: "80 kg'da bu *0,2 ila 0,4 kg.*" }
+        - { en: "Faster gain went with *more fat.*", nl: "Sneller aankomen ging samen met *meer vet.*", de: "Schnellere Zunahme brachte *mehr Fett.*", es: "Subir más rápido iba con *más grasa.*", fr: "Grossir plus vite allait avec *plus de gras.*", pt: "Ganhar mais depressa veio com *mais gordura.*", tr: "Hızlı kilo alımı *daha çok yağ* getirdi." }
+      payoff: { en: "Watch the *weekly average,* not one day.", nl: "Kijk naar het *weekgemiddelde,* niet één dag.", de: "Achte aufs *Wochenmittel,* nicht einen Tag.", es: "Mira la *media semanal,* no un día.", fr: "Regarde la *moyenne de la semaine,* pas un jour.", pt: "Vê a *média semanal,* não um dia.", tr: "Tek güne değil, *haftalık ortalamaya* bak." }
       vakjes:
         bewijs:
           ref: 5
           bron: "A narrative review for natural bodybuilders recommends about 0.25 to 0.5% of bodyweight a week for novice and intermediate lifters … For an 80 kg person that is 0.2 to 0.4 kg a week"
+      scene:
+        sjabloon: "tijdlijn"
+        as:
+          label: { en: "weeks", nl: "weken", de: "Wochen", es: "semanas", fr: "semaines", pt: "semanas", tr: "hafta" }
+          van: 0
+          tot: 8
+          streepjes:
+            - op: 0
+            - op: 2
+            - op: 4
+            - op: 6
+            - op: 8
+        lijn:
+          soort: "stijgt"
+        stip:
+          label: { en: "your weight", nl: "je gewicht", de: "dein Gewicht", es: "tu peso", fr: "ton poids", pt: "o teu peso", tr: "kilon" }
+          regel: 2
+        puls: "payoff"
 
   - key: zoveel-mogelijk
     kind: myth

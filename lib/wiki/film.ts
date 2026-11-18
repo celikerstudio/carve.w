@@ -87,13 +87,35 @@ export interface Scene {
   stuk?: Localized;
   som?: Localized;
   regel?: RegelRef;
+  /** Vergelijken: de linker en de rechter balk. De hoogte volgt `waarde`, relatief aan de grootste. */
+  links?: CompareSide;
+  rechts?: CompareSide;
+  /** Lijstje: 2 tot 4 woorden die zich naast het voorwerp schrijven, bij `regel`. */
+  woorden?: Localized[];
+  /** Lijstje: de woorden worden geel. */
+  nadruk?: RegelRef;
+  /** Lijstje: een vinkje. */
+  vink?: RegelRef;
 }
 
-export const SCENE_TEMPLATES = ['tijdlijn', 'plafond', 'optellen'] as const;
+/** Een balk van `vergelijken`: tekst eronder, optioneel een tekst erboven. */
+export interface CompareSide {
+  label: Localized;
+  waarde: number;
+  boven?: Localized;
+  regel: RegelRef;
+}
+
+// @ai-why: `vergelijken` en `lijstje` kwamen erbij in de ronde van tip 7 t/m 20 (2026-11-18). Met alleen
+//   tijdlijn en plafond werd bijna elke tip dezelfde gele lijn (Furkan: "kopieën van elkaar").
+// @ai-sync: ../Carve-AI/Carve AI/App/Models/Wiki/TipTalk.swift (TalkScene.init: dezelfde sjablonen)
+export const SCENE_TEMPLATES = ['tijdlijn', 'plafond', 'optellen', 'vergelijken', 'lijstje'] as const;
 const SCENE_KEYS: Record<(typeof SCENE_TEMPLATES)[number], string[]> = {
   tijdlijn: ['sjabloon', 'as', 'lijn', 'moment', 'stip', 'verschuif', 'puls'],
   plafond: ['sjabloon', 'as', 'lijn', 'punt', 'banden', 'puls'],
   optellen: ['sjabloon', 'voorwerp', 'aantal', 'stuk', 'som', 'regel'],
+  vergelijken: ['sjabloon', 'links', 'rechts'],
+  lijstje: ['sjabloon', 'voorwerp', 'woorden', 'regel', 'nadruk', 'vink'],
 };
 const LINE_KINDS = ['stijgt', 'daalt', 'halfwaarde'];
 
@@ -499,6 +521,33 @@ export function lintFilm(film: Film, kind: TipKind, articleText: string, sourceC
       return;
     }
 
+    if (tpl === 'vergelijken') {
+      for (const side of ['links', 'rechts'] as const) {
+        const c = scene[side];
+        if (!c) {
+          errors.push(`scene.${side} ontbreekt (vergelijken heeft twee balken)`);
+          continue;
+        }
+        if (!(typeof c.waarde === 'number' && c.waarde >= 0)) errors.push(`scene.${side}.waarde moet een getal van 0 of meer zijn`);
+        label(`scene.${side}.label`, c.label);
+        label(`scene.${side}.boven`, c.boven, true);
+        regel(`scene.${side}.regel`, c.regel);
+      }
+      if (scene.links && scene.rechts && !(scene.links.waarde > 0 || scene.rechts.waarde > 0)) errors.push('scene: vergelijken met twee balken van 0 toont niets');
+      return;
+    }
+
+    if (tpl === 'lijstje') {
+      if (!scene.voorwerp || !CHALK_PROPS.includes(scene.voorwerp)) errors.push(`scene: voorwerp "${scene.voorwerp}" staat niet in de krijtbibliotheek`);
+      const words = Array.isArray(scene.woorden) ? scene.woorden : [];
+      if (words.length < 2 || words.length > 4) errors.push(`scene.woorden: 2 tot 4, niet ${words.length}`);
+      words.forEach((w, i) => label(`scene.woorden ${i + 1}`, w));
+      regel('scene.regel', scene.regel);
+      if (scene.nadruk !== undefined) regel('scene.nadruk', scene.nadruk);
+      if (scene.vink !== undefined) regel('scene.vink', scene.vink);
+      return;
+    }
+
     const as = scene.as;
     const lo = value(as?.van);
     const hi = value(as?.tot);
@@ -515,13 +564,21 @@ export function lintFilm(film: Film, kind: TipKind, articleText: string, sourceC
       else if (lo !== undefined && hi !== undefined && (v < lo || v > hi)) errors.push(`${at} ${p} valt buiten de as (${as!.van} tot ${as!.tot})`);
       noteClock(p);
     };
-    for (const [i, st] of (as?.streepjes ?? []).entries()) {
+    const ticks = as?.streepjes ?? [];
+    // @ai-why: Een liniaal (0 2 4 6 8, of 5 4 3 2 1 0) beweert niets; hij geeft de lijn een maat
+    //   (Furkan 2026-11-18: "anders betekent het niet zo veel"). Drie of meer streepjes met een vaste
+    //   stap tellen daarom niet als getallen die in een citaat moeten staan. Losse streepjes (280 en
+    //   560) zijn wél een bewering en blijven getoetst.
+    const shown = ticks.map((st) => (st.label === undefined ? (typeof st.op === 'number' ? st.op : NaN) : Number(String(st.label).replace(',', '.'))));
+    const step = shown.length > 1 ? shown[1] - shown[0] : 0;
+    const isRuler = shown.length >= 3 && step !== 0 && shown.every((n, i) => Number.isFinite(n) && (i === 0 || Math.abs(n - shown[i - 1] - step) < 1e-9));
+    for (const [i, st] of ticks.entries()) {
       inAxis(`scene.as.streepjes ${i + 1}`, st.op);
       // Zonder label zet de app het getal of de kloktijd zelf neer, in de notatie van de taal ("0,8").
       if (st.label === undefined) {
-        if (typeof st.op === 'number') sceneTexts.push(String(st.op));
+        if (typeof st.op === 'number' && !isRuler) sceneTexts.push(String(st.op));
       } else if (typeof st.label !== 'string' || !st.label) errors.push(`scene.as.streepjes ${i + 1}: label moet tekst zijn`);
-      else sceneTexts.push(st.label);
+      else if (!isRuler) sceneTexts.push(st.label);
     }
 
     if (tpl === 'tijdlijn') {

@@ -26,6 +26,56 @@ tips:
     tr:
       title: "Haftada 2 içki"
       body: "Ya da daha azı, Kanada rehberine göre düşük risk. Haftada 7'den sonra risk artmaya devam eder."
+    film:
+      v: 2
+      reviewed: "672c7c501df03386"
+      nr: 12
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "How many drinks a week is low risk?", nl: "Hoeveel drankjes per week is laag risico?", de: "Wie viele Drinks pro Woche sind risikoarm?", es: "¿Cuántas copas a la semana son bajo riesgo?", fr: "Combien de verres par semaine, c'est peu risqué ?", pt: "Quantas bebidas por semana são baixo risco?", tr: "Haftada kaç içki düşük risklidir?" }
+      regels:
+        - { en: "*2 or fewer.*", nl: "*2 of minder.*", de: "*2 oder weniger.*", es: "*2 o menos.*", fr: "*2 ou moins.*", pt: "*2 ou menos.*", tr: "*2 ya da daha az.*" }
+        - { en: "From 3 to 6, the risk is *moderate.*", nl: "Bij 3 tot 6 is het risico *matig.*", de: "Bei 3 bis 6 ist das Risiko *mittel.*", es: "De 3 a 6, el riesgo es *moderado.*", fr: "De 3 à 6, le risque est *modéré.*", pt: "De 3 a 6, o risco é *moderado.*", tr: "3 ile 6 arası risk *orta.*" }
+        - { en: "From 7 on, it *keeps climbing.*", nl: "Vanaf 7 *blijft het stijgen.*", de: "Ab 7 *steigt es immer weiter.*", es: "Desde 7, *sigue subiendo.*", fr: "Dès 7, il *ne cesse de monter.*", pt: "A partir de 7, *continua a subir.*", tr: "7'den sonra *artmaya devam eder.*" }
+      payoff: { en: "Count *every glass* in your week.", nl: "Tel *elk glas* mee in je week.", de: "Zähl *jedes Glas* in deiner Woche.", es: "Cuenta *cada copa* de tu semana.", fr: "Compte *chaque verre* de ta semaine.", pt: "Conta *cada copo* da tua semana.", tr: "Haftandaki *her kadehi* say." }
+      vakjes:
+        bewijs:
+          ref: 1
+          bron: "2 standard drinks or less per week: low … 3 to 6 standard drinks per week: moderate … 7 standard drinks or more per week: increasingly high"
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "drinks a week", nl: "drankjes per week", de: "Drinks pro Woche", es: "copas por semana", fr: "verres par semaine", pt: "bebidas por semana", tr: "haftalık içki" }
+          van: 0.5
+          tot: 10.5
+          streepjes:
+            - op: 1
+            - op: 2
+            - op: 3
+            - op: 4
+            - op: 5
+            - op: 6
+            - op: 7
+            - op: 8
+            - op: 9
+            - op: 10
+        lijn:
+          knik: 10.5
+          label: { en: "risk", nl: "risico", de: "Risiko", es: "riesgo", fr: "risque", pt: "risco", tr: "risk" }
+          regel: 1
+        banden:
+          - van: 0.5
+            tot: 2.5
+            label: { en: "low", nl: "laag", de: "niedrig", es: "bajo", fr: "faible", pt: "baixo", tr: "düşük" }
+            regel: 1
+          - van: 2.5
+            tot: 6.5
+            label: { en: "moderate", nl: "matig", de: "mittel", es: "moderado", fr: "modéré", pt: "moderado", tr: "orta" }
+            regel: 2
+          - van: 6.5
+            tot: 10.5
+            label: { en: "high", nl: "hoog", de: "hoch", es: "alto", fr: "élevé", pt: "alto", tr: "yüksek" }
+            regel: 3
 
   - key: per-avond
     kind: fact
@@ -79,6 +129,34 @@ tips:
     tr:
       title: "%24 daha az"
       body: "Efsane: protein aşırı içmeyi telafi eder. Küçük bir çalışmada çok alkol, kas yapımını yine %24 düşürdü."
+    film:
+      v: 2
+      reviewed: "10615f3bc34c6a61"
+      nr: 11
+      vorm: "verhaal"
+      categorie: "eiwit"
+      haak: { en: "Does protein cancel out a night of drinking?", nl: "Maakt eiwit een avond drinken goed?", de: "Macht Protein einen Trinkabend wett?", es: "¿La proteína compensa una noche de copas?", fr: "Les protéines rattrapent-elles une soirée arrosée ?", pt: "A proteína compensa uma noite a beber?", tr: "Protein bir içki gecesini telafi eder mi?" }
+      regels:
+        - { en: "Not after a *heavy night.*", nl: "Niet na een *flinke avond.*", de: "Nicht nach einem *heftigen Abend.*", es: "No tras una *noche fuerte.*", fr: "Pas après une *grosse soirée.*", pt: "Não depois de uma *noite pesada.*", tr: "*Ağır bir geceden* sonra hayır." }
+        - { en: "Eight men drank *heavily* after training.", nl: "Acht mannen *dronken flink* na de training.", de: "Acht Männer *tranken viel* nach dem Training.", es: "Ocho hombres *bebieron mucho* tras entrenar.", fr: "Huit hommes ont *beaucoup bu* après l'entraînement.", pt: "Oito homens *beberam muito* após o treino.", tr: "Sekiz adam antrenmandan sonra *çok içti.*" }
+        - { en: "Even with protein, muscle building fell *24%.*", nl: "Zelfs met eiwit daalde spieropbouw *24%.*", de: "Selbst mit Protein sank der Muskelaufbau *24 %.*", es: "Aun con proteína, la síntesis bajó un *24 %.*", fr: "Avec protéines, la synthèse musculaire a chuté de *24 %.*", pt: "Mesmo com proteína, a síntese caiu *24%.*", tr: "Proteinle bile kas yapımı *%24* düştü." }
+        - { en: "One or two drinks *weren't tested.*", nl: "Eén of twee drankjes is *niet getest.*", de: "Ein oder zwei Drinks wurden *nicht getestet.*", es: "Una o dos copas *no se probaron.*", fr: "Un ou deux verres n'ont *pas été testés.*", pt: "Um ou dois copos *não foram testados.*", tr: "Bir iki kadeh *test edilmedi.*" }
+      payoff: { en: "So I'd *skip the binge* after training.", nl: "Dus ik zou *niet doorzakken* na de training.", de: "Ich würde nach dem Training *nicht durchzechen.*", es: "Yo *no me pasaría* tras entrenar.", fr: "*J'éviterais la cuite* après l'entraînement.", pt: "Eu *evitava a bebedeira* depois do treino.", tr: "Ben antrenmandan sonra *içip dağıtmazdım.*" }
+      vakjes:
+        bewijs:
+          ref: 3
+          bron: "eight physically active young men (average age 21) did leg extensions and then cycling … Compared with drinking protein alone, muscle protein synthesis was 24% lower when they also had alcohol with protein … The study says nothing about one or two drinks"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "protein only", nl: "alleen eiwit", de: "nur Protein", es: "solo proteína", fr: "protéines seules", pt: "só proteína", tr: "sadece protein" }
+          waarde: 100
+          regel: 3
+        rechts:
+          label: { en: "with alcohol", nl: "met alcohol", de: "mit Alkohol", es: "con alcohol", fr: "avec alcool", pt: "com álcool", tr: "alkollü" }
+          waarde: 76
+          boven: { en: "24% less", nl: "24% minder", de: "24 % weniger", es: "24 % menos", fr: "24 % de moins", pt: "24% menos", tr: "%24 daha az" }
+          regel: 3
 
   - key: een-of-twee
     kind: fact

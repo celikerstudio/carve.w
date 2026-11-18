@@ -53,23 +53,45 @@ tips:
       title: "8,8 saat"
       body: "Bir modele göre son kahve ile yatış arasında bu kadar olmalı. 23:00'te mi yatıyorsun? O zaman 14:00 civarı bırak."
     film:
-      reviewed: "a8e291096523d11b"
       v: 2
       nr: 2
-      vorm: kort
-      categorie: cafeine
-      haak: { en: "When is your *last coffee?*", nl: "Wanneer drink je je *laatste koffie?*", de: "Wann trinkst du deinen *letzten Kaffee?*", es: "¿Cuándo tomas tu *último café?*", fr: "Quand bois-tu ton *dernier café ?*", pt: "Quando bebes o teu *último café?*", tr: "*Son kahveni* ne zaman içiyorsun?" }
-      dacht: { en: "stop in the evening", nl: "'s avonds stoppen", de: "abends aufhören", es: "parar por la noche", fr: "arrêter le soir", pt: "parar à noite", tr: "akşam bırakmak" }
-      klopt: { en: "stop around 14:00", nl: "rond 14:00 stoppen", de: "bis etwa 14:00", es: "parar hacia las 14:00", fr: "arrêter vers 14 h", pt: "parar por volta das 14:00", tr: "14:00 civarı bırakmak" }
-      zinnen:
-        aanloop: { en: "A model worked this out from *24 studies.*", nl: "Uit *24 studies* rekende een model dit uit.", de: "Ein Modell errechnete es aus *24 Studien.*", es: "Un modelo lo calculó con *24 estudios.*", fr: "Un modèle l'a calculé sur *24 études.*", pt: "Um modelo calculou-o a partir de *24 estudos.*", tr: "Bir model bunu *24 çalışmadan* hesapladı." }
-        uitkomst: { en: "At least *8.8 hours* between coffee and bed.", nl: "Minstens *8,8 uur* tussen laatste koffie en bed.", de: "Mindestens *8,8 Stunden* zwischen letztem Kaffee und Bett.", es: "Al menos *8,8 horas* entre café y cama.", fr: "Au moins *8,8 heures* entre café et coucher.", pt: "Pelo menos *8,8 horas* entre café e cama.", tr: "Kahve ile yatış arasında *en az 8,8 saat.*" }
-      payoff: { en: "In bed at 23:00? Stop *before 14:00.*", nl: "Slaap je om 23:00? Stop *vóór 14:00.*", de: "Um 23:00 im Bett? Hör *vor 14:00* auf.", es: "Cama a las 23:00: para *antes de las 14:00.*", fr: "Couché à 23 h ? Arrête *avant 14 h.*", pt: "Deitas-te às 23:00? Para *antes das 14:00.*", tr: "23:00'te mi yatıyorsun? *14:00'ten önce* bırak." }
-      sub: { en: "A pre-workout needs at least 13.2 hours.", nl: "Een pre-workout heeft minstens 13,2 uur nodig.", de: "Ein Pre-Workout braucht mindestens 13,2 Stunden.", es: "Un pre-entreno necesita al menos 13,2 horas.", fr: "Un pré-workout demande au moins 13,2 heures.", pt: "Um pré-treino precisa de pelo menos 13,2 horas.", tr: "Pre-workout için en az 13,2 saat gerekir." }
+      vorm: "verhaal"
+      categorie: "cafeine"
+      haak: { en: "When should you have your last coffee?", nl: "Wanneer drink je je laatste koffie?", de: "Wann trinkst du deinen letzten Kaffee?", es: "¿Cuándo tomas tu último café?", fr: "Quand boire ton dernier café ?", pt: "Quando beber o teu último café?", tr: "Son kahveni ne zaman içmelisin?" }
+      regels:
+        - { en: "Short answer: *about 9 hours* before bed.", nl: "Kort antwoord: *zo'n 9 uur* voor bedtijd.", de: "Kurze Antwort: *etwa 9 Stunden* vor dem Schlafen.", es: "Respuesta corta: *unas 9 horas* antes de dormir.", fr: "Réponse courte : *environ 9 heures* avant le coucher.", pt: "Resposta curta: *cerca de 9 horas* antes de dormir.", tr: "Kısa cevap: yatmadan *yaklaşık 9 saat* önce." }
+        - { en: "Coffee at 16:00 is *still there at bedtime.*", nl: "Koffie van 16:00 is er *bij bedtijd nog.*", de: "Kaffee um 16:00 ist *beim Schlafen noch da.*", es: "El café de las 16:00 *sigue al dormir.*", fr: "Un café à 16:00 est *encore là au coucher.*", pt: "Um café às 16:00 *ainda está lá ao deitar.*", tr: "16:00'daki kahve *yatarken hâlâ içinde.*" }
+        - { en: "It costs you about *45 minutes* of sleep.", nl: "Dat kost je zo'n *45 minuten* slaap.", de: "Das kostet dich etwa *45 Minuten* Schlaf.", es: "Te cuesta unos *45 minutos* de sueño.", fr: "Ça te coûte environ *45 minutes* de sommeil.", pt: "Custa-te cerca de *45 minutos* de sono.", tr: "Bu sana yaklaşık *45 dakika* uykuya mal olur." }
+      payoff: { en: "In bed at 23:00? *Stop by 14:00.*", nl: "Om 23:00 naar bed? *Stop om 14:00.*", de: "Um 23:00 ins Bett? *Stopp um 14:00.*", es: "¿Duermes a las 23:00? *Para a las 14:00.*", fr: "Couché à 23:00 ? *Arrête à 14:00.*", pt: "Deitas-te às 23:00? *Pára às 14:00.*", tr: "23:00'te mi yatıyorsun? *14:00'te bırak.*" }
       vakjes:
         bewijs:
           ref: 3
           bron: "A review of 24 studies found that caffeine cut total sleep by 45 minutes on average … at least 8.8 hours for a cup of coffee (107 mg) and at least 13.2 hours for a standard serving of pre-workout (217.5 mg) … For a bedtime of 23:00, that means coffee before about 14:00"
+      scene:
+        sjabloon: "tijdlijn"
+        as:
+          label: { en: "time", nl: "tijd", de: "Zeit", es: "tiempo", fr: "temps", pt: "tempo", tr: "zaman" }
+          van: "13:00"
+          tot: "24:00"
+          streepjes:
+            - op: "14:00"
+            - op: "16:00"
+            - op: "23:00"
+        lijn:
+          soort: "halfwaarde"
+          uur: 5
+          begin: "16:00"
+        moment:
+          op: "23:00"
+          label: { en: "bed", nl: "bed", de: "Bett", es: "cama", fr: "coucher", pt: "cama", tr: "yatak" }
+          regel: 2
+        stip:
+          label: { en: "still in you", nl: "nog in je", de: "noch in dir", es: "aún en ti", fr: "encore en toi", pt: "ainda em ti", tr: "hâlâ içinde" }
+          regel: 2
+          na: { en: "much less", nl: "veel minder", de: "viel weniger", es: "mucho menos", fr: "bien moins", pt: "muito menos", tr: "çok daha az" }
+        verschuif:
+          naar: "14:00"
+          regel: "payoff"
 
   - key: slaapmutsje
     kind: myth
@@ -97,7 +119,7 @@ tips:
       title: "Yatmadan bir kadeh"
       body: "Efsane: yatmadan içmek uyutur. Yaklaşık iki kadehten itibaren alkol REM uykusunu geciktirip kısaltır."
     film:
-      reviewed: "8c0b9d90866b28b0"
+      reviewed: "a476c732c2391886"
       v: 2
       nr: 105
       vorm: kort
@@ -142,7 +164,7 @@ tips:
       title: "Akşam antrenmanı"
       body: "Efsane: uykunu mahveder. 23 çalışmada etmedi. Yatmaya bir saatten az kala biten sert antrenman edebilir."
     film:
-      reviewed: "a2a25b12ecdf168a"
+      reviewed: "c3ac259f7a6b4f99"
       v: 2
       nr: 104
       vorm: kort

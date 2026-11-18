@@ -27,24 +27,38 @@ tips:
       title: "24 saat"
       body: "Efsane: antrenmandan sonraki bir saatte protein ye. Kaslar 24 saate kadar daha duyarlı kalır, giderek azalarak."
     film:
-      reviewed: "4a7bd9433d2e875b"
       v: 2
       nr: 3
-      vorm: kort
-      categorie: eiwit
-      mythe: true
-      haak: { en: "Protein must go in *within an hour* of training.", nl: "Eiwit moet *binnen een uur* na je training.", de: "Protein muss *innerhalb einer Stunde* nach dem Training rein.", es: "La proteína debe entrar *en la hora* tras entrenar.", fr: "Les protéines doivent passer *dans l'heure* après la séance.", pt: "A proteína tem de entrar *na hora* a seguir ao treino.", tr: "Protein antrenmandan sonra *bir saat içinde* alınmalı." }
-      dacht: { en: "within an hour", nl: "binnen een uur", de: "innerhalb einer Stunde", es: "en la primera hora", fr: "dans l'heure", pt: "na primeira hora", tr: "bir saat içinde" }
-      klopt: { en: "up to 24 hours", nl: "tot 24 uur", de: "bis zu 24 Stunden", es: "hasta 24 horas", fr: "jusqu'à 24 heures", pt: "até 24 horas", tr: "24 saate kadar" }
-      zinnen:
-        aanloop: { en: "*65 trials* found no benefit from timing.", nl: "*65 studies* zagen geen voordeel van timing.", de: "*65 Studien* sahen keinen Vorteil durch Timing.", es: "*65 estudios* no vieron ventaja por el momento.", fr: "*65 études* n'ont vu aucun avantage du timing.", pt: "*65 estudos* não viram vantagem no momento.", tr: "*65 çalışma* zamanlamadan fayda görmedi." }
-        uitkomst: { en: "Muscles stay responsive *for up to 24 hours.*", nl: "Spieren blijven *tot 24 uur* gevoelig voor eiwit.", de: "Muskeln bleiben *bis zu 24 Stunden* empfänglich.", es: "El músculo sigue receptivo *hasta 24 horas.*", fr: "Le muscle reste réceptif *jusqu'à 24 heures.*", pt: "O músculo fica recetivo *até 24 horas.*", tr: "Kaslar *24 saate kadar* duyarlı kalır." }
-      payoff: { en: "Eat *20 to 40 g* of protein after.", nl: "Eet erna *20 tot 40 g* eiwit.", de: "Iss danach *20 bis 40 g* Protein.", es: "Come después *20 a 40 g* de proteína.", fr: "Mange ensuite *20 à 40 g* de protéines.", pt: "Come depois *20 a 40 g* de proteína.", tr: "Sonra *20-40 g* protein ye." }
-      sub: { en: "Waiting an hour or two for dinner is fine.", nl: "Een uur of twee wachten op avondeten kan prima.", de: "Ein, zwei Stunden bis zum Abendessen sind okay.", es: "Esperar una o dos horas a la cena está bien.", fr: "Attendre une ou deux heures pour dîner, c'est bon.", pt: "Esperar uma ou duas horas pelo jantar é ok.", tr: "Akşam yemeği için bir iki saat beklemek olur." }
+      vorm: "verhaal"
+      categorie: "eiwit"
+      haak: { en: "Do you need protein within an hour of training?", nl: "Moet je binnen een uur na training eiwit eten?", de: "Brauchst du Protein in der Stunde nach dem Training?", es: "¿Necesitas proteína en la hora tras entrenar?", fr: "Faut-il des protéines dans l'heure après l'entraînement ?", pt: "Precisas de proteína na hora após treinar?", tr: "Antrenmandan sonraki saatte protein şart mı?" }
+      regels:
+        - { en: "Short answer: *no.*", nl: "Kort antwoord: *nee.*", de: "Kurze Antwort: *nein.*", es: "Respuesta corta: *no.*", fr: "Réponse courte : *non.*", pt: "Resposta curta: *não.*", tr: "Kısa cevap: *hayır.*" }
+        - { en: "Muscles stay ready *for up to a day.*", nl: "Je spieren blijven *tot een dag* ontvankelijk.", de: "Deine Muskeln bleiben *bis zu einem Tag* bereit.", es: "Tus músculos siguen listos *hasta un día.*", fr: "Tes muscles restent prêts *jusqu'à un jour.*", pt: "Os músculos ficam prontos *até um dia.*", tr: "Kasların *bir güne kadar* hazır kalır." }
+        - { en: "Timing made *no difference* in 65 trials.", nl: "Timing maakte *geen verschil* in 65 studies.", de: "Das Timing machte *keinen Unterschied* in 65 Studien.", es: "El momento *no cambió nada* en 65 estudios.", fr: "Le moment *n'a rien changé* dans 65 essais.", pt: "O momento *não fez diferença* em 65 estudos.", tr: "65 çalışmada zamanlama *fark yaratmadı.*" }
+      payoff: { en: "I'd just get *20 to 40 grams* after.", nl: "Ik zou gewoon *20 tot 40 gram* nemen.", de: "Ich würde einfach *20 bis 40 Gramm* essen.", es: "Yo tomaría *20 a 40 gramos* después.", fr: "Je prendrais juste *20 à 40 grammes* après.", pt: "Eu comeria *20 a 40 gramas* depois.", tr: "Ben sonrasında *20 ila 40 gram* alırdım." }
       vakjes:
         bewijs:
           ref: 2
           bron: "muscle is sensitized to protein for up to 24 hours after resistance exercise … A later review of 65 trials found that extra protein increased lean mass in adults, with no benefit from any particular timing … The ISSN advises 20 to 40 g of a high-quality protein"
+      scene:
+        sjabloon: "tijdlijn"
+        as:
+          label: { en: "hours", nl: "uren", de: "Stunden", es: "horas", fr: "heures", pt: "horas", tr: "saat" }
+          van: 0
+          tot: 24
+          streepjes:
+            - op: 0
+            - op: 24
+        lijn:
+          soort: "daalt"
+        moment:
+          op: 0
+          label: { en: "training", nl: "training", de: "Training", es: "entreno", fr: "séance", pt: "treino", tr: "antrenman" }
+          regel: 2
+        stip:
+          label: { en: "muscles ready", nl: "spieren klaar", de: "Muskeln bereit", es: "músculos listos", fr: "muscles prêts", pt: "músculos prontos", tr: "kaslar hazır" }
+          regel: 2
 
   - key: hoeveel-eiwit
     kind: fact
@@ -125,7 +139,7 @@ tips:
       title: "50 g karbonhidrat"
       body: "Efsane: büyümek için antrenman sonrası karbonhidrat şart. 25 g whey'e eklemek kas yapımını artırmadı."
     film:
-      reviewed: "c9da1cd47015235d"
+      reviewed: "02eb6ed0a2c9afb1"
       v: 2
       nr: 84
       vorm: kort

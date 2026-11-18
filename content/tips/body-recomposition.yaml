@@ -135,24 +135,37 @@ tips:
       title: "Açıkta güçlenmek"
       body: "Efsane: kalori açığında güçlenemezsin. Çalışmalarda güç, açık olmadan neredeyse aynı arttı."
     film:
-      reviewed: "a4acf8858b80e895"
       v: 2
       nr: 1
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "In a deficit, you *can't get stronger.*", nl: "In een tekort word je *niet sterker.*", de: "Im Defizit wirst du *nicht stärker.*", es: "En déficit no *te haces más fuerte.*", fr: "En déficit, tu ne *deviens pas plus fort.*", pt: "Em défice não *ficas mais forte.*", tr: "Kalori açığında *güçlenemezsin.*" }
-      dacht: { en: "no strength gain", nl: "geen krachtwinst", de: "kein Kraftzuwachs", es: "sin ganar fuerza", fr: "pas de gain de force", pt: "sem ganho de força", tr: "güç artışı yok" }
-      klopt: { en: "similar strength gain", nl: "vergelijkbare krachtwinst", de: "ähnlicher Kraftzuwachs", es: "ganancia de fuerza similar", fr: "gain de force similaire", pt: "ganho de força semelhante", tr: "benzer güç artışı" }
-      zinnen:
-        aanloop: { en: "Trials compared *lifting with and without a deficit.*", nl: "Studies vergeleken *tillen met en zonder tekort.*", de: "Studien verglichen *Training mit und ohne Defizit.*", es: "Estudios compararon *entrenar con y sin déficit.*", fr: "Des essais ont comparé *la muscu avec et sans déficit.*", pt: "Estudos compararam *treinar com e sem défice.*", tr: "Çalışmalar antrenmanı *kalori açığıyla ve açıksız* karşılaştırdı." }
-        uitkomst: { en: "Strength gains were *comparable,* deficit or not.", nl: "Krachtwinst was *vergelijkbaar,* ook in een tekort.", de: "Der Kraftzuwachs war *vergleichbar,* mit oder ohne Defizit.", es: "Ganar fuerza fue *comparable,* con o sin déficit.", fr: "Le gain de force était *comparable,* avec ou sans déficit.", pt: "Ganhar força foi *comparável,* com ou sem défice.", tr: "Güç artışı *benzerdi,* açık olsa da olmasa da." }
-      payoff: { en: "Keep lifting and add *weight or reps.*", nl: "Blijf tillen en voeg *gewicht of herhalingen* toe.", de: "Trainiere weiter und steigere *Gewicht oder Wiederholungen.*", es: "Sigue entrenando y suma *peso o repeticiones.*", fr: "Continue de soulever et ajoute *du poids ou des reps.*", pt: "Continua a treinar e aumenta *peso ou repetições.*", tr: "Kaldırmaya devam et, *ağırlık ya da tekrar* ekle." }
-      sub: { en: "Lean mass did grow less, though.", nl: "Wel groeide de magere massa minder.", de: "Die fettfreie Masse wuchs allerdings weniger.", es: "Eso sí, la masa magra creció menos.", fr: "La masse maigre, elle, a moins progressé.", pt: "A massa magra, sim, cresceu menos.", tr: "Yağsız kütle ise daha az arttı." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Can you get stronger while cutting?", nl: "Kun je sterker worden tijdens een cut?", de: "Kannst du in einer Diät stärker werden?", es: "¿Puedes ganar fuerza mientras haces definición?", fr: "Peut-on devenir plus fort pendant une sèche ?", pt: "Dá para ficar mais forte em défice?", tr: "Kalori açığındayken güçlenebilir misin?" }
+      regels:
+        - { en: "Short answer: *yes.*", nl: "Kort antwoord: *ja.*", de: "Kurze Antwort: *ja.*", es: "Respuesta corta: *sí.*", fr: "Réponse courte : *oui.*", pt: "Resposta curta: *sim.*", tr: "Kısa cevap: *evet.*" }
+        - { en: "When you cut, your strength *still goes up.*", nl: "Tijdens een cut *word je nog sterker.*", de: "In der Diät *wächst deine Kraft weiter.*", es: "En definición, tu fuerza *sigue subiendo.*", fr: "En sèche, ta force *continue de monter.*", pt: "Em défice, a tua força *continua a subir.*", tr: "Kalori açığında gücün *artmaya devam eder.*" }
+        - { en: "It rises about as fast as *eating normally.*", nl: "Ongeveer even snel als *wanneer je normaal eet.*", de: "Etwa so schnell wie *bei normalem Essen.*", es: "Casi tan rápido como *comiendo normal.*", fr: "Presque aussi vite qu'en *mangeant normalement.*", pt: "Quase tão rápido como *a comer normalmente.*", tr: "Neredeyse normal yemek kadar *hızlı artar.*" }
+        - { en: "Your muscle does *grow slower.*", nl: "Je spieren *groeien wel langzamer.*", de: "Deine Muskeln *wachsen aber langsamer.*", es: "Tus músculos sí *crecen más despacio.*", fr: "Tes muscles *grossissent plus lentement.*", pt: "Os teus músculos *crescem mais devagar.*", tr: "Kasların ise *daha yavaş büyür.*" }
+      payoff: { en: "So I'd *keep lifting heavy* while you cut.", nl: "Dus ik zou *zwaar blijven tillen.*", de: "Ich würde also *weiter schwer trainieren.*", es: "Yo *seguiría levantando pesado.*", fr: "Moi, je *continuerais à soulever lourd.*", pt: "Eu *continuaria a treinar pesado.*", tr: "Ben olsam *ağır kaldırmaya devam ederdim.*" }
       vakjes:
         bewijs:
           ref: 7
           bron: "found that lean mass gains were impaired compared with lifting without a deficit, while strength gains were comparable"
+      scene:
+        sjabloon: "tijdlijn"
+        as:
+          label: { en: "time", nl: "tijd", de: "Zeit", es: "tiempo", fr: "temps", pt: "tempo", tr: "zaman" }
+          van: 0
+          tot: 10
+        lijn:
+          soort: "stijgt"
+        moment:
+          op: 4.3
+          label: { en: "you start cutting", nl: "cut begint", de: "Diät beginnt", es: "empiezas la definición", fr: "la sèche commence", pt: "começa o défice", tr: "diyet başlar" }
+          regel: 2
+        stip:
+          label: { en: "your strength", nl: "je kracht", de: "deine Kraft", es: "tu fuerza", fr: "ta force", pt: "a tua força", tr: "gücün" }
+          regel: 2
+        puls: "payoff"
 
   - key: wie-het-lukt
     kind: fact

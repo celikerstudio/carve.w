@@ -159,24 +159,42 @@ tips:
       title: "64 g"
       body: "Efsane: kilo başına 0,8 g yeter. 80 kiloda bu, antrenman yapıyorsan ihtiyacının yarısı."
     film:
-      reviewed: "05d11f2b3345df1e"
       v: 2
       nr: 4
-      vorm: kort
-      categorie: eiwit
-      mythe: true
-      haak: { en: "If you train, 0.8 g per kg is *enough.*", nl: "Als je traint is 0,8 g per kilo *genoeg.*", de: "Wer trainiert, kommt mit 0,8 g pro kg *aus.*", es: "Si entrenas, 0,8 g por kg es *suficiente.*", fr: "Si tu t'entraînes, 0,8 g par kg *suffit.*", pt: "Se treinas, 0,8 g por kg é *suficiente.*", tr: "Antrenman yapıyorsan kilo başına 0,8 g *yeter.*" }
-      dacht: { en: "0.8 g per kg", nl: "0,8 g per kilo", de: "0,8 g pro kg", es: "0,8 g por kg", fr: "0,8 g par kg", pt: "0,8 g por kg", tr: "kilo başına 0,8 g" }
-      klopt: { en: "1.6–2.2 g per kg", nl: "1,6–2,2 g per kilo", de: "1,6–2,2 g pro kg", es: "1,6–2,2 g por kg", fr: "1,6–2,2 g par kg", pt: "1,6–2,2 g por kg", tr: "kilo başına 1,6–2,2 g" }
-      zinnen:
-        aanloop: { en: "*49 trials* paired protein with lifting.", nl: "*49 studies* combineerden eiwit met krachttraining.", de: "*49 Studien* kombinierten Protein mit Krafttraining.", es: "*49 estudios* unieron proteína y pesas.", fr: "*49 études* ont associé protéines et musculation.", pt: "*49 estudos* juntaram proteína e treino de força.", tr: "*49 çalışma* proteini kuvvet antrenmanıyla birleştirdi." }
-        uitkomst: { en: "Gains levelled off around *1.6 g per kg.*", nl: "Spiergroei vlakte af rond *1,6 g per kilo.*", de: "Bei etwa *1,6 g pro kg* flachte es ab.", es: "La ganancia se estancó hacia *1,6 g por kg.*", fr: "Le gain plafonnait vers *1,6 g par kg.*", pt: "O ganho estabilizou perto de *1,6 g por kg.*", tr: "Kazanç *kilo başına 1,6 g* civarında düzleşti." }
-      payoff: { en: "Aim for *1.6 to 2.2 g* per kg.", nl: "Mik op *1,6 tot 2,2 g* per kilo.", de: "Peile *1,6 bis 2,2 g* pro kg an.", es: "Apunta a *1,6 a 2,2 g* por kg.", fr: "Vise *1,6 à 2,2 g* par kg.", pt: "Aponta a *1,6 a 2,2 g* por kg.", tr: "Kilo başına *1,6-2,2 g* hedefle." }
-      sub: { en: "At 80 kg that is 128 to 176 g.", nl: "Bij 80 kilo is dat 128 tot 176 gram.", de: "Bei 80 kg sind das 128 bis 176 g.", es: "Con 80 kg son 128 a 176 g.", fr: "À 80 kg, ça fait 128 à 176 g.", pt: "Com 80 kg são 128 a 176 g.", tr: "80 kiloda bu 128-176 g eder." }
+      vorm: "verhaal"
+      categorie: "eiwit"
+      haak: { en: "Is 0.8 g of protein per kg enough?", nl: "Is 0,8 g eiwit per kilo genoeg?", de: "Reichen 0,8 g Protein pro Kilo?", es: "¿Bastan 0,8 g de proteína por kilo?", fr: "0,8 g de protéines par kilo, ça suffit ?", pt: "0,8 g de proteína por quilo chega?", tr: "Kilo başına 0,8 g protein yeterli mi?" }
+      regels:
+        - { en: "Short answer: *not if you train.*", nl: "Kort antwoord: *niet als je traint.*", de: "Kurze Antwort: *nicht, wenn du trainierst.*", es: "Respuesta corta: *no si entrenas.*", fr: "Réponse courte : *pas si tu t'entraînes.*", pt: "Resposta curta: *não se treinares.*", tr: "Kısa cevap: *antrenman yapıyorsan hayır.*" }
+        - { en: "Muscle gains keep rising *up to 1.6 grams.*", nl: "Spiergroei blijft stijgen *tot 1,6 gram.*", de: "Der Muskelzuwachs steigt *bis 1,6 Gramm.*", es: "La ganancia muscular sube *hasta 1,6 gramos.*", fr: "Le gain musculaire monte *jusqu'à 1,6 gramme.*", pt: "O ganho muscular sobe *até 1,6 gramas.*", tr: "Kas kazancı *1,6 grama kadar* artar." }
+        - { en: "0.8 grams is *only halfway there.*", nl: "0,8 gram is *maar de helft.*", de: "0,8 Gramm sind *nur die Hälfte.*", es: "0,8 gramos es *solo la mitad.*", fr: "0,8 gramme, c'est *la moitié seulement.*", pt: "0,8 gramas é *só metade.*", tr: "0,8 gram *sadece yarısı.*" }
+      payoff: { en: "I'd eat *1.6 to 2.2 g* per kilo.", nl: "Ik eet *1,6 tot 2,2 g* per kilo.", de: "Ich würde *1,6 bis 2,2 g* pro Kilo essen.", es: "Yo comería *1,6 a 2,2 g* por kilo.", fr: "Je mangerais *1,6 à 2,2 g* par kilo.", pt: "Eu comeria *1,6 a 2,2 g* por quilo.", tr: "Ben kilo başına *1,6 ila 2,2 g* yerdim." }
       vakjes:
         bewijs:
           ref: 2
           bron: "A large meta-analysis of 49 trials found that muscle gains from lifting stopped rising above about 1.6 g per kg a day … To build muscle, eat about 1.6 to 2.2 g of protein per kg of bodyweight a day … For an 80 kg person that is 128 to 176 g … The official recommended daily allowance (RDA) is 0.8 g per kg a day"
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "protein per kg", nl: "eiwit per kilo", de: "Protein pro Kilo", es: "proteína por kilo", fr: "protéines par kilo", pt: "proteína por quilo", tr: "kilo başına protein" }
+          van: 0
+          tot: 2.4
+          streepjes:
+            - op: 0.8
+            - op: 1.6
+            - op: 2.2
+        lijn:
+          knik: 1.6
+          label: { en: "muscle gains", nl: "spiergroei", de: "Muskelzuwachs", es: "ganancia muscular", fr: "gain musculaire", pt: "ganho muscular", tr: "kas kazancı" }
+          regel: 2
+        punt:
+          op: 0.8
+          label: { en: "halfway", nl: "halverwege", de: "halbe Strecke", es: "a mitad", fr: "à mi-chemin", pt: "a meio", tr: "yarı yolda" }
+          regel: 3
+        banden:
+          - van: 1.6
+            tot: 2.2
+            regel: "payoff"
 
   - key: afvlakking
     kind: fact

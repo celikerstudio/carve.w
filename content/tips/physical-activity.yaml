@@ -130,6 +130,48 @@ tips:
     tr:
       title: "10.000 adım"
       body: "Efsane: günde 10.000 adım şart. Risk 60 yaş üstünde 6.000-8.000'e, gençlerde 8.000-10.000'e kadar düştü."
+    film:
+      v: 2
+      nr: 5
+      vorm: "verhaal"
+      categorie: "stappen"
+      haak: { en: "Do you need 10,000 steps a day?", nl: "Heb je 10.000 stappen per dag nodig?", de: "Brauchst du 10.000 Schritte am Tag?", es: "¿Necesitas 10.000 pasos al día?", fr: "Faut-il 10 000 pas par jour ?", pt: "Precisas de 10 mil passos por dia?", tr: "Günde 10.000 adım gerekli mi?" }
+      regels:
+        - { en: "Short answer: *not really.*", nl: "Kort antwoord: *niet echt.*", de: "Kurze Antwort: *nicht wirklich.*", es: "Respuesta corta: *no realmente.*", fr: "Réponse courte : *pas vraiment.*", pt: "Resposta curta: *nem por isso.*", tr: "Kısa cevap: *pek değil.*" }
+        - { en: "The benefit *levels off* before that.", nl: "De winst *vlakt eerder af.*", de: "Der Nutzen *flacht vorher ab.*", es: "El beneficio *se estanca* antes.", fr: "Le bénéfice *plafonne* avant.", pt: "O benefício *estabiliza* antes disso.", tr: "Fayda bundan önce *düzleşir.*" }
+        - { en: "Around *8,000 to 10,000* if you're younger.", nl: "Rond *8.000 tot 10.000* als je jonger bent.", de: "Etwa *8.000 bis 10.000*, wenn du jünger bist.", es: "Unos *8.000 a 10.000* si eres joven.", fr: "Vers *8 000 à 10 000* si tu es jeune.", pt: "Cerca de *8 a 10 mil* se fores novo.", tr: "Gençsen *8.000 ila 10.000* civarı." }
+        - { en: "And *6,000 to 8,000* from 60 on.", nl: "En *6.000 tot 8.000* vanaf je 60e.", de: "Ab 60 sind es *6.000 bis 8.000.*", es: "Y *6.000 a 8.000* desde los 60.", fr: "Et *6 000 à 8 000* dès 60 ans.", pt: "E *6 a 8 mil* a partir dos 60.", tr: "60 yaştan sonra *6.000 ila 8.000.*" }
+      payoff: { en: "So I'd stop *chasing 10,000* exactly.", nl: "Dus ik zou *niet op 10.000 jagen.*", de: "Ich würde *nicht 10.000 nachjagen.*", es: "Yo *no perseguiría los 10.000.*", fr: "Moi, je *ne viserais pas 10 000.*", pt: "Eu *não perseguiria os 10 mil.*", tr: "Ben *10.000'in peşine düşmezdim.*" }
+      vakjes:
+        bewijs:
+          ref: 2
+          bron: "Risk fell as steps went up, until about 6,000 to 8,000 steps a day in people aged 60 and over, and until about 8,000 to 10,000 steps in younger adults … The 10,000 steps you hear about is not a magic line"
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "steps a day", nl: "stappen per dag", de: "Schritte pro Tag", es: "pasos al día", fr: "pas par jour", pt: "passos por dia", tr: "günlük adım" }
+          van: 0
+          tot: 12
+          streepjes:
+            - op: 6
+              label: "6k"
+            - op: 8
+              label: "8k"
+            - op: 10
+              label: "10k"
+        lijn:
+          knik: 8
+          label: { en: "benefit", nl: "winst", de: "Nutzen", es: "beneficio", fr: "bénéfice", pt: "benefício", tr: "fayda" }
+          regel: 2
+        banden:
+          - van: 8
+            tot: 10
+            label: { en: "younger", nl: "jonger", de: "jünger", es: "joven", fr: "jeune", pt: "jovem", tr: "genç" }
+            regel: 3
+          - van: 6
+            tot: 8
+            label: { en: "60+", nl: "60+", de: "60+", es: "60+", fr: "60+", pt: "60+", tr: "60+" }
+            regel: 4
 
   - key: korte-stukjes
     kind: myth
@@ -157,24 +199,27 @@ tips:
       title: "10 dakikadan kısa"
       body: "Efsane: kısa hareketler sayılmaz. DSÖ 2020'den beri her süreyi sayıyor. Üç kez 5 dakika, bir kez 15 gibi."
     film:
-      reviewed: "b501062b89e5c59b"
       v: 2
       nr: 6
-      vorm: kort
-      categorie: stappen
-      mythe: true
-      haak: { en: "Short bouts of exercise *don't count.*", nl: "Korte stukjes bewegen *tellen niet mee.*", de: "Kurze Bewegungseinheiten *zählen nicht.*", es: "Los ratos cortos de ejercicio *no cuentan.*", fr: "Les courtes séances *ne comptent pas.*", pt: "Os treinos curtos *não contam.*", tr: "Kısa hareketler *sayılmaz.*" }
-      dacht: { en: "only from 10 minutes", nl: "pas vanaf 10 minuten", de: "erst ab 10 Minuten", es: "solo desde 10 minutos", fr: "dès 10 minutes seulement", pt: "só a partir de 10 minutos", tr: "ancak 10 dakikadan sonra" }
-      klopt: { en: "any length counts", nl: "elke duur telt", de: "jede Dauer zählt", es: "cualquier duración cuenta", fr: "toute durée compte", pt: "qualquer duração conta", tr: "her süre sayılır" }
-      zinnen:
-        aanloop: { en: "In *2020* the WHO dropped that minimum.", nl: "In *2020* schrapte de WHO het minimum.", de: "Die WHO strich das Minimum *2020.*", es: "En *2020* la OMS quitó ese mínimo.", fr: "En *2020*, l'OMS a supprimé ce minimum.", pt: "Em *2020* a OMS retirou esse mínimo.", tr: "DSÖ bu alt sınırı *2020'de* kaldırdı." }
-        uitkomst: { en: "Three 5-minute walks count *as 15 minutes.*", nl: "Drie keer 5 minuten telt *als 15 minuten.*", de: "Dreimal 5 Minuten zählt *wie 15 Minuten.*", es: "Tres de 5 minutos cuentan *como 15 minutos.*", fr: "Trois fois 5 minutes comptent *comme 15 minutes.*", pt: "Três de 5 minutos contam *como 15 minutos.*", tr: "Üç kez 5 dakika *15 dakika* sayılır." }
-      payoff: { en: "Take the stairs or walk *a quick lap.*", nl: "Neem de trap of loop *een snel rondje.*", de: "Nimm die Treppe oder geh *eine schnelle Runde.*", es: "Sube por la escalera o da *una vuelta rápida.*", fr: "Prends l'escalier ou fais *un tour rapide.*", pt: "Sobe as escadas ou dá *uma volta rápida.*", tr: "Merdiveni kullan ya da *hızlı bir tur* at." }
-      sub: { en: "Keep it brisk: a 5 or 6 out of 10.", nl: "Houd het tempo stevig, 5 of 6 uit 10.", de: "Zügig bleiben: 5 oder 6 von 10.", es: "A buen ritmo: un 5 o 6 sobre 10.", fr: "Reste soutenu : 5 ou 6 sur 10.", pt: "Mantém o ritmo: 5 ou 6 em 10.", tr: "Tempoyu yüksek tut: 10 üzerinden 5-6." }
+      vorm: "verhaal"
+      categorie: "stappen"
+      haak: { en: "Do short walks count?", nl: "Tellen korte wandelingen mee?", de: "Zählen kurze Spaziergänge?", es: "¿Cuentan los paseos cortos?", fr: "Les petites marches comptent-elles ?", pt: "As caminhadas curtas contam?", tr: "Kısa yürüyüşler sayılır mı?" }
+      regels:
+        - { en: "Short answer: *yes.*", nl: "Kort antwoord: *ja.*", de: "Kurze Antwort: *ja.*", es: "Respuesta corta: *sí.*", fr: "Réponse courte : *oui.*", pt: "Resposta curta: *sim.*", tr: "Kısa cevap: *evet.*" }
+        - { en: "Since 2020, the WHO counts *any length.*", nl: "Sinds 2020 telt de WHO *elke duur.*", de: "Seit 2020 zählt die WHO *jede Dauer.*", es: "Desde 2020, la OMS cuenta *cualquier duración.*", fr: "Depuis 2020, l'OMS compte *toute durée.*", pt: "Desde 2020, a OMS conta *qualquer duração.*", tr: "2020'den beri DSÖ *her süreyi sayar.*" }
+        - { en: "Three 5-minute walks *equal one of 15.*", nl: "Drie keer 5 minuten *is één keer 15.*", de: "Dreimal 5 Minuten *sind einmal 15.*", es: "Tres paseos de 5 minutos *valen uno de 15.*", fr: "Trois marches de 5 minutes *valent une de 15.*", pt: "Três caminhadas de 5 minutos *valem uma de 15.*", tr: "Üç kez 5 dakika *bir kez 15 eder.*" }
+      payoff: { en: "So I'd take *the stairs* whenever I can.", nl: "Dus ik neem *de trap* waar het kan.", de: "Ich nehme also *die Treppe*, wann immer es geht.", es: "Yo tomo *las escaleras* siempre que puedo.", fr: "Je prends *l'escalier* dès que je peux.", pt: "Eu subo *as escadas* sempre que posso.", tr: "Ben fırsat buldukça *merdiveni* kullanırım." }
       vakjes:
         bewijs:
           ref: 1
           bron: "activity only counted in bouts of at least 10 minutes. The 2020 guideline dropped that rule … three 5-minute brisk walks count the same toward your weekly minutes as one 15-minute walk … around a 5 or 6 out of 10"
+      scene:
+        sjabloon: "optellen"
+        voorwerp: "figure-run"
+        aantal: 3
+        stuk: { en: "5 min", nl: "5 min", de: "5 Min.", es: "5 min", fr: "5 min", pt: "5 min", tr: "5 dk" }
+        som: { en: "15 min", nl: "15 min", de: "15 Min.", es: "15 min", fr: "15 min", pt: "15 min", tr: "15 dk" }
+        regel: 3
 
   - key: minder-zitten
     kind: fact

@@ -106,24 +106,33 @@ tips:
       title: "Hafta başı"
       body: "Efsane: yüksek tartı kilo aldın demek. Kilo hafta başında yüksek, sonra düşer. Bu normal."
     film:
-      reviewed: "81e01f2f57fe91b0"
       v: 2
+      reviewed: "a23d0782ab659d7e"
       nr: 89
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "A high weigh-in means *you gained.*", nl: "Een hoge weging betekent *aangekomen.*", de: "Ein hoher Wert heißt: *zugenommen.*", es: "Un peso alto significa *que engordaste.*", fr: "Un chiffre haut veut dire *grossi.*", pt: "Um peso alto significa *que engordaste.*", tr: "Yüksek tartı *kilo aldığın* demek." }
-      dacht: { en: "weight gained", nl: "aangekomen", de: "hoher Wert, zugenommen", es: "peso alto, engordado", fr: "chiffre haut, grossi", pt: "peso alto, engordaste", tr: "yüksek sayı, kilo aldın" }
-      klopt: { en: "a normal weekly swing", nl: "normale weekschommeling", de: "hoher Wert, normale Schwankung", es: "peso alto, variación normal", fr: "chiffre haut, variation normale", pt: "peso alto, variação normal", tr: "yüksek sayı, normal dalgalanma" }
-      zinnen:
-        aanloop: { en: "*80 adults* were weighed across the week.", nl: "*80 volwassenen* werden de hele week gewogen.", de: "*80 Erwachsene* wurden die ganze Woche gewogen.", es: "*80 adultos* se pesaron durante la semana.", fr: "*80 adultes* ont été pesés toute la semaine.", pt: "*80 adultos* foram pesados durante a semana.", tr: "*80 yetişkin* hafta boyunca tartıldı." }
-        uitkomst: { en: "Higher early in the week, lower later: *normal.*", nl: "Begin van de week hoger, later lager: *normaal.*", de: "Wochenanfang höher, später niedriger: *normal.*", es: "Más al inicio de semana, menos después: *normal.*", fr: "Plus haut en début de semaine : *normal.*", pt: "Mais alto no início da semana, depois desce: *normal.*", tr: "Hafta başında yüksek, sonra düşer: *normal.*" }
-      payoff: { en: "Weigh on set days, compare *weekly averages.*", nl: "Weeg op vaste dagen, vergelijk *weekgemiddelden.*", de: "Wiege an festen Tagen, vergleiche *Wochenschnitte.*", es: "Pésate fijo, compara *medias semanales.*", fr: "Pèse-toi les mêmes jours, compare *les moyennes.*", pt: "Pesa-te nos mesmos dias, compara *médias semanais.*", tr: "Aynı günler tart, *haftalık ortalamaları* karşılaştır." }
-      sub: { en: "One weigh-in says little.", nl: "Eén weging zegt weinig.", de: "Eine Wägung sagt wenig.", es: "Un solo pesaje dice poco.", fr: "Une seule pesée dit peu.", pt: "Uma só pesagem diz pouco.", tr: "Tek bir tartı pek bir şey söylemez." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does a high weigh-in mean you gained?", nl: "Betekent een hoge weging dat je bent aangekomen?", de: "Heißt ein hohes Wiegeergebnis, dass du zugenommen hast?", es: "¿Un peso alto significa que has engordado?", fr: "Un poids élevé veut-il dire que tu as grossi ?", pt: "Um peso alto significa que engordaste?", tr: "Yüksek tartı, kilo aldığın anlamına mı gelir?" }
+      regels:
+        - { en: "*Not necessarily.*", nl: "*Niet per se.*", de: "*Nicht unbedingt.*", es: "*No necesariamente.*", fr: "*Pas forcément.*", pt: "*Não necessariamente.*", tr: "*Şart değil.*" }
+        - { en: "In 80 adults, weight *fell* through the week.", nl: "Bij 80 volwassenen *daalde* gewicht door de week.", de: "Bei 80 Erwachsenen *sank* das Gewicht im Wochenverlauf.", es: "En 80 adultos, el peso *bajó* durante la semana.", fr: "Chez 80 adultes, le poids *baissait* en cours de semaine.", pt: "Em 80 adultos o peso *desceu* na semana.", tr: "80 yetişkinde kilo hafta boyunca *düştü.*" }
+        - { en: "The authors call that *normal.*", nl: "De auteurs noemen dat *normaal.*", de: "Die Autoren nennen das *normal.*", es: "Los autores lo consideran *normal.*", fr: "Les auteurs trouvent ça *normal.*", pt: "Os autores dizem que é *normal.*", tr: "Yazarlar buna *normal* diyor." }
+      payoff: { en: "Weigh on set days, compare *weekly averages.*", nl: "Weeg op vaste dagen, vergelijk *weekgemiddelden.*", de: "Wiege dich an festen Tagen, vergleiche *Wochenschnitte.*", es: "Pésate en días fijos, compara *promedios semanales.*", fr: "Pèse-toi à jours fixes, compare *les moyennes hebdo.*", pt: "Pesa-te em dias fixos, compara *médias semanais.*", tr: "Sabit günlerde tart, *haftalık ortalamaları* karşılaştır." }
       vakjes:
         bewijs:
           ref: 3
           bron: "In a study of 80 adults, weight was higher early in the week and fell during the week, and the authors say such weekly swings should be seen as normal and not as weight gain"
+      scene:
+        sjabloon: "tijdlijn"
+        as:
+          label: { en: "Mon to Sun", nl: "ma tot zo", de: "Mo bis So", es: "lun a dom", fr: "lun à dim", pt: "seg a dom", tr: "Pzt-Paz" }
+          van: 0
+          tot: 6
+        lijn:
+          soort: "daalt"
+        stip:
+          label: { en: "high weigh-in", nl: "hoge weging", de: "hohe Messung", es: "peso alto", fr: "pesée haute", pt: "pesagem alta", tr: "yüksek tartı" }
+          regel: 1
+        puls: "payoff"
 
   - key: zelfde-moment
     kind: fact

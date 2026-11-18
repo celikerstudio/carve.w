@@ -145,24 +145,30 @@ tips:
       title: "Ağrı = iyi mi?"
       body: "Efsane: ağrı iyi antrenman demek. Alışık olmadığın yükü gösterir. Kas yaptığını kimse kanıtlamadı."
     film:
-      reviewed: "b3d90afc8ebb593f"
       v: 2
+      reviewed: "320e3b29a5707809"
       nr: 49
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Sore muscles mean *a good workout.*", nl: "Spierpijn betekent *een goede training.*", de: "Muskelkater heißt *ein gutes Training.*", es: "Las agujetas significan *un buen entreno.*", fr: "Les courbatures, c'est *une bonne séance.*", pt: "Dores musculares significam *um bom treino.*", tr: "Kas ağrısı *iyi bir antrenman* demektir." }
-      dacht: { en: "a good workout", nl: "een goede training", de: "ein gutes Training", es: "un buen entreno", fr: "une bonne séance", pt: "um bom treino", tr: "iyi bir antrenman" }
-      klopt: { en: "an unfamiliar workout", nl: "een ongewone training", de: "ein ungewohntes Training", es: "un entreno desconocido", fr: "une séance inhabituelle", pt: "um treino pouco habitual", tr: "alışılmadık bir antrenman" }
-      zinnen:
-        aanloop: { en: "Soreness mostly follows *something unfamiliar.*", nl: "Spierpijn volgt vooral op *iets ongewoons.*", de: "Muskelkater folgt vor allem auf *Ungewohntes.*", es: "Las agujetas siguen sobre todo a *algo nuevo.*", fr: "Les courbatures suivent surtout *du nouveau.*", pt: "As dores seguem sobretudo *algo novo.*", tr: "Ağrı çoğunlukla *alışılmadık* bir şeyin ardından gelir." }
-        uitkomst: { en: "That it means growth was *never shown.*", nl: "Dat het groei betekent, is *nooit aangetoond.*", de: "Dass es *Wachstum bedeutet,* zeigte keine Quelle.", es: "Ninguna fuente mostró que *signifique crecimiento.*", fr: "Aucune source n'a montré qu'elle *signifie croissance.*", pt: "Nenhuma fonte mostrou que *significa crescimento.*", tr: "Büyüme *demek olduğunu* hiçbir kaynak göstermedi." }
-      payoff: { en: "Build up new exercises *slowly.*", nl: "Bouw nieuwe oefeningen *langzaam* op.", de: "Steigere neue Übungen *langsam.*", es: "Sube los ejercicios nuevos *poco a poco.*", fr: "Introduis les nouveaux exercices *progressivement.*", pt: "Aumenta os exercícios novos *aos poucos.*", tr: "Yeni egzersizleri *yavaş yavaş* artır." }
-      sub: { en: "Over 1 to 2 weeks, the authors advise.", nl: "Over 1 tot 2 weken, adviseren de auteurs.", de: "Über 1 bis 2 Wochen, raten die Autoren.", es: "En 1 a 2 semanas, aconsejan los autores.", fr: "Sur 1 à 2 semaines, conseillent les auteurs.", pt: "Em 1 a 2 semanas, aconselham os autores.", tr: "Yazarlar 1-2 haftaya yaymayı öneriyor." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does sore mean a good workout?", nl: "Betekent spierpijn een goede training?", de: "Heißt Muskelkater, das Training war gut?", es: "¿Agujetas significa buen entrenamiento?", fr: "Des courbatures, c'est une bonne séance ?", pt: "Dores musculares querem dizer bom treino?", tr: "Kas ağrısı iyi antrenman demek mi?" }
+      regels:
+        - { en: "*No proof* of that.", nl: "Daar is *geen bewijs* voor.", de: "Dafür gibt es *keinen Beweis.*", es: "*No hay pruebas* de eso.", fr: "*Aucune preuve* de ça.", pt: "*Não há prova* disso.", tr: "Bunun *kanıtı yok.*" }
+        - { en: "Soreness marks *unfamiliar training.*", nl: "Spierpijn wijst op *ongewone training.*", de: "Muskelkater zeigt *ungewohntes Training* an.", es: "Las agujetas marcan *entreno poco habitual.*", fr: "Les courbatures marquent *un effort inhabituel.*", pt: "As dores marcam *treino pouco habitual.*", tr: "Ağrı *alışılmadık antrenmanı* gösterir." }
+        - { en: "Nobody showed it means *growth.*", nl: "Niemand toonde aan dat het *groei* betekent.", de: "Niemand zeigte, dass es *Wachstum* heißt.", es: "Nadie mostró que signifique *crecimiento.*", fr: "Personne n'a montré que c'est *de la croissance.*", pt: "Ninguém mostrou que é *crescimento.*", tr: "Kimse bunun *büyüme* olduğunu göstermedi." }
+      payoff: { en: "Don't *chase soreness* as proof.", nl: "*Jaag geen spierpijn na* als bewijs.", de: "Jag *keinem Muskelkater* als Beweis nach.", es: "No *busques agujetas* como prueba.", fr: "Ne *cours pas après les courbatures* comme preuve.", pt: "Não *persigas as dores* como prova.", tr: "Kanıt diye *ağrının peşine düşme.*" }
       vakjes:
         bewijs:
-          ref: 2
-          bron: "introduce eccentric exercise or a new activity gradually over 1 to 2 weeks"
+          ref: 4
+          bron: "calls DOMS a marker of unaccustomed training: it is more consistent with unusual exercise in mode or dose, and it should not be common after regular training sessions"
+      scene:
+        sjabloon: "lijstje"
+        voorwerp: "arm-flex"
+        woorden:
+          - { en: "unfamiliar", nl: "ongewoon", de: "ungewohnt", es: "inusual", fr: "inhabituel", pt: "inabitual", tr: "alışılmadık" }
+          - { en: "sore", nl: "pijn", de: "Muskelkater", es: "agujetas", fr: "courbatures", pt: "dores", tr: "ağrı" }
+          - { en: "growth?", nl: "groei?", de: "Wachstum?", es: "¿crecimiento?", fr: "croissance ?", pt: "crescimento?", tr: "büyüme?" }
+        regel: 2
+        nadruk: 3
 
   - key: het-zakken
     kind: fact

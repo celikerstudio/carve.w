@@ -28,23 +28,46 @@ tips:
       title: "3-5 g"
       body: "Günde bu kadar kreatin yeter. Kasların 3-4 haftada dolar, yükleme haftasıyla 5-7 günde."
     film:
-      reviewed: "0c7171985d0185bb"
       v: 2
+      reviewed: "a48d7e3f0fc9455b"
       nr: 40
-      vorm: kort
-      categorie: training
-      haak: { en: "Do you have to *load* creatine first?", nl: "Moet je creatine eerst *laden?*", de: "Musst du Kreatin erst *aufladen?*", es: "¿Hay que *cargar* creatina primero?", fr: "Faut-il d'abord *charger* la créatine ?", pt: "É preciso *carregar* a creatina primeiro?", tr: "Kreatini önce *yüklemen* gerekir mi?" }
-      dacht: { en: "a loading week first", nl: "eerst een laadweek", de: "erst eine Ladewoche", es: "primero una semana de carga", fr: "d'abord une semaine de charge", pt: "primeiro uma semana de carga", tr: "önce bir yükleme haftası" }
-      klopt: { en: "3 to 5 g daily", nl: "meteen 3 tot 5 gram", de: "gleich 3 bis 5 g", es: "ya 3 a 5 g diarios", fr: "direct 3 à 5 g", pt: "logo 3 a 5 g", tr: "hemen 3-5 g" }
-      zinnen:
-        aanloop: { en: "Goal: muscles *full* of creatine.", nl: "Doel: je spieren zitten *vol* creatine.", de: "Ziel: Muskeln *voll* mit Kreatin.", es: "Meta: músculos *llenos* de creatina.", fr: "Objectif : muscles *pleins* de créatine.", pt: "Meta: músculos *cheios* de creatina.", tr: "Hedef: kaslar kreatinle *dolu.*" }
-        uitkomst: { en: "Full after *3 to 4 weeks* without loading.", nl: "Vol na *3 tot 4 weken*, zonder laden.", de: "Nach *3 bis 4 Wochen* voll, ohne Laden.", es: "Llenos en *3 a 4 semanas*, sin carga.", fr: "Pleins en *3 à 4 semaines*, sans charge.", pt: "Cheios em *3 a 4 semanas*, sem carga.", tr: "Yüklemeden *3-4 haftada* dolar." }
-      payoff: { en: "Take *3 to 5 g* every day.", nl: "Neem elke dag *3 tot 5 gram.*", de: "Nimm jeden Tag *3 bis 5 g.*", es: "Toma *3 a 5 g* cada día.", fr: "Prends *3 à 5 g* par jour.", pt: "Toma *3 a 5 g* por dia.", tr: "Her gün *3-5 g* al." }
-      sub: { en: "Loading also works: 5 to 7 days, then back.", nl: "Laden mag ook: 5 tot 7 dagen, daarna terug.", de: "Laden geht auch: 5 bis 7 Tage, dann zurück.", es: "Cargar también vale: 5 a 7 días, luego bajas.", fr: "Charger marche aussi : 5 à 7 jours, puis retour.", pt: "Carregar também serve: 5 a 7 dias, depois voltas.", tr: "Yükleme de olur: 5-7 gün, sonra geri dön." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "How long until creatine stores are full?", nl: "Hoe lang duurt het tot je creatinevoorraad vol is?", de: "Wie lange dauert es, bis die Kreatinspeicher voll sind?", es: "¿Cuánto tardan en llenarse las reservas de creatina?", fr: "Combien de temps pour remplir tes réserves de créatine ?", pt: "Quanto tempo até as reservas de creatina encherem?", tr: "Kreatin depoları ne zaman dolar?" }
+      regels:
+        - { en: "About *3 to 4 weeks.*", nl: "Ongeveer *3 tot 4 weken.*", de: "Etwa *3 bis 4 Wochen.*", es: "Unas *3 a 4 semanas.*", fr: "Environ *3 à 4 semaines.*", pt: "Cerca de *3 a 4 semanas.*", tr: "Yaklaşık *3 ila 4 hafta.*" }
+        - { en: "Loading cuts it to *5 to 7 days.*", nl: "Met laden duurt het *5 tot 7 dagen.*", de: "Mit Loading dauert es *5 bis 7 Tage.*", es: "Con carga baja a *5 a 7 días.*", fr: "Avec une charge : *5 à 7 jours.*", pt: "Com carga, fica em *5 a 7 dias.*", tr: "Yükleme ile *5 ila 7 güne* iner." }
+        - { en: "That means about *0.3 g* per kg.", nl: "Dat is zo'n *0,3 g* per kg.", de: "Das sind etwa *0,3 g* pro kg.", es: "Eso es unos *0,3 g* por kg.", fr: "Soit environ *0,3 g* par kg.", pt: "Isso é cerca de *0,3 g* por kg.", tr: "Bu kilo başına yaklaşık *0,3 g* demek." }
+      payoff: { en: "Then *3 to 5 g* keeps them full.", nl: "Daarna houdt *3 tot 5 g* ze vol.", de: "Danach halten *3 bis 5 g* sie voll.", es: "Luego *3 a 5 g* los mantienen llenos.", fr: "Ensuite *3 à 5 g* les gardent pleines.", pt: "Depois *3 a 5 g* mantêm-nas cheias.", tr: "Sonra *3 ila 5 g* dolu tutar." }
       vakjes:
         bewijs:
           ref: 1
-          bron: "3 to 5 g a day. Your stores are full after 3 to 4 weeks … about 0.3 g per kg of bodyweight a day for 5 to 7 days"
+          bron: "Take 3 to 5 g of creatine monohydrate a day. Your muscles are full after 3 to 4 weeks, or after 5 to 7 days if you start with about 0.3 g per kg a day"
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "weeks", nl: "weken", de: "Wochen", es: "semanas", fr: "semaines", pt: "semanas", tr: "hafta" }
+          van: 0
+          tot: 4
+          streepjes:
+            - op: 0
+            - op: 1
+            - op: 2
+            - op: 3
+            - op: 4
+        lijn:
+          knik: 3.5
+          label: { en: "stores", nl: "voorraad", de: "Speicher", es: "reservas", fr: "réserves", pt: "reservas", tr: "depo" }
+          regel: 1
+        punt:
+          op: 1
+          label: { en: "loading", nl: "laden", de: "Loading", es: "carga", fr: "charge", pt: "carga", tr: "yükleme" }
+          regel: 2
+        banden:
+          - van: 3
+            tot: 4
+            label: { en: "full", nl: "vol", de: "voll", es: "llenas", fr: "pleines", pt: "cheias", tr: "dolu" }
+            regel: 1
 
   - key: nieren
     kind: myth
@@ -294,22 +317,32 @@ tips:
       title: "Monohidrat"
       body: "Daha pahalı formlar kasa daha çok kreatin taşımaz. Bağırsağın normal bir dozun neredeyse tamamını emer."
     film:
-      reviewed: "c3c42e927c3a7e18"
       v: 2
+      reviewed: "c3a0f985121fd598"
       nr: 39
-      vorm: kort
-      categorie: training
-      haak: { en: "Pricier creatine works *better.*", nl: "Duurdere creatine werkt *beter.*", de: "Teureres Kreatin wirkt *besser.*", es: "La creatina más cara funciona *mejor.*", fr: "La créatine plus chère marche *mieux.*", pt: "A creatina mais cara funciona *melhor.*", tr: "Pahalı kreatin *daha iyi* çalışır." }
-      dacht: { en: "pricier form works better", nl: "duurdere vorm werkt beter", de: "teurere Form wirkt besser", es: "la forma cara rinde más", fr: "forme chère, meilleur effet", pt: "forma cara rende mais", tr: "pahalı form daha iyi" }
-      klopt: { en: "monohydrate is proven", nl: "monohydraat is bewezen", de: "Monohydrat ist belegt", es: "el monohidrato está probado", fr: "le monohydrate a fait ses preuves", pt: "o mono-hidrato está provado", tr: "monohidrat kanıtlı" }
-      zinnen:
-        uitkomst: { en: "Other forms were *not shown* to beat monohydrate.", nl: "Andere vormen waren *niet aantoonbaar* beter dan monohydraat.", de: "Andere Formen waren *nicht nachweislich* besser als Monohydrat.", es: "Otras formas *no demostraron* ser mejores que el monohidrato.", fr: "Rien ne prouve que les autres formes *font mieux.*", pt: "Outras formas *não se mostraram* melhores que o mono-hidrato.", tr: "Diğer formların monohidrattan *iyi olduğu kanıtlanmadı.*" }
-      payoff: { en: "Just buy *monohydrate.*", nl: "Koop gewoon *monohydraat.*", de: "Kauf einfach *Monohydrat.*", es: "Compra simplemente *monohidrato.*", fr: "Prends simplement du *monohydrate.*", pt: "Compra simplesmente *mono-hidrato.*", tr: "Sadece *monohidrat* al." }
-      sub: { en: "Your gut absorbs almost all of a normal dose.", nl: "Je darmen nemen een normale dosis bijna helemaal op.", de: "Dein Darm nimmt eine normale Dosis fast ganz auf.", es: "Tu intestino absorbe casi toda una dosis normal.", fr: "Ton intestin absorbe presque toute une dose normale.", pt: "O teu intestino absorve quase toda uma dose normal.", tr: "Bağırsağın normal dozun neredeyse tamamını emer." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Is a pricier creatine better?", nl: "Is een duurdere creatine beter?", de: "Ist teureres Kreatin besser?", es: "¿Una creatina más cara es mejor?", fr: "Une créatine plus chère est-elle meilleure ?", pt: "Uma creatina mais cara é melhor?", tr: "Pahalı kreatin daha mı iyi?" }
+      regels:
+        - { en: "*No.*", nl: "*Nee.*", de: "*Nein.*", es: "*No.*", fr: "*Non.*", pt: "*Não.*", tr: "*Hayır.*" }
+        - { en: "Monohydrate is *the proven form.*", nl: "Monohydraat is *de bewezen vorm.*", de: "Monohydrat ist *die belegte Form.*", es: "El monohidrato es *la forma probada.*", fr: "Le monohydrate est *la forme éprouvée.*", pt: "O monohidrato é *a forma comprovada.*", tr: "Monohidrat *kanıtlanmış formdur.*" }
+        - { en: "Pricier forms *add nothing* to it.", nl: "Duurdere vormen *voegen niets toe.*", de: "Teurere Formen *bringen nichts* extra.", es: "Las formas caras *no aportan nada* más.", fr: "Les formes chères *n'ajoutent rien.*", pt: "As formas caras *não acrescentam nada.*", tr: "Pahalı formlar *hiçbir şey katmaz.*" }
+      payoff: { en: "Buy *plain monohydrate.*", nl: "Koop *gewoon monohydraat.*", de: "Kauf *einfach Monohydrat.*", es: "Compra *monohidrato normal.*", fr: "Prends *du monohydrate simple.*", pt: "Compra *monohidrato simples.*", tr: "*Sade monohidrat* al." }
       vakjes:
         bewijs:
           ref: 1
-          bron: "Your gut absorbs almost all of a normal monohydrate dose … have not been shown to get more creatine into the muscle than monohydrate"
+          bron: "Creatine citrate, creatine serum, creatine ethyl ester, buffered creatine and creatine nitrate have not been shown to get more creatine into the muscle than monohydrate … Your gut absorbs almost all of a normal monohydrate dose … so a more expensive form has nothing to fix"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "monohydrate", nl: "monohydraat", de: "Monohydrat", es: "monohidrato", fr: "monohydrate", pt: "monohidrato", tr: "monohidrat" }
+          waarde: 100
+          regel: 2
+        rechts:
+          label: { en: "pricier forms", nl: "duurdere vormen", de: "teurere Formen", es: "formas caras", fr: "formes chères", pt: "formas caras", tr: "pahalı formlar" }
+          waarde: 100
+          boven: { en: "no extra", nl: "niets extra", de: "nichts extra", es: "nada extra", fr: "rien de plus", pt: "nada extra", tr: "fazlası yok" }
+          regel: 3
 
   - key: weegschaal
     kind: fact
@@ -337,22 +370,28 @@ tips:
       title: "0,5-1 kg"
       body: "İlk haftada tartı bu kadar artabilir. Bu çoğunlukla kaslarındaki su, yağ değil."
     film:
-      reviewed: "5f3d5e84436e1374"
       v: 2
+      reviewed: "ab076d723883d5ef"
       nr: 41
-      vorm: kort
-      categorie: training
-      haak: { en: "Creatine week one: the scale goes *up.*", nl: "Week één creatine: weegschaal *omhoog.*", de: "Kreatin, Woche eins: Waage *steigt.*", es: "Creatina, semana uno: la báscula *sube.*", fr: "Créatine, semaine un : la balance *monte.*", pt: "Creatina, semana um: a balança *sobe.*", tr: "Kreatin, ilk hafta: kilo *artar.*" }
-      dacht: { en: "fat gained", nl: "vet erbij", de: "Fett zugenommen", es: "grasa ganada", fr: "du gras en plus", pt: "gordura a mais", tr: "yağ alındı" }
-      klopt: { en: "extra water in your muscle", nl: "extra water in je spier", de: "mehr Wasser im Muskel", es: "agua extra en el músculo", fr: "de l'eau en plus dans le muscle", pt: "água extra no músculo", tr: "kasında fazladan su" }
-      zinnen:
-        uitkomst: { en: "Loading holds *0.5 to 1 litre* more water.", nl: "Laden kan *0,5 tot 1 liter* water vasthouden.", de: "Laden kann *0,5 bis 1 Liter* Wasser binden.", es: "Cargar retiene *0,5 a 1 litro* de agua.", fr: "La charge peut retenir *0,5 à 1 litre* d'eau.", pt: "Carregar pode reter *0,5 a 1 litro* de água.", tr: "Yükleme *0,5-1 litre* su tutabilir." }
-      payoff: { en: "Judge your cut on the weeks *after.*", nl: "Beoordeel je cut op de weken *erna.*", de: "Beurteile deinen Cut an den Wochen *danach.*", es: "Juzga tu definición en las semanas *siguientes.*", fr: "Juge ta sèche sur les semaines *suivantes.*", pt: "Avalia o teu cut nas semanas *seguintes.*", tr: "Kesimini sonraki *haftalara* göre değerlendir." }
-      sub: { en: "Creatine pulls water into the muscle.", nl: "Creatine houdt water vast in je spier.", de: "Kreatin zieht Wasser in den Muskel.", es: "La creatina atrae agua al músculo.", fr: "La créatine attire de l'eau dans le muscle.", pt: "A creatina puxa água para o músculo.", tr: "Kreatin kasa su çeker." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Why did the scale jump on creatine?", nl: "Waarom sprong de weegschaal omhoog met creatine?", de: "Warum sprang die Waage mit Kreatin hoch?", es: "¿Por qué subió la báscula con creatina?", fr: "Pourquoi la balance a-t-elle grimpé avec la créatine ?", pt: "Porque subiu a balança com creatina?", tr: "Kreatinle tartı neden fırladı?" }
+      regels:
+        - { en: "Part of it is *water.*", nl: "Een deel is *water.*", de: "Ein Teil ist *Wasser.*", es: "Parte es *agua.*", fr: "Une partie, c'est *de l'eau.*", pt: "Parte é *água.*", tr: "Bir kısmı *su.*" }
+        - { en: "Creatine pulls water *into your muscle.*", nl: "Creatine trekt water *in je spier.*", de: "Kreatin zieht Wasser *in den Muskel.*", es: "La creatina atrae agua *al músculo.*", fr: "La créatine attire l'eau *dans le muscle.*", pt: "A creatina puxa água *para o músculo.*", tr: "Kreatin suyu *kasına* çeker." }
+        - { en: "Loading can add *0.5 to 1 litre.*", nl: "Laden kan *0,5 tot 1 liter* toevoegen.", de: "Loading kann *0,5 bis 1 Liter* addieren.", es: "La carga puede sumar *0,5 a 1 litro.*", fr: "La charge peut ajouter *0,5 à 1 litre.*", pt: "A carga pode somar *0,5 a 1 litro.*", tr: "Yükleme *0,5 ila 1 litre* ekleyebilir." }
+      payoff: { en: "Judge your cut *on later weeks.*", nl: "Beoordeel je cut *op latere weken.*", de: "Beurteile deine Diät *an späteren Wochen.*", es: "Juzga tu definición *en semanas posteriores.*", fr: "Juge ta sèche *sur les semaines suivantes.*", pt: "Avalia a tua definição *nas semanas seguintes.*", tr: "Kesimini *sonraki haftalara* göre değerlendir." }
       vakjes:
         bewijs:
           ref: 1
-          bron: "Loading can hold an extra 0.5 to 1 litre of water … If you are cutting, judge your progress on the weeks after that"
+          bron: "Creatine pulls some water into the muscle, and a loading week can add about 0.5 to 1 litre … If you are cutting, judge your progress on the weeks after that"
+      scene:
+        sjabloon: "optellen"
+        voorwerp: "water-drop"
+        aantal: 2
+        stuk: { en: "0.5 litre", nl: "0,5 liter", de: "0,5 Liter", es: "0,5 litros", fr: "0,5 litre", pt: "0,5 litros", tr: "0,5 litre" }
+        som: { en: "1 litre", nl: "1 liter", de: "1 Liter", es: "1 litro", fr: "1 litre", pt: "1 litro", tr: "1 litre" }
+        regel: 3
 
   - key: bloedprikken
     kind: fact
@@ -380,23 +419,29 @@ tips:
       title: "Kan tahlili"
       body: "Kreatin kullandığını söyle. Kreatinin biraz yüksek çıkar ve bu böbrek sorunu gibi görünebilir."
     film:
-      reviewed: "a7c6da0426159e2c"
       v: 2
+      reviewed: "e5a523f6f628f0d1"
       nr: 38
-      vorm: kort
-      categorie: training
-      haak: { en: "Your blood test shows *high creatinine.*", nl: "Je bloedtest toont een *hoge creatinine.*", de: "Dein Bluttest zeigt *hohes Kreatinin.*", es: "Tu análisis muestra *creatinina alta.*", fr: "Ta prise de sang montre une *créatinine haute.*", pt: "A tua análise mostra *creatinina alta.*", tr: "Kan testin *yüksek kreatinin* gösteriyor." }
-      dacht: { en: "high value, kidney problem", nl: "hoge waarde, nierprobleem", de: "hoher Wert, Nierenproblem", es: "valor alto, problema renal", fr: "valeur haute, problème rénal", pt: "valor alto, problema renal", tr: "yüksek değer, böbrek sorunu" }
-      klopt: { en: "high value, from creatine", nl: "hoge waarde, door creatine", de: "hoher Wert, durch Kreatin", es: "valor alto, por la creatina", fr: "valeur haute, due à la créatine", pt: "valor alto, por causa da creatina", tr: "yüksek değer, kreatinden" }
-      zinnen:
-        aanloop: { en: "*20 trials* gave people creatine.", nl: "*20 studies* gaven mensen creatine.", de: "*20 Studien* gaben Menschen Kreatin.", es: "*20 ensayos* dieron creatina a personas.", fr: "*20 essais* ont donné de la créatine.", pt: "*20 ensaios* deram creatina a pessoas.", tr: "*20 çalışma* insanlara kreatin verdi." }
-        uitkomst: { en: "Creatinine rose *0.13 mg/dL*, kidney function didn't change.", nl: "Creatinine steeg *0,13 mg/dL*, de nierfunctie bleef gelijk.", de: "Kreatinin stieg um *0,13 mg/dL*, die Nierenfunktion blieb gleich.", es: "Creatinina subió *0,13 mg/dL*, la función renal siguió igual.", fr: "Créatinine en hausse de *0,13 mg/dL*, reins inchangés.", pt: "Creatinina subiu *0,13 mg/dL*, função renal ficou igual.", tr: "Kreatinin *0,13 mg/dL* arttı, böbrek fonksiyonu değişmedi." }
-      payoff: { en: "Tell the nurse you take *creatine.*", nl: "Zeg bij bloedprikken dat je *creatine* neemt.", de: "Sag beim Blutabnehmen, dass du *Kreatin* nimmst.", es: "Avisa de que tomas *creatina* en el análisis.", fr: "Signale ta *créatine* à la prise de sang.", pt: "Avisa que tomas *creatina* na colheita de sangue.", tr: "Kan testinde *kreatin* aldığını söyle." }
-      sub: { en: "Otherwise a high value can look like kidney trouble.", nl: "Anders lijkt een hoge waarde een nierprobleem.", de: "Sonst wirkt der hohe Wert wie ein Nierenproblem.", es: "Si no, un valor alto parece un problema renal.", fr: "Sinon, une valeur haute ressemble à un problème rénal.", pt: "Senão, um valor alto parece um problema renal.", tr: "Yoksa yüksek değer böbrek sorunu gibi görünür." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does creatine change your blood test?", nl: "Verandert creatine je bloedonderzoek?", de: "Verändert Kreatin deine Blutwerte?", es: "¿La creatina cambia tu análisis de sangre?", fr: "La créatine change-t-elle ta prise de sang ?", pt: "A creatina altera as tuas análises?", tr: "Kreatin kan tahlilini değiştirir mi?" }
+      regels:
+        - { en: "*A little,* yes.", nl: "Ja, *een beetje.*", de: "Ja, *ein wenig.*", es: "Sí, *un poco.*", fr: "Oui, *un peu.*", pt: "Sim, *um pouco.*", tr: "Evet, *biraz.*" }
+        - { en: "Creatinine rises *0.13 mg/dL* on average.", nl: "Creatinine stijgt gemiddeld *0,13 mg/dL.*", de: "Kreatinin steigt im Schnitt um *0,13 mg/dL.*", es: "La creatinina sube *0,13 mg/dL* de media.", fr: "La créatinine monte de *0,13 mg/dL* en moyenne.", pt: "A creatinina sobe *0,13 mg/dL* em média.", tr: "Kreatinin ortalama *0,13 mg/dL* artar." }
+        - { en: "Kidney filtration *didn't change.*", nl: "De nierfiltratie *veranderde niet.*", de: "Die Nierenfiltration *blieb gleich.*", es: "La filtración renal *no cambió.*", fr: "La filtration rénale *n'a pas changé.*", pt: "A filtração renal *não mudou.*", tr: "Böbrek filtrasyonu *değişmedi.*" }
+      payoff: { en: "Tell your doctor *you take creatine.*", nl: "Zeg je arts *dat je creatine slikt.*", de: "Sag deinem Arzt, *dass du Kreatin nimmst.*", es: "Dile a tu médico *que tomas creatina.*", fr: "Dis à ton médecin *que tu prends de la créatine.*", pt: "Diz ao teu médico *que tomas creatina.*", tr: "Doktoruna *kreatin kullandığını* söyle." }
       vakjes:
         bewijs:
           ref: 6
-          bron: "A meta-analysis of 20 randomised trials found that creatine raises creatinine in the blood a little, by 0.13 mg/dL on average. Urea and the estimated kidney filtration rate (eGFR) did not change … so a higher value can look like a kidney problem"
+          bron: "A meta-analysis of 20 randomised trials found that creatine raises creatinine in the blood a little, by 0.13 mg/dL on average. Urea and the estimated kidney filtration rate (eGFR) did not change"
+      scene:
+        sjabloon: "lijstje"
+        voorwerp: "blood-tube"
+        woorden:
+          - { en: "creatinine up", nl: "creatinine hoger", de: "Kreatinin höher", es: "creatinina sube", fr: "créatinine en hausse", pt: "creatinina sobe", tr: "kreatinin yüksek" }
+          - { en: "filtration same", nl: "filtratie gelijk", de: "Filtration gleich", es: "filtración igual", fr: "filtration stable", pt: "filtração igual", tr: "filtrasyon aynı" }
+        regel: 2
+        nadruk: 3
 
   - key: stoppen
     kind: fact

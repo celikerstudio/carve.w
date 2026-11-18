@@ -131,24 +131,32 @@ tips:
       title: "Aç karnına kardiyo"
       body: "Efsane: aç karnına kardiyo daha çok yağ yakar. Beş küçük çalışmada fark önemsizdi."
     film:
-      reviewed: "51e2dc077bbb9797"
       v: 2
+      reviewed: "4599b9297cd6cbcf"
       nr: 85
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Fasted cardio burns *more fat.*", nl: "Nuchter cardio verbrandt *meer vet.*", de: "Nüchternes Cardio verbrennt *mehr Fett.*", es: "El cardio en ayunas quema *más grasa.*", fr: "Le cardio à jeun brûle *plus de gras.*", pt: "O cardio em jejum queima *mais gordura.*", tr: "Aç karnına kardiyo *daha çok yağ* yakar." }
-      dacht: { en: "more fat loss", nl: "meer vetverlies", de: "mehr Fettverlust", es: "más pérdida de grasa", fr: "plus de perte de gras", pt: "mais perda de gordura", tr: "daha çok yağ kaybı" }
-      klopt: { en: "almost the same fat loss", nl: "vrijwel hetzelfde vetverlies", de: "fast gleicher Fettverlust", es: "casi la misma pérdida", fr: "presque la même perte", pt: "quase a mesma perda", tr: "neredeyse aynı yağ kaybı" }
-      zinnen:
-        aanloop: { en: "*96 adults* did cardio fasted or fed.", nl: "*96 volwassenen* deden cardio nuchter of gegeten.", de: "*96 Erwachsene* machten Cardio nüchtern oder satt.", es: "*96 adultos* hicieron cardio en ayunas o comidos.", fr: "*96 adultes* ont fait du cardio à jeun ou nourris.", pt: "*96 adultos* fizeram cardio em jejum ou alimentados.", tr: "*96 yetişkin* aç ya da tok kardiyo yaptı." }
-        uitkomst: { en: "Fasted or fed, fat loss was *nearly equal.*", nl: "Nuchter of gegeten: *vrijwel hetzelfde* vetverlies.", de: "Nüchtern oder satt: *fast gleicher* Fettverlust.", es: "En ayunas o no, *casi igual* pérdida de grasa.", fr: "À jeun ou non, perte de gras *presque identique.*", pt: "Em jejum ou não, perda de gordura *quase igual.*", tr: "Aç ya da tok, yağ kaybı *neredeyse aynıydı.*" }
-      payoff: { en: "Feel flat? *Eat something first.*", nl: "Futloos? *Eet eerst iets.*", de: "Schlapp? *Iss vorher eine Kleinigkeit.*", es: "¿Flojo? *Come algo antes.*", fr: "Sans énergie ? *Mange un peu avant.*", pt: "Sem energia? *Come algo antes.*", tr: "Halsizsen *önce bir şey ye.*" }
-      sub: { en: "The authors call the data insufficient.", nl: "De auteurs noemen de gegevens onvoldoende.", de: "Die Autoren nennen die Daten unzureichend.", es: "Los autores consideran los datos insuficientes.", fr: "Les auteurs jugent les données insuffisantes.", pt: "Os autores consideram os dados insuficientes.", tr: "Yazarlar verileri yetersiz buluyor." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does fasted cardio burn more fat?", nl: "Verbrandt nuchter cardio meer vet?", de: "Verbrennt nüchternes Cardio mehr Fett?", es: "¿Quema más grasa el cardio en ayunas?", fr: "Le cardio à jeun brûle-t-il plus de graisse ?", pt: "O cardio em jejum queima mais gordura?", tr: "Aç karnına kardiyo daha çok yağ yakar mı?" }
+      regels:
+        - { en: "*No,* not in the data.", nl: "*Nee,* niet volgens de data.", de: "*Nein,* nicht laut Datenlage.", es: "*No,* según los datos.", fr: "*Non,* pas d'après les données.", pt: "*Não,* segundo os dados.", tr: "*Hayır,* veriler öyle demiyor." }
+        - { en: "Five studies, *96 adults,* compared the two.", nl: "Vijf studies met *96 volwassenen* vergeleken die twee.", de: "Fünf Studien mit *96 Erwachsenen* verglichen beides.", es: "Cinco estudios con *96 adultos* compararon ambos.", fr: "Cinq études avec *96 adultes* ont comparé les deux.", pt: "Cinco estudos com *96 adultos* compararam os dois.", tr: "Beş çalışma, *96 yetişkin,* ikisini karşılaştırdı." }
+        - { en: "Fat loss differed only *trivially.*", nl: "Het vetverlies verschilde maar *minimaal.*", de: "Der Fettverlust unterschied sich nur *minimal.*", es: "La pérdida de grasa difirió solo *mínimamente.*", fr: "La perte de graisse variait *très peu.*", pt: "A perda de gordura diferiu *muito pouco.*", tr: "Yağ kaybı sadece *çok az* farklıydı." }
+      payoff: { en: "Feeling flat? *Eat something small.*", nl: "Voel je je slap? *Eet iets kleins.*", de: "Fühlst du dich schlapp? *Iss eine Kleinigkeit.*", es: "¿Te sientes sin fuerzas? *Come algo pequeño.*", fr: "Tu te sens à plat ? *Mange un petit truc.*", pt: "Sentes-te em baixo? *Come algo pequeno.*", tr: "Halsiz mi hissediyorsun? *Küçük bir şey ye.*" }
       vakjes:
         bewijs:
           ref: 11
-          bron: "A meta-analysis of five studies with 96 healthy adults found only trivial differences in body weight and body fat between cardio after an overnight fast and cardio after a meal; the authors call the data insufficient"
+          bron: "A meta-analysis of five studies with 96 healthy adults found only trivial differences in body weight and body fat between cardio after an overnight fast and cardio after a meal"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "fasted", nl: "nuchter", de: "nüchtern", es: "en ayunas", fr: "à jeun", pt: "em jejum", tr: "aç karnına" }
+          waarde: 100
+          regel: 3
+        rechts:
+          label: { en: "after a meal", nl: "na een maaltijd", de: "nach einer Mahlzeit", es: "tras una comida", fr: "après un repas", pt: "após uma refeição", tr: "yemekten sonra" }
+          waarde: 100
+          boven: { en: "same loss", nl: "zelfde verlies", de: "gleicher Verlust", es: "misma pérdida", fr: "même perte", pt: "mesma perda", tr: "aynı kayıp" }
+          regel: 3
 
   - key: nuchter-tillen
     kind: fact

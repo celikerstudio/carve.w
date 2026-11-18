@@ -158,24 +158,33 @@ tips:
       title: "260 kcal"
       body: "Efsane: kahvaltısız kilo verilmez. Kahvaltı yapması istenenler atlayanlardan günde bu kadar fazla yedi."
     film:
-      reviewed: "041f24c1bfc48987"
       v: 2
+      reviewed: "4a5f8f1afa92efa3"
       nr: 72
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "You need breakfast *to lose weight.*", nl: "Je hebt ontbijt nodig *om af te vallen.*", de: "Zum Abnehmen brauchst du *Frühstück.*", es: "Para adelgazar necesitas *desayunar.*", fr: "Pour maigrir, il faut *petit-déjeuner.*", pt: "Para emagrecer precisas *do pequeno-almoço.*", tr: "Zayıflamak için *kahvaltı* şart." }
-      dacht: { en: "breakfast helps weight loss", nl: "ontbijt helpt afvallen", de: "Frühstück hilft beim Abnehmen", es: "el desayuno ayuda a adelgazar", fr: "le petit-déj fait maigrir", pt: "o pequeno-almoço faz emagrecer", tr: "kahvaltı zayıflatır" }
-      klopt: { en: "breakfast didn't help", nl: "ontbijt hielp niet", de: "Frühstücker wogen mehr", es: "quien desayunaba pesaba más", fr: "pesaient plus avec petit-déj", pt: "quem comia pesava mais", tr: "kahvaltı yapanlar daha ağırdı" }
-      zinnen:
-        aanloop: { en: "In trials, adults ate breakfast or skipped it.", nl: "In trials ontbeten volwassenen of sloegen het over.", de: "In Studien frühstückten Erwachsene oder ließen es aus.", es: "En ensayos, adultos desayunaban o se lo saltaban.", fr: "Dans des essais, des adultes mangeaient ou sautaient le petit-déj.", pt: "Em ensaios, adultos tomavam ou saltavam o pequeno-almoço.", tr: "Denemelerde yetişkinler kahvaltı yaptı ya da atladı." }
-        uitkomst: { en: "Breakfast eaters ate *260 kcal a day* more.", nl: "Ontbijters aten *260 kcal per dag* meer.", de: "Frühstück half nicht: *260 kcal mehr* pro Tag.", es: "El desayuno no ayudó: *260 kcal más* al día.", fr: "Pas d'aide : *260 kcal de plus* par jour.", pt: "O pequeno-almoço não ajudou: *mais 260 kcal* por dia.", tr: "Kahvaltı yardım etmedi: günde *260 kcal fazla.*" }
-      payoff: { en: "Eat it *only if you want it.*", nl: "Ontbijt *alleen als je zin hebt.*", de: "Frühstücke *nur, wenn du magst.*", es: "Desayuna *solo si te apetece.*", fr: "Mange-le *seulement si tu veux.*", pt: "Come *só se te apetecer.*", tr: "*İstersen* ye." }
-      sub: { en: "The trials were short, so skipping isn't proven.", nl: "De trials waren kort: overslaan is niet bewezen.", de: "Die Studien waren kurz, Auslassen ist nicht belegt.", es: "Los ensayos fueron cortos: saltarlo no está probado.", fr: "Les essais étaient courts : sauter n'est pas prouvé.", pt: "Os ensaios foram curtos: saltar não está provado.", tr: "Denemeler kısaydı, atlamanın faydası kanıtlı değil." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Do you need breakfast to lose weight?", nl: "Heb je ontbijt nodig om af te vallen?", de: "Brauchst du Frühstück zum Abnehmen?", es: "¿Necesitas desayunar para adelgazar?", fr: "Faut-il petit-déjeuner pour maigrir ?", pt: "Precisas de pequeno-almoço para emagrecer?", tr: "Kilo vermek için kahvaltı şart mı?" }
+      regels:
+        - { en: "Not for *weight loss.*", nl: "Niet voor *afvallen.*", de: "Nicht fürs *Abnehmen.*", es: "No para *adelgazar.*", fr: "Pas pour *maigrir.*", pt: "Não para *emagrecer.*", tr: "*Kilo vermek* için değil." }
+        - { en: "Breakfast eaters ate *260 kcal* more.", nl: "Ontbijters aten *260 kcal* meer.", de: "Frühstücker aßen *260 kcal* mehr.", es: "Quien desayuna comió *260 kcal* más.", fr: "Ceux qui déjeunaient mangeaient *260 kcal* de plus.", pt: "Quem tomava pequeno-almoço comeu *260 kcal* a mais.", tr: "Kahvaltı edenler *260 kcal* fazla yedi." }
+        - { en: "And weighed *0.44 kg* more.", nl: "En wogen *0,44 kg* meer.", de: "Und wogen *0,44 kg* mehr.", es: "Y pesaron *0,44 kg* más.", fr: "Et pesaient *0,44 kg* de plus.", pt: "E pesavam *0,44 kg* a mais.", tr: "Ve *0,44 kg* fazla tartıldılar." }
+        - { en: "The trials were short and *low quality.*", nl: "De studies waren kort en *van lage kwaliteit.*", de: "Die Studien waren kurz und *von geringer Qualität.*", es: "Los estudios eran cortos y de *baja calidad.*", fr: "Les essais étaient courts et *de faible qualité.*", pt: "Os estudos eram curtos e de *baixa qualidade.*", tr: "Çalışmalar kısaydı ve *düşük kaliteliydi.*" }
+      payoff: { en: "Eat it only *if it helps.*", nl: "Eet het alleen *als het helpt.*", de: "Iss es nur, *wenn es dir hilft.*", es: "Desayuna solo *si te ayuda.*", fr: "Mange-le seulement *si ça t'aide.*", pt: "Come-o só *se te ajudar.*", tr: "Yalnızca *işine yarıyorsa* ye." }
       vakjes:
         bewijs:
           ref: 6
-          bron: "They weighed 0.44 kg more than people who skipped it and ate about 260 kcal a day more"
+          bron: "people assigned to eat breakfast did not lose more weight. They weighed 0.44 kg more than people who skipped it and ate about 260 kcal a day more … The trials were short and mostly of low quality"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "skippers", nl: "zonder ontbijt", de: "ohne Frühstück", es: "sin desayuno", fr: "sans petit-déj", pt: "sem pequeno-almoço", tr: "atlayanlar" }
+          waarde: 100
+          regel: 2
+        rechts:
+          label: { en: "breakfast", nl: "ontbijt", de: "Frühstück", es: "desayuno", fr: "petit-déj", pt: "pequeno-almoço", tr: "kahvaltı" }
+          waarde: 115
+          boven: { en: "+260 kcal", nl: "+260 kcal", de: "+260 kcal", es: "+260 kcal", fr: "+260 kcal", pt: "+260 kcal", tr: "+260 kcal" }
+          regel: 2
 
   - key: groot-ontbijt
     kind: fact

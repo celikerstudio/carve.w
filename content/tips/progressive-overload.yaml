@@ -53,24 +53,28 @@ tips:
       title: "Her antrenman"
       body: "Efsane: her antrenmanda ağırlık ekle. Bir tekrar fazlası, daha temiz tekrar ya da bir set fazlası da ilerlemedir."
     film:
-      reviewed: "228ddbcfffbc0f6c"
       v: 2
+      reviewed: "613623b66696873f"
       nr: 91
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Add weight *every session.*", nl: "Elke training moet er *gewicht bij.*", de: "Jede Einheit muss *mehr Gewicht* drauf.", es: "Cada sesión hay que subir *el peso.*", fr: "Chaque séance, il faut *plus de poids.*", pt: "A cada sessão tens de subir *o peso.*", tr: "Her antrenmanda *ağırlık artmalı.*" }
-      dacht: { en: "always add weight", nl: "altijd meer gewicht", de: "mehr Gewicht", es: "más peso", fr: "plus de poids", pt: "mais peso", tr: "daha çok ağırlık" }
-      klopt: { en: "adding reps works too", nl: "herhalingen werken ook", de: "mehr Wiederholungen wirkt auch", es: "más repeticiones también sirve", fr: "plus de reps marche aussi", pt: "mais repetições também serve", tr: "tekrar artırmak da işe yarar" }
-      zinnen:
-        aanloop: { en: "*43 people* progressed with reps or with weight.", nl: "*43 mensen* gingen vooruit met reps of gewicht.", de: "*43 Personen* steigerten Wiederholungen oder Gewicht.", es: "*43 personas* progresaron con repeticiones o con peso.", fr: "*43 personnes* ont progressé en reps ou en poids.", pt: "*43 pessoas* progrediram com repetições ou com peso.", tr: "*43 kişi* tekrar ya da ağırlıkla ilerledi." }
-        uitkomst: { en: "After 8 weeks, both worked *about equally.*", nl: "Na 8 weken werkten beide *ongeveer even goed.*", de: "Nach 8 Wochen wirkten beide *etwa gleich gut.*", es: "A las 8 semanas, ambos funcionaron *casi igual.*", fr: "Après 8 semaines, les deux ont *aussi bien marché.*", pt: "Após 8 semanas, ambos funcionaram *quase igual.*", tr: "8 haftada ikisi de *yaklaşık aynı* işe yaradı." }
-      payoff: { en: "Add *a rep* before you add weight.", nl: "Voeg eerst *een herhaling* toe, dan gewicht.", de: "Füg erst *eine Wiederholung* hinzu, dann Gewicht.", es: "Añade primero *una repetición,* luego peso.", fr: "Ajoute d'abord *une rep,* puis du poids.", pt: "Acrescenta primeiro *uma repetição,* depois peso.", tr: "Önce *bir tekrar* ekle, sonra ağırlık." }
-      sub: { en: "A cleaner rep or one more set counts too.", nl: "Een nettere herhaling of een set extra telt ook.", de: "Eine sauberere Wiederholung oder ein Satz mehr zählt auch.", es: "Una repetición más limpia o una serie más también cuenta.", fr: "Une rep plus propre ou une série de plus compte aussi.", pt: "Uma repetição mais limpa ou mais uma série também conta.", tr: "Daha temiz bir tekrar ya da bir set de sayılır." }
-      vakjes:
-        bewijs:
-          ref: 6
-          bron: "In an 8-week trial of 43 people with lower body training experience, adding reps at a fixed weight and adding weight at a fixed rep range both worked, with similar results"
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Must you add weight every session?", nl: "Moet je elke sessie gewicht toevoegen?", de: "Musst du jede Einheit Gewicht draufpacken?", es: "¿Debes añadir peso en cada sesión?", fr: "Faut-il ajouter du poids à chaque séance ?", pt: "Tens de aumentar o peso em cada sessão?", tr: "Her antrenmanda ağırlık eklemek şart mı?" }
+      regels:
+        - { en: "Weight is *one way* of several.", nl: "Gewicht is *één manier* van meerdere.", de: "Gewicht ist *ein Weg* von mehreren.", es: "El peso es *una vía* entre varias.", fr: "Le poids est *une voie* parmi d'autres.", pt: "O peso é *uma via* entre várias.", tr: "Ağırlık birçok yoldan *sadece biri.*" }
+        - { en: "An *extra rep* counts too.", nl: "Een *extra herhaling* telt ook.", de: "Eine *zusätzliche Wiederholung* zählt auch.", es: "Una *repetición extra* también cuenta.", fr: "Une *répétition de plus* compte aussi.", pt: "Uma *repetição extra* também conta.", tr: "*Fazladan bir tekrar* da sayılır." }
+        - { en: "So does a *cleaner rep.*", nl: "Een *schonere herhaling* ook.", de: "Eine *sauberere Wiederholung* auch.", es: "Y una *repetición más limpia.*", fr: "Une *répétition plus propre* aussi.", pt: "E uma *repetição mais limpa.*", tr: "*Daha temiz bir tekrar* da." }
+        - { en: "Or *one more set.*", nl: "Of *nog een set.*", de: "Oder *ein Satz mehr.*", es: "O *una serie más.*", fr: "Ou *une série de plus.*", pt: "Ou *mais uma série.*", tr: "Ya da *bir set daha.*" }
+      payoff: { en: "Judge your progress over *weeks,* not days.", nl: "Beoordeel je vooruitgang over *weken,* niet dagen.", de: "Beurteile Fortschritt über *Wochen,* nicht Tage.", es: "Mide tu progreso en *semanas,* no en días.", fr: "Juge tes progrès sur *des semaines,* pas des jours.", pt: "Avalia o progresso em *semanas,* não em dias.", tr: "İlerlemeni günlere değil, *haftalara* göre değerlendir." }
+      scene:
+        sjabloon: "lijstje"
+        voorwerp: "dumbbell"
+        woorden:
+          - { en: "extra rep", nl: "extra herhaling", de: "Extra-Wiederholung", es: "repetición extra", fr: "répétition en plus", pt: "repetição extra", tr: "fazladan tekrar" }
+          - { en: "cleaner rep", nl: "schonere herhaling", de: "sauberere Wiederholung", es: "repetición más limpia", fr: "répétition plus propre", pt: "repetição mais limpa", tr: "daha temiz tekrar" }
+          - { en: "one more set", nl: "nog een set", de: "ein Satz mehr", es: "una serie más", fr: "une série de plus", pt: "mais uma série", tr: "bir set daha" }
+        regel: 2
+        nadruk: 4
+        vink: "payoff"
 
   - key: reps-erbij
     kind: fact

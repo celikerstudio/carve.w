@@ -53,24 +53,43 @@ tips:
       title: "Her 4-8 haftada"
       body: "Efsane: her 4-8 haftada deload yapmalısın. Bu kanıta değil, bir varsayıma dayanan antrenör alışkanlığı."
     film:
-      reviewed: "d2a35af09666bc64"
       v: 2
+      reviewed: "ff31e56f09075345"
       nr: 45
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Every 4 to 8 weeks, you must *deload.*", nl: "Elke 4 tot 8 weken moet je *deloaden.*", de: "Alle 4 bis 8 Wochen musst du *deloaden.*", es: "Cada 4 a 8 semanas debes hacer *deload.*", fr: "Toutes les 4 à 8 semaines, il faut *deloader.*", pt: "A cada 4 a 8 semanas tens de fazer *deload.*", tr: "Her 4-8 haftada bir *deload* yapmalısın." }
-      dacht: { en: "every 4 to 8 weeks", nl: "elke 4 tot 8 weken", de: "alle 4 bis 8 Wochen", es: "cada 4 a 8 semanas", fr: "toutes les 4 à 8 semaines", pt: "a cada 4 a 8 semanas", tr: "her 4-8 haftada" }
-      klopt: { en: "not shown to be needed", nl: "niet bewezen nodig", de: "nicht als nötig belegt", es: "no se ha probado", fr: "pas prouvé nécessaire", pt: "não provado necessário", tr: "gerekli olduğu kanıtlı değil" }
-      zinnen:
-        aanloop: { en: "A *habit among coaches,* not a finding.", nl: "Dit is een *gewoonte van coaches,* geen bevinding.", de: "Das ist eine *Gewohnheit von Trainern,* kein Befund.", es: "Es una *costumbre de entrenadores,* no un hallazgo.", fr: "C'est une *habitude de coachs,* pas une découverte.", pt: "É um *hábito de treinadores,* não uma descoberta.", tr: "Bu *antrenörlerin alışkanlığı,* bir bulgu değil." }
-        uitkomst: { en: "Whether you need it is *not shown.*", nl: "Of je het nodig hebt, is *niet bewezen.*", de: "Ob du es brauchst, ist *nicht belegt.*", es: "Que lo necesites *no está demostrado.*", fr: "Qu'il soit nécessaire n'est *pas démontré.*", pt: "Que precises dele *não está provado.*", tr: "Gerekli olup olmadığı *kanıtlanmış değil.*" }
-      payoff: { en: "Worn out or stalled? *Try a deload.*", nl: "Moe of vastgelopen? *Probeer een deload.*", de: "Erschöpft oder festgefahren? *Probier einen Deload.*", es: "¿Agotado o estancado? *Prueba un deload.*", fr: "Épuisé ou bloqué ? *Essaie un deload.*", pt: "Cansado ou estagnado? *Experimenta um deload.*", tr: "Yorgun ya da tıkandın mı? *Deload dene.*" }
-      sub: { en: "Do fewer sets; the weight can stay.", nl: "Doe minder sets; het gewicht mag blijven.", de: "Weniger Sätze; das Gewicht darf bleiben.", es: "Haz menos series; el peso puede quedarse.", fr: "Fais moins de séries ; le poids peut rester.", pt: "Faz menos séries; o peso pode ficar.", tr: "Daha az set yap; ağırlık aynı kalabilir." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Do you need a deload every 4 to 8 weeks?", nl: "Heb je elke 4 tot 8 weken een deload nodig?", de: "Brauchst du alle 4 bis 8 Wochen einen Deload?", es: "¿Necesitas un deload cada 4 a 8 semanas?", fr: "Faut-il une décharge toutes les 4 à 8 semaines ?", pt: "Precisas de um deload a cada 4 a 8 semanas?", tr: "Her 4 ila 8 haftada deload şart mı?" }
+      regels:
+        - { en: "*No evidence* says so.", nl: "*Geen bewijs* dat dit zo is.", de: "Dafür gibt es *keinen Beleg.*", es: "*No hay evidencia* de eso.", fr: "*Aucune preuve* de ça.", pt: "*Não há provas* disso.", tr: "Bunun *kanıtı yok.*" }
+        - { en: "That rule rests on *an assumption.*", nl: "Die regel berust op *een aanname.*", de: "Die Regel beruht auf *einer Annahme.*", es: "Esa regla se basa en *una suposición.*", fr: "Cette règle repose sur *une hypothèse.*", pt: "Essa regra assenta *num pressuposto.*", tr: "Bu kural *bir varsayıma* dayanıyor." }
+        - { en: "Whether you need one is *not shown.*", nl: "Of je er een nodig hebt: *niet aangetoond.*", de: "Ob du einen brauchst, ist *nicht belegt.*", es: "Que lo necesites *no está demostrado.*", fr: "Qu'il t'en faille un *n'est pas prouvé.*", pt: "Que precises de um *não está provado.*", tr: "Gerekli olduğu *gösterilmedi.*" }
+      payoff: { en: "Take one when you *feel worn out.*", nl: "Neem er een als je *moe voelt.*", de: "Nimm einen, wenn du *dich ausgelaugt fühlst.*", es: "Hazlo cuando *te sientas agotado.*", fr: "Fais-en une quand *tu te sens épuisé.*", pt: "Faz um quando *te sentires esgotado.*", tr: "*Yorgun hissedince* bir tane yap." }
       vakjes:
         bewijs:
           ref: 1
-          bron: "describe regular planned deloading every 4 to 8 weeks as common"
+          bron: "Competitive athletes often deload every 4 to 8 weeks, but that rests on an assumption, not on evidence … Whether you need a deload is not shown … The coaches agreed that a deload could be planned in advance or used when an athlete felt physically or mentally tired"
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "weeks", nl: "weken", de: "Wochen", es: "semanas", fr: "semaines", pt: "semanas", tr: "hafta" }
+          van: 0
+          tot: 10
+          streepjes:
+            - op: 0
+            - op: 2
+            - op: 4
+            - op: 6
+            - op: 8
+            - op: 10
+        lijn:
+          knik: 10
+          label: { en: "your lifts", nl: "je lifts", de: "deine Lifts", es: "tus levantamientos", fr: "tes charges", pt: "as tuas cargas", tr: "kaldırışların" }
+          regel: 3
+        banden:
+          - van: 4
+            tot: 8
+            label: { en: "the rule", nl: "de regel", de: "die Regel", es: "la regla", fr: "la règle", pt: "a regra", tr: "kural" }
+            regel: 2
 
   - key: minder-volume
     kind: fact

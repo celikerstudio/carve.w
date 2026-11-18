@@ -28,24 +28,32 @@ tips:
       title: "1.158 kişi"
       body: "Efsane: bir bölgeyi çalıştırmak oradaki yağı yakar. Bu kadar kişide çalışan uzuv daha fazla yağ kaybetmedi."
     film:
-      reviewed: "bd408046dd9ae613"
       v: 2
+      reviewed: "631613238f9dc0be"
       nr: 52
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Train a spot to *burn the fat there.*", nl: "Train een plek om daar *vet te verbranden.*", de: "Trainiere eine Stelle, um dort *Fett zu verbrennen.*", es: "Entrena una zona para *quemar su grasa.*", fr: "Muscle une zone pour y *brûler le gras.*", pt: "Treina uma zona para *queimar a gordura ali.*", tr: "Bir bölgeyi çalıştırarak orada *yağ yakabilirsin.*" }
-      dacht: { en: "less fat there", nl: "daar minder vet", de: "dort weniger Fett", es: "menos grasa ahí", fr: "moins de gras là", pt: "menos gordura ali", tr: "orada daha az yağ" }
-      klopt: { en: "not less fat there", nl: "daar niet minder vet", de: "dort nicht weniger Fett", es: "no menos grasa ahí", fr: "pas moins de gras là", pt: "não menos gordura ali", tr: "orada daha az yağ yok" }
-      zinnen:
-        aanloop: { en: "*13 studies* compared trained and untrained limbs.", nl: "*13 studies* vergeleken getrainde en ongetrainde ledematen.", de: "*13 Studien* verglichen trainierte und untrainierte Gliedmaßen.", es: "*13 estudios* compararon extremidades entrenadas y no entrenadas.", fr: "*13 études* ont comparé membres entraînés et non entraînés.", pt: "*13 estudos* compararam membros treinados e não treinados.", tr: "*13 çalışma* çalıştırılan ve çalıştırılmayan uzuvları kıyasladı." }
-        uitkomst: { en: "The trained side lost *no more fat.*", nl: "De getrainde kant verloor *niet meer vet.*", de: "Die trainierte Seite verlor *nicht mehr Fett.*", es: "El lado entrenado *no perdió más grasa.*", fr: "Le côté entraîné n'a pas perdu *plus de gras.*", pt: "O lado treinado não perdeu *mais gordura.*", tr: "Çalıştırılan taraf *daha fazla yağ* kaybetmedi." }
-      payoff: { en: "Lose fat *everywhere* with a calorie deficit.", nl: "Verlies vet *overal,* met een calorietekort.", de: "Verliere Fett *überall,* mit einem Kaloriendefizit.", es: "Pierde grasa *en todo el cuerpo* con un déficit.", fr: "Perds du gras *partout,* avec un déficit calorique.", pt: "Perde gordura *em todo o corpo* com um défice.", tr: "Kalori açığıyla yağı *her yerden* ver." }
-      sub: { en: "A trained muscle doesn't burn the fat above it.", nl: "Een getrainde spier verbrandt het vet erop niet.", de: "Ein trainierter Muskel verbrennt das Fett darüber nicht.", es: "Un músculo entrenado no quema la grasa que tiene encima.", fr: "Un muscle travaillé ne brûle pas le gras au-dessus.", pt: "Um músculo treinado não queima a gordura por cima.", tr: "Çalışan kas, üstündeki yağı yakmaz." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Can you burn fat from one spot?", nl: "Kun je vet op één plek verbranden?", de: "Kann man an einer Stelle gezielt Fett verbrennen?", es: "¿Se puede quemar grasa de un solo punto?", fr: "Peut-on brûler le gras d'une seule zone ?", pt: "Dá para queimar gordura num só sítio?", tr: "Tek bir yerden yağ yakılır mı?" }
+      regels:
+        - { en: "Not from *training* that spot.", nl: "Niet door die plek *te trainen.*", de: "Nicht durch *Training* dieser Stelle.", es: "No por *entrenar* ese punto.", fr: "Pas en *entraînant* cette zone.", pt: "Não por *treinar* esse sítio.", tr: "O bölgeyi *çalıştırarak* olmaz." }
+        - { en: "13 studies, *1,158 people.*", nl: "13 onderzoeken, *1.158 mensen.*", de: "13 Studien, *1.158 Menschen.*", es: "13 estudios, *1.158 personas.*", fr: "13 études, *plus de mille personnes.*", pt: "13 estudos, *1.158 pessoas.*", tr: "13 çalışma, *1.158 kişi.*" }
+        - { en: "The trained limb lost *no extra fat.*", nl: "Het getrainde lidmaat verloor *geen extra vet.*", de: "Das trainierte Glied verlor *kein Extra-Fett.*", es: "El miembro entrenado perdió *ninguna grasa extra.*", fr: "Le membre travaillé n'a perdu *aucun gras en plus.*", pt: "O membro treinado não perdeu *gordura extra.*", tr: "Çalıştırılan uzuv *fazladan yağ* kaybetmedi." }
+      payoff: { en: "Skip *spot training* for fat loss.", nl: "Sla *gerichte training* voor vetverlies over.", de: "Spar dir *Spot-Training* zum Abnehmen.", es: "Olvida *entrenar un punto* para perder grasa.", fr: "Oublie *l'entraînement ciblé* pour perdre du gras.", pt: "Esquece *treino localizado* para perder gordura.", tr: "Yağ yakmak için *bölgesel antrenmanı* boşver." }
       vakjes:
         bewijs:
           ref: 2
           bron: "A meta-analysis of 13 studies with 1,158 people compared fat on a trained limb with fat on the untrained limb of the same person. There was no difference: no spot reduction"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "untrained limb", nl: "ongetraind lidmaat", de: "untrainiertes Glied", es: "miembro sin entrenar", fr: "membre non travaillé", pt: "membro não treinado", tr: "çalışmayan uzuv" }
+          waarde: 100
+          regel: 3
+        rechts:
+          label: { en: "trained limb", nl: "getraind lidmaat", de: "trainiertes Glied", es: "miembro entrenado", fr: "membre travaillé", pt: "membro treinado", tr: "çalışan uzuv" }
+          waarde: 100
+          boven: { en: "no extra loss", nl: "geen extra verlies", de: "kein Extra-Verlust", es: "sin pérdida extra", fr: "pas de perte en plus", pt: "sem perda extra", tr: "fazla kayıp yok" }
+          regel: 3
 
   - key: buikspieroefeningen
     kind: myth
@@ -74,24 +82,32 @@ tips:
       title: "6 hafta"
       body: "Efsane: mekik göbeği eritir. Altı haftalık karın çalışması göbek yağını ve beli küçültmedi. Dayanıklılık arttı."
     film:
-      reviewed: "d6eba44f6914180d"
       v: 2
+      reviewed: "50e69d485277886d"
       nr: 51
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Ab exercises *flatten your belly.*", nl: "Buikspieroefeningen maken je buik *platter.*", de: "Bauchübungen machen deinen Bauch *flacher.*", es: "Los abdominales te dejan la barriga *plana.*", fr: "Les exercices d'abdos *aplatissent le ventre.*", pt: "Os abdominais deixam a barriga *mais plana.*", tr: "Karın egzersizleri karnını *düzleştirir.*" }
-      dacht: { en: "less belly fat", nl: "minder buikvet", de: "weniger Bauchfett", es: "menos grasa abdominal", fr: "moins de gras du ventre", pt: "menos gordura abdominal", tr: "daha az göbek yağı" }
-      klopt: { en: "the same belly fat", nl: "zelfde buikvet", de: "gleich viel Bauchfett", es: "la misma grasa abdominal", fr: "autant de gras du ventre", pt: "a mesma gordura abdominal", tr: "aynı göbek yağı" }
-      zinnen:
-        aanloop: { en: "*24 people* did six weeks of ab work.", nl: "*24 mensen* deden zes weken buikwerk.", de: "*24 Personen* machten sechs Wochen Bauchtraining.", es: "*24 personas* hicieron seis semanas de abdominales.", fr: "*24 personnes* ont fait six semaines d'abdos.", pt: "*24 pessoas* fizeram seis semanas de abdominais.", tr: "*24 kişi* altı hafta karın çalıştı." }
-        uitkomst: { en: "Their belly fat: *not lower.*", nl: "Hun buikvet: *niet minder.*", de: "Ihr Bauchfett: *nicht weniger.*", es: "Su grasa abdominal: *no bajó.*", fr: "Leur gras du ventre : *pas moins.*", pt: "A gordura abdominal: *não diminuiu.*", tr: "Göbek yağı: *azalmadı.*" }
-      payoff: { en: "You lose belly fat with a *deficit.*", nl: "Buikvet verlies je met een *tekort.*", de: "Bauchfett verlierst du mit einem *Defizit.*", es: "La grasa abdominal se pierde con un *déficit.*", fr: "Le gras du ventre part avec un *déficit.*", pt: "A gordura abdominal perde-se com um *défice.*", tr: "Göbek yağını *kalori açığıyla* verirsin." }
-      sub: { en: "Ab work does build endurance, though.", nl: "Buikwerk geeft je wel meer uithouding.", de: "Bauchtraining bringt dafür mehr Ausdauer.", es: "Eso sí, los abdominales dan más resistencia.", fr: "Les abdos donnent en revanche plus d'endurance.", pt: "Os abdominais dão, sim, mais resistência.", tr: "Karın çalışması dayanıklılığı artırır." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Do ab exercises flatten your belly?", nl: "Maken buikoefeningen je buik platter?", de: "Machen Bauchübungen den Bauch flacher?", es: "¿Los abdominales aplanan la barriga?", fr: "Les abdos aplatissent-ils le ventre ?", pt: "Os abdominais achatam a barriga?", tr: "Karın egzersizleri göbeği eritir mi?" }
+      regels:
+        - { en: "*No.*", nl: "*Nee.*", de: "*Nein.*", es: "*No.*", fr: "*Non.*", pt: "*Não.*", tr: "*Hayır.*" }
+        - { en: "After *six weeks,* belly fat didn't shrink.", nl: "Na *zes weken* kromp de buikvet niet.", de: "Nach *sechs Wochen* schrumpfte das Bauchfett nicht.", es: "Tras *seis semanas,* la grasa no bajó.", fr: "Après *six semaines,* le gras n'a pas fondu.", pt: "Após *seis semanas,* a gordura não diminuiu.", tr: "*Altı hafta* sonra göbek yağı azalmadı." }
+        - { en: "Their ab *endurance* did improve.", nl: "Hun *buikuithouding* werd wel beter.", de: "Ihre *Bauchausdauer* wurde aber besser.", es: "Su *resistencia* abdominal sí mejoró.", fr: "Leur *endurance* abdominale a progressé.", pt: "A *resistência* abdominal melhorou.", tr: "Karın *dayanıklılığı* ise arttı." }
+      payoff: { en: "Train abs for *strength,* not fat.", nl: "Train buik voor *kracht,* niet voor vet.", de: "Trainiere Bauch für *Kraft,* nicht für Fett.", es: "Entrena abdominales por *fuerza,* no por grasa.", fr: "Travaille les abdos pour *la force,* pas le gras.", pt: "Treina abdominais para *força,* não gordura.", tr: "Karnı *güç* için çalıştır, yağ için değil." }
       vakjes:
         bewijs:
           ref: 3
-          bron: "In a trial with 24 sedentary adults, six weeks of abdominal exercises five days a week did not reduce belly fat, waist size or body fat compared with a group that did not train"
+          bron: "six weeks of abdominal exercises five days a week did not reduce belly fat, waist size or body fat compared with a group that did not train. Their abdominal endurance did improve"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "ab work", nl: "buiktraining", de: "Bauchtraining", es: "con abdominales", fr: "avec abdos", pt: "com abdominais", tr: "karın çalışması" }
+          waarde: 100
+          regel: 2
+        rechts:
+          label: { en: "no ab work", nl: "geen buiktraining", de: "kein Bauchtraining", es: "sin abdominales", fr: "sans abdos", pt: "sem abdominais", tr: "karın çalışması yok" }
+          waarde: 100
+          boven: { en: "same belly fat", nl: "zelfde buikvet", de: "gleiches Bauchfett", es: "misma grasa", fr: "même gras", pt: "mesma gordura", tr: "aynı göbek yağı" }
+          regel: 2
 
   - key: buikvet-kwijt
     kind: fact

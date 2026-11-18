@@ -189,24 +189,33 @@ tips:
       title: "%47"
       body: "Efsane: metabolizmam kilo vermeme izin vermiyor. Bir çalışmada metabolizma normaldi, yenen %47 eksik bildiriliyordu."
     film:
-      reviewed: "e8b4a9145ae83452"
       v: 2
+      reviewed: "ba9ba42522eea4ac"
       nr: 31
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "My metabolism *won't let me lose weight.*", nl: "Mijn stofwisseling *laat me niet afvallen.*", de: "Mein Stoffwechsel *lässt mich nicht abnehmen.*", es: "Mi metabolismo *no me deja adelgazar.*", fr: "Mon métabolisme *m'empêche de maigrir.*", pt: "O meu metabolismo *não me deixa emagrecer.*", tr: "Metabolizmam *kilo vermeme izin vermiyor.*" }
-      dacht: { en: "a slow metabolism", nl: "trage stofwisseling", de: "langsamer Stoffwechsel", es: "metabolismo lento", fr: "métabolisme lent", pt: "metabolismo lento", tr: "yavaş metabolizma" }
-      klopt: { en: "a normal metabolism", nl: "normale stofwisseling", de: "normaler Stoffwechsel", es: "metabolismo normal", fr: "métabolisme normal", pt: "metabolismo normal", tr: "normal metabolizma" }
-      zinnen:
-        aanloop: { en: "People who couldn't lose were *measured precisely.*", nl: "Mensen die niet afvielen werden *precies gemeten.*", de: "Wer nicht abnahm, wurde *genau gemessen.*", es: "A quienes no adelgazaban los *midieron con precisión.*", fr: "Ceux qui ne maigrissaient pas ont été *mesurés précisément.*", pt: "Quem não emagrecia foi *medido com precisão.*", tr: "Kilo veremeyenler *tam olarak ölçüldü.*" }
-        uitkomst: { en: "They reported *47% too little* food.", nl: "Ze meldden *47% te weinig* eten.", de: "Sie meldeten *47 % zu wenig* Essen.", es: "Declararon *un 47 % menos* de lo que comían.", fr: "Ils ont déclaré *47 % de moins* de nourriture.", pt: "Declararam *menos 47 %* do que comiam.", tr: "Yediklerini *%47 eksik* bildirdiler." }
-      payoff: { en: "Log *everything* for two weeks, oil included.", nl: "Log twee weken *alles,* ook olie en drankjes.", de: "Protokolliere zwei Wochen *alles,* auch Öl und Getränke.", es: "Anota *todo* dos semanas, también aceite y bebidas.", fr: "Note *tout* pendant deux semaines, huile et boissons aussi.", pt: "Regista *tudo* durante duas semanas, até óleo e bebidas.", tr: "İki hafta *her şeyi* kaydet, yağ dahil." }
-      sub: { en: "Small things are the easiest to miss.", nl: "Kleine dingen zijn het makkelijkst te missen.", de: "Kleinigkeiten übersieht man am leichtesten.", es: "Lo pequeño es lo que más se pasa por alto.", fr: "Les petites choses sont les plus faciles à oublier.", pt: "As coisas pequenas são as mais fáceis de falhar.", tr: "Küçük şeyleri kaçırmak en kolay olanı." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Can a slow metabolism stop you losing weight?", nl: "Kan een traag metabolisme afvallen tegenhouden?", de: "Kann ein langsamer Stoffwechsel Abnehmen verhindern?", es: "¿Puede un metabolismo lento impedirte adelgazar?", fr: "Un métabolisme lent peut-il empêcher de maigrir ?", pt: "Um metabolismo lento pode impedir-te de emagrecer?", tr: "Yavaş metabolizma kilo vermeni engeller mi?" }
+      regels:
+        - { en: "In one study, *no.*", nl: "In één studie: *nee.*", de: "In einer Studie: *nein.*", es: "En un estudio, *no.*", fr: "Dans une étude, *non.*", pt: "Num estudo, *não.*", tr: "Bir çalışmada *hayır.*" }
+        - { en: "People who said it did were *measured.*", nl: "Wie dat zei, werd *gemeten.*", de: "Wer das sagte, wurde *gemessen.*", es: "A quienes lo decían, los *midieron.*", fr: "Ceux qui le disaient ont été *mesurés.*", pt: "Quem dizia isso foi *medido.*", tr: "Öyle diyenler *ölçüldü.*" }
+        - { en: "Their metabolism was *normal.*", nl: "Hun stofwisseling was *normaal.*", de: "Der Stoffwechsel war *normal.*", es: "Su metabolismo era *normal.*", fr: "Leur métabolisme était *normal.*", pt: "O metabolismo era *normal.*", tr: "Metabolizmaları *normaldi.*" }
+        - { en: "They underreported food by *47%.*", nl: "Ze gaven *47%* te weinig op.", de: "Sie gaben *47 %* zu wenig Essen an.", es: "Declararon *47 %* menos comida.", fr: "Ils sous-déclaraient leur nourriture de *47 %.*", pt: "Declararam *47%* menos comida.", tr: "Yediklerini *%47* eksik bildirdiler." }
+      payoff: { en: "Weigh and log *what you eat.*", nl: "Weeg en log *wat je eet.*", de: "Wiege und protokolliere, *was du isst.*", es: "Pesa y apunta *lo que comes.*", fr: "Pèse et note *ce que tu manges.*", pt: "Pesa e regista *o que comes.*", tr: "Ne *yediğini* tart ve kaydet." }
       vakjes:
         bewijs:
           ref: 6
-          bron: "Their metabolism was normal. They had underreported what they ate by 47% on average"
+          bron: "In a 1992 study, people who said they couldn't lose weight on less than 1,200 kcal a day were measured precisely. Their metabolism was normal. They had underreported what they ate by 47% on average"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "actually ate", nl: "echt gegeten", de: "wirklich gegessen", es: "comió de verdad", fr: "mangé réellement", pt: "comeram mesmo", tr: "gerçekte yenen" }
+          waarde: 100
+          regel: 4
+        rechts:
+          label: { en: "reported", nl: "opgegeven", de: "angegeben", es: "declarado", fr: "déclaré", pt: "declarado", tr: "bildirilen" }
+          waarde: 53
+          boven: { en: "47% less", nl: "47% minder", de: "47 % weniger", es: "47 % menos", fr: "47 % en moins", pt: "47% menos", tr: "%47 az" }
+          regel: 4
 
   - key: kleine-dingen
     kind: fact

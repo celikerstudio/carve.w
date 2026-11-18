@@ -202,23 +202,33 @@ tips:
       title: "45 dakika"
       body: "24 çalışmada kafein bu kadar uykuya mal oldu. Pre-workout'u yatmadan en az 13,2 saat önce al."
     film:
-      reviewed: "424b24b965ad0fcb"
       v: 2
+      reviewed: "927a0cd621a54953"
       nr: 23
-      vorm: kort
-      categorie: cafeine
-      haak: { en: "What does caffeine cost *your sleep?*", nl: "Wat kost cafeïne *aan slaap?*", de: "Was kostet Koffein *an Schlaf?*", es: "¿Cuánto sueño *cuesta* la cafeína?", fr: "Combien de sommeil *coûte* la caféine ?", pt: "Quanto sono *custa* a cafeína?", tr: "Kafein *uykundan* ne götürür?" }
-      dacht: { en: "no sleep lost", nl: "geen slaap kwijt", de: "kein Schlaf verloren", es: "ningún sueño perdido", fr: "aucun sommeil perdu", pt: "nenhum sono perdido", tr: "uyku kaybı yok" }
-      klopt: { en: "45 minutes less sleep", nl: "45 minuten minder slaap", de: "45 Minuten weniger Schlaf", es: "45 minutos menos de sueño", fr: "45 minutes de sommeil en moins", pt: "menos 45 minutos de sono", tr: "45 dakika daha az uyku" }
-      zinnen:
-        aanloop: { en: "*24 studies* looked at caffeine and sleep.", nl: "*24 studies* keken naar cafeïne en slaap.", de: "*24 Studien* untersuchten Koffein und Schlaf.", es: "*24 estudios* miraron cafeína y sueño.", fr: "*24 études* ont regardé la caféine et le sommeil.", pt: "*24 estudos* analisaram cafeína e sono.", tr: "*24 çalışma* kafein ve uykuya baktı." }
-        uitkomst: { en: "On average, caffeine cost *45 minutes* of sleep.", nl: "Gemiddeld kostte cafeïne *45 minuten* slaap.", de: "Im Schnitt kostete Koffein *45 Minuten* Schlaf.", es: "De media, la cafeína restó *45 minutos* de sueño.", fr: "En moyenne, la caféine a coûté *45 minutes* de sommeil.", pt: "Em média, a cafeína custou *45 minutos* de sono.", tr: "Ortalama olarak kafein *45 dakika* uyku kaybettirdi." }
-      payoff: { en: "Keep your pre-workout *far from bedtime.*", nl: "Zet je pre-workout *ver van bedtijd.*", de: "Nimm dein Pre-Workout *weit vor dem Schlafen.*", es: "Toma tu pre-entreno *lejos de la hora de dormir.*", fr: "Prends ton pré-workout *loin du coucher.*", pt: "Toma o pré-treino *longe da hora de deitar.*", tr: "Pre-workout'u *yatma saatinden uzak* tut." }
-      sub: { en: "The bigger the dose, the earlier.", nl: "Hoe groter de dosis, hoe eerder.", de: "Je größer die Dosis, desto früher.", es: "Cuanto mayor la dosis, antes.", fr: "Plus la dose est grande, plus tôt.", pt: "Quanto maior a dose, mais cedo.", tr: "Doz büyüdükçe daha erken." }
+      vorm: "verhaal"
+      categorie: "cafeine"
+      haak: { en: "How far from bed should pre-workout be?", nl: "Hoe lang voor bed moet je pre-workout nemen?", de: "Wie lange vor dem Bett nimmst du Pre-Workout?", es: "¿Cuántas horas antes de dormir tomar pre-entreno?", fr: "À quelle distance du coucher prendre un pré-workout ?", pt: "Quanto tempo antes de dormir tomar pré-treino?", tr: "Pre-workout yatmadan ne kadar önce alınmalı?" }
+      regels:
+        - { en: "At least *13.2 hours.*", nl: "Minstens *13,2 uur.*", de: "Mindestens *13,2 Stunden.*", es: "Al menos *13,2 horas.*", fr: "Au moins *13,2 heures.*", pt: "Pelo menos *13,2 horas.*", tr: "En az *13,2 saat.*" }
+        - { en: "A coffee needs *8.8 hours.*", nl: "Een koffie heeft *8,8 uur* nodig.", de: "Ein Kaffee braucht *8,8 Stunden.*", es: "Un café necesita *8,8 horas.*", fr: "Un café demande *8,8 heures.*", pt: "Um café precisa de *8,8 horas.*", tr: "Bir kahve *8,8 saat* ister." }
+        - { en: "That's to avoid *losing sleep.*", nl: "Dat is om *slaapverlies* te voorkomen.", de: "Damit du *keinen Schlaf verlierst.*", es: "Es para evitar *perder sueño.*", fr: "C'est pour éviter de *perdre du sommeil.*", pt: "Isto é para evitar *perder sono.*", tr: "Amaç *uykunu kaybetmemek.*" }
+      payoff: { en: "Evening session? *Go small* or skip.", nl: "Avondtraining? *Houd het klein* of sla over.", de: "Abendtraining? *Nimm wenig* oder lass es.", es: "¿Entrenas de noche? *Poca dosis* o nada.", fr: "Séance du soir ? *Petite dose* ou rien.", pt: "Treino à noite? *Dose pequena* ou nada.", tr: "Akşam antrenmanı? *Az al* ya da atla." }
       vakjes:
         bewijs:
           ref: 5
-          bron: "Across 24 studies, caffeine cut total sleep by 45 minutes"
+          bron: "To avoid losing sleep, the authors calculated that a coffee (107 mg) should be drunk at least 8.8 hours before bed, and a standard pre-workout serving (217.5 mg) at least 13.2 hours before"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "coffee", nl: "koffie", de: "Kaffee", es: "café", fr: "café", pt: "café", tr: "kahve" }
+          waarde: 8.8
+          boven: { en: "8.8 hours", nl: "8,8 uur", de: "8,8 Stunden", es: "8,8 horas", fr: "8,8 heures", pt: "8,8 horas", tr: "8,8 saat" }
+          regel: 2
+        rechts:
+          label: { en: "pre-workout", nl: "pre-workout", de: "Pre-Workout", es: "pre-entreno", fr: "pré-workout", pt: "pré-treino", tr: "pre-workout" }
+          waarde: 13.2
+          boven: { en: "13.2 hours", nl: "13,2 uur", de: "13,2 Stunden", es: "13,2 horas", fr: "13,2 heures", pt: "13,2 horas", tr: "13,2 saat" }
+          regel: 1
 
   - key: halfwaardetijd
     kind: fact
@@ -246,93 +256,43 @@ tips:
       title: "4-6 saat"
       body: "Kafeinin yarısı bu sürede gider. 18:00'de 200 mg, 23:00'te hâlâ yaklaşık 100 mg demek."
     film:
-      nr: 21
-      reviewed: "9827df080b5f41ed"
       v: 2
-      vorm: mechanisme
-      categorie: cafeine
-      prop: shaker
-      haak:
-        en: "Your 6 pm pre-workout is *still up* at bedtime."
-        nl: "Je pre-workout van 18:00 drinkt *vannacht* nog mee."
-        de: "Dein Pre-Workout um 18 Uhr ist *nachts* noch aktiv."
-        es: "Tu pre-entreno de las 18:00 sigue *activo* al dormir."
-        fr: "Ton pré-workout de 18 h est *encore là* au coucher."
-        pt: "O teu pré-treino das 18h ainda está *ativo* ao deitar."
-        tr: "18:00 pre-workout'un yatarken *hâlâ* etkili."
-      zinnen:
-        werkt:
-          en: "Your dose goes *into your blood.*"
-          nl: "Je dosis gaat je *bloed* in."
-          de: "Die Dosis geht in dein *Blut.*"
-          es: "La dosis pasa a tu *sangre.*"
-          fr: "La dose passe dans ton *sang.*"
-          pt: "A dose passa para o teu *sangue.*"
-          tr: "Doz *kanına* karışır."
-        halveert:
-          en: "After *5 hours,* half is gone."
-          nl: "Na *5 uur* is de helft eruit."
-          de: "Nach *5 Stunden* ist die Hälfte weg."
-          es: "Tras *5 horas,* se va la mitad."
-          fr: "Après *5 h,* la moitié est partie."
-          pt: "Após *5 horas,* metade desapareceu."
-          tr: "*5 saat* sonra yarısı gider."
-        moment:
-          en: "Bedtime: still *{moment} mg* in you."
-          nl: "Bedtijd: nog *{moment} mg* in je bloed."
-          de: "Schlafenszeit: noch *{moment} mg* im Blut."
-          es: "A dormir: aún *{moment} mg* en sangre."
-          fr: "Au coucher : encore *{moment} mg* dans le sang."
-          pt: "Ao deitar: ainda *{moment} mg* no sangue."
-          tr: "Yatarken: kanında hâlâ *{moment} mg*."
-        draai:
-          en: "Take it at 10 am? Then *{draai} mg.*"
-          nl: "Neem je hem om 10:00? Dan *{draai} mg.*"
-          de: "Um 10:00 genommen? Dann *{draai} mg.*"
-          es: "¿A las 10:00? Entonces *{draai} mg.*"
-          fr: "Prise à 10 h ? Alors *{draai} mg.*"
-          pt: "Às 10:00? Aí são *{draai} mg.*"
-          tr: "Saat 10:00'da al: *{draai} mg* kalır."
+      reviewed: "6f4fa5697fc174ce"
+      nr: 21
+      vorm: "verhaal"
+      categorie: "cafeine"
+      haak: { en: "How long does caffeine stay in you?", nl: "Hoe lang blijft cafeïne in je lijf?", de: "Wie lange bleibt Koffein in deinem Körper?", es: "¿Cuánto tiempo se queda la cafeína en tu cuerpo?", fr: "Combien de temps la caféine reste-t-elle en toi ?", pt: "Quanto tempo fica a cafeína no teu corpo?", tr: "Kafein vücudunda ne kadar kalır?" }
+      regels:
+        - { en: "Half is gone after *4 to 6 hours.*", nl: "Na *4 tot 6 uur* de helft weg.", de: "Nach *4 bis 6 Stunden* ist die Hälfte weg.", es: "La mitad desaparece tras *4 a 6 horas.*", fr: "La moitié disparaît après *4 à 6 heures.*", pt: "Metade desaparece após *4 a 6 horas.*", tr: "Yarısı *4 ila 6 saatte* gider." }
+        - { en: "A 6 pm dose leaves *half* by 11.", nl: "Om 18:00 genomen? Om 23:00 *nog de helft.*", de: "Um 18:00 genommen: um 23:00 *noch die Hälfte.*", es: "A las 18:00: a las 23:00, *queda la mitad.*", fr: "Prise à 18:00, *la moitié* reste à 23:00.", pt: "Às 18:00, às 23:00 fica *metade.*", tr: "18:00'deki dozun *yarısı* 23:00'te kalır." }
+        - { en: "For some people it takes *10 hours.*", nl: "Bij sommigen duurt het *10 uur.*", de: "Bei manchen dauert es *10 Stunden.*", es: "A algunas personas les dura *10 horas.*", fr: "Chez certains, ça prend *10 heures.*", pt: "Em algumas pessoas demora *10 horas.*", tr: "Bazılarında *10 saat* sürer." }
+      payoff: { en: "Count back from bedtime, *with margin.*", nl: "Reken terug vanaf bedtijd, *met marge.*", de: "Rechne ab Schlafenszeit zurück, *mit Puffer.*", es: "Cuenta hacia atrás desde dormir, *con margen.*", fr: "Compte à rebours depuis le coucher, *avec de la marge.*", pt: "Conta a partir da hora de dormir, *com margem.*", tr: "Yatma saatinden geriye say, *biraz pay bırak.*" }
       vakjes:
-        start:
-          waarde: 200
-          eenheid: mg
+        bewijs:
           ref: 1
-          bron: "A half-life of 5 hours means that a 200 mg pre-workout at 6 pm still leaves about 100 mg in your blood at 11 pm"
-        curve:
-          soort: halfwaarde
+          bron: "On average, half of the caffeine is gone after 4 to 6 hours. Between adults it varies from 1.5 to as much as 10 hours … A half-life of 5 hours means that a 200 mg pre-workout at 6 pm still leaves about 100 mg in your blood at 11 pm"
+      scene:
+        sjabloon: "tijdlijn"
+        as:
+          label: { en: "time", nl: "tijd", de: "Zeit", es: "hora", fr: "heure", pt: "hora", tr: "saat" }
+          van: "18:00"
+          tot: "24:00"
+          streepjes:
+            - op: "18:00"
+            - op: "20:00"
+            - op: "22:00"
+            - op: "24:00"
+        lijn:
+          soort: "halfwaarde"
           uur: 5
-          ref: 1
-          bron: "A half-life of 5 hours means that a 200 mg pre-workout at 6 pm still leaves about 100 mg in your blood at 11 pm"
-        van: "18:00"
+          begin: "18:00"
+        stip:
+          label: { en: "caffeine", nl: "cafeïne", de: "Koffein", es: "cafeína", fr: "caféine", pt: "cafeína", tr: "kafein" }
+          regel: 1
         moment:
-          om: "23:00"
-          label:
-            en: "bedtime"
-            nl: "bedtijd"
-            de: "Schlafenszeit"
-            es: "al dormir"
-            fr: "coucher"
-            pt: "ao deitar"
-            tr: "yatış"
-        draai:
-          van: "10:00"
-      payoff:
-        en: "Stop *13 hours* before bed."
-        nl: "Stop *13 uur* voor je slaapt."
-        de: "Stopp *13 Stunden* vor dem Schlafen."
-        es: "Para *13 horas* antes de dormir."
-        fr: "Arrête *13 h* avant le coucher."
-        pt: "Pára *13 horas* antes de dormir."
-        tr: "Yatmadan *13 saat* önce bırak."
-      sub:
-        en: "That is the gap for a standard pre-workout."
-        nl: "Dat is de afstand voor een standaard pre-workout."
-        de: "So viel Abstand braucht ein Standard-Pre-Workout."
-        es: "Es la distancia para un pre-entreno estándar."
-        fr: "C'est la marge pour un pré-workout standard."
-        pt: "É a margem para um pré-treino padrão."
-        tr: "Standart bir pre-workout için gereken süre bu."
+          op: "23:00"
+          label: { en: "half left", nl: "helft over", de: "Hälfte übrig", es: "queda la mitad", fr: "moitié restante", pt: "metade restante", tr: "yarısı kaldı" }
+          regel: 2
 
   - key: uitdrogen
     kind: myth
@@ -539,23 +499,32 @@ tips:
       title: "8-9 kat"
       body: "Benzer kafelerden bazı bardaklarda diğerlerinden bu kadar fazla kafein ölçüldü. Sabah kahveni de say."
     film:
-      reviewed: "24c6e1d3957a55e2"
       v: 2
+      reviewed: "06376fdbad72c071"
       nr: 22
-      vorm: kort
-      categorie: cafeine
-      haak: { en: "How much caffeine is *in a cup?*", nl: "Hoeveel cafeïne zit er *in een kop?*", de: "Wie viel Koffein steckt *in einer Tasse?*", es: "¿Cuánta cafeína hay *en una taza?*", fr: "Combien de caféine y a-t-il *dans une tasse ?*", pt: "Quanta cafeína há *numa chávena?*", tr: "Bir fincanda *ne kadar kafein* var?" }
-      dacht: { en: "every cup is equal", nl: "elke kop is gelijk", de: "jede Tasse ist gleich", es: "todas las tazas son iguales", fr: "toutes les tasses se valent", pt: "todas as chávenas são iguais", tr: "her fincan aynıdır" }
-      klopt: { en: "8 to 9 times apart", nl: "8 tot 9 keer verschil", de: "8 bis 9 Mal Unterschied", es: "8 a 9 veces de diferencia", fr: "8 à 9 fois d'écart", pt: "8 a 9 vezes de diferença", tr: "8-9 kat fark" }
-      zinnen:
-        aanloop: { en: "Coffee from *similar shops* was measured.", nl: "Koffie van *vergelijkbare zaken* werd gemeten.", de: "Kaffee aus *ähnlichen Läden* wurde gemessen.", es: "Se midió café de *tiendas parecidas.*", fr: "On a mesuré du café de *boutiques similaires.*", pt: "Mediu-se café de *lojas parecidas.*", tr: "Benzer *dükkânlardaki* kahveler ölçüldü." }
-        uitkomst: { en: "Some cups had *8 to 9 times* more.", nl: "Sommige koppen hadden *8 tot 9 keer* meer.", de: "Eine Tasse hatte *8 bis 9 Mal* mehr Koffein.", es: "Una taza tenía *8 a 9 veces* más cafeína.", fr: "Une tasse avait *8 à 9 fois* plus de caféine.", pt: "Uma chávena tinha *8 a 9 vezes* mais cafeína.", tr: "Bir fincanda *8-9 kat* daha fazla kafein vardı." }
-      payoff: { en: "Count *every coffee,* the morning one too.", nl: "Tel *elke koffie* mee, ook 's ochtends.", de: "Zähl *jeden Kaffee* mit, auch morgens.", es: "Cuenta *cada café,* también el de la mañana.", fr: "Compte *chaque café,* celui du matin aussi.", pt: "Conta *cada café,* também o da manhã.", tr: "*Her kahveyi* say, sabahkini de." }
-      sub: { en: "Pre-workouts vary just as much.", nl: "Een pre-workout schommelt net zo sterk.", de: "Pre-Workouts schwanken genauso stark.", es: "Los pre-entrenos varían igual de mucho.", fr: "Les pré-workouts varient autant.", pt: "Os pré-treinos variam tanto como isso.", tr: "Pre-workout ürünleri de aynı kadar değişir." }
+      vorm: "verhaal"
+      categorie: "cafeine"
+      haak: { en: "Is every cup of coffee the same?", nl: "Is elke kop koffie hetzelfde?", de: "Ist jede Tasse Kaffee gleich?", es: "¿Todas las tazas de café son iguales?", fr: "Toutes les tasses de café se valent-elles ?", pt: "Todas as chávenas de café são iguais?", tr: "Her fincan kahve aynı mı?" }
+      regels:
+        - { en: "*Not even close.*", nl: "*Niet eens in de buurt.*", de: "*Nicht annähernd.*", es: "*Ni de lejos.*", fr: "*Pas du tout.*", pt: "*Nem por isso.*", tr: "*Alakası bile yok.*" }
+        - { en: "Similar shops, *8 to 9 times* the caffeine.", nl: "Vergelijkbare zaken, *8 tot 9 keer* zoveel cafeïne.", de: "Ähnliche Läden, *8 bis 9 Mal* so viel Koffein.", es: "Cafeterías parecidas, *de 8 a 9 veces* más cafeína.", fr: "Cafés similaires, *8 à 9 fois* plus de caféine.", pt: "Cafés semelhantes, *8 a 9 vezes* mais cafeína.", tr: "Benzer yerlerde *8 ila 9 kat* kafein farkı." }
+        - { en: "Pre-workouts vary *just as much.*", nl: "Pre-workouts verschillen *net zoveel.*", de: "Pre-Workouts schwanken *genauso stark.*", es: "Los pre-entrenos varían *igual de mucho.*", fr: "Les pré-workouts varient *tout autant.*", pt: "Os pré-treinos variam *tanto quanto.*", tr: "Pre-workout'lar *aynı derecede* değişir." }
+      payoff: { en: "Count *every source,* morning coffee too.", nl: "Tel *elke bron* mee, ook ochtendkoffie.", de: "Zähl *jede Quelle,* auch den Morgenkaffee.", es: "Cuenta *cada fuente,* también el café matinal.", fr: "Compte *chaque source,* le café du matin aussi.", pt: "Conta *cada fonte,* também o café da manhã.", tr: "*Her kaynağı* say, sabah kahvesini de." }
       vakjes:
         bewijs:
           ref: 1
           bron: "Coffee bought at similar shops has been measured with 8 to 9 times more caffeine in one cup than in another, and pre-workout products vary just as much"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "one cup", nl: "een kop", de: "eine Tasse", es: "una taza", fr: "une tasse", pt: "uma chávena", tr: "bir fincan" }
+          waarde: 1
+          regel: 2
+        rechts:
+          label: { en: "another cup", nl: "andere kop", de: "andere Tasse", es: "otra taza", fr: "une autre", pt: "outra chávena", tr: "başka fincan" }
+          waarde: 8.5
+          boven: { en: "8-9 times", nl: "8-9 keer", de: "8-9 Mal", es: "8-9 veces", fr: "8-9 fois", pt: "8-9 vezes", tr: "8-9 kat" }
+          regel: 2
 
   - key: zwanger
     kind: fact

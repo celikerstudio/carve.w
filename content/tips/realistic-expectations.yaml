@@ -82,24 +82,34 @@ tips:
       title: "Sadece spor"
       body: "Efsane: tek başına spor kilo eritir. 80 çalışmada az kayıp sağladı. Diyetli programlar daha iyiydi."
     film:
-      reviewed: "58d56c2fd0e6f430"
       v: 2
+      reviewed: "20cca96930af7392"
       nr: 97
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Exercise alone *melts the weight off.*", nl: "Van alleen sporten *smelt het vet weg.*", de: "Allein durch Sport *schmilzt das Gewicht.*", es: "Solo con ejercicio *adelgazas mucho.*", fr: "Le sport seul *fait fondre le poids.*", pt: "Só com exercício *perdes muito peso.*", tr: "Tek başına spor *kiloları eritir.*" }
-      dacht: { en: "lots of loss from exercise", nl: "veel verlies door sporten", de: "viel Verlust durch Sport", es: "mucha pérdida con ejercicio", fr: "beaucoup de perte par le sport", pt: "muita perda com exercício", tr: "sporla çok kilo kaybı" }
-      klopt: { en: "little loss from exercise", nl: "weinig verlies door sporten", de: "wenig Verlust durch Sport", es: "poca pérdida con ejercicio", fr: "peu de perte par le sport", pt: "pouca perda com exercício", tr: "sporla az kilo kaybı" }
-      zinnen:
-        aanloop: { en: "*80 trials* followed people at least a year.", nl: "*80 studies* volgden mensen minstens een jaar.", de: "*80 Studien* begleiteten Menschen mindestens ein Jahr.", es: "*80 estudios* siguieron a gente al menos un año.", fr: "*80 études* ont suivi des gens au moins un an.", pt: "*80 estudos* seguiram pessoas pelo menos um ano.", tr: "*80 çalışma* insanları en az bir yıl izledi." }
-        uitkomst: { en: "Exercise alone gave *little weight loss.*", nl: "Alleen sporten gaf *weinig gewichtsverlies.*", de: "Sport allein brachte *wenig Gewichtsverlust.*", es: "El ejercicio solo dio *poca pérdida de peso.*", fr: "Le sport seul a donné *peu de perte.*", pt: "Só o exercício deu *pouca perda de peso.*", tr: "Tek başına spor *az kilo kaybı* verdi." }
-      payoff: { en: "Pair training with *a reduced-calorie diet.*", nl: "Combineer sporten met *minder calorieën eten.*", de: "Kombiniere Training mit *weniger Kalorien.*", es: "Combina el entreno con *menos calorías.*", fr: "Associe l'entraînement à *moins de calories.*", pt: "Combina o treino com *menos calorias.*", tr: "Antrenmanı *daha az kaloriyle* birleştir." }
-      sub: { en: "Programs built on a diet did better.", nl: "Programma's met een dieet deden het beter.", de: "Programme mit Diät schnitten besser ab.", es: "Los programas con dieta fueron mejores.", fr: "Les programmes avec régime ont mieux marché.", pt: "Os programas com dieta foram melhores.", tr: "Diyetli programlar daha iyi sonuç verdi." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does exercise alone melt the weight off?", nl: "Smelt het gewicht weg door alleen sporten?", de: "Lässt Sport allein die Kilos schmelzen?", es: "¿El ejercicio solo derrite el peso?", fr: "Le sport seul fait-il fondre le poids ?", pt: "O exercício sozinho derrete o peso?", tr: "Sadece egzersiz kiloları eritir mi?" }
+      regels:
+        - { en: "*Not much.*", nl: "*Niet veel.*", de: "*Kaum.*", es: "*No mucho.*", fr: "*Pas beaucoup.*", pt: "*Não muito.*", tr: "*Pek değil.*" }
+        - { en: "In 80 trials, exercise alone gave *little loss.*", nl: "In 80 studies gaf sporten alleen *weinig verlies.*", de: "In 80 Studien brachte Sport allein *wenig Verlust.*", es: "En 80 ensayos, el ejercicio solo dio *poca pérdida.*", fr: "Dans 80 essais, le sport seul donnait *peu de perte.*", pt: "Em 80 ensaios, só exercício deu *pouca perda.*", tr: "80 denemede tek başına egzersiz *az kayıp* verdi." }
+        - { en: "Diet programs gave *5 to 8.5 kg.*", nl: "Dieetprogramma's gaven *5 tot 8,5 kg.*", de: "Diätprogramme brachten *5 bis 8,5 kg.*", es: "Los programas de dieta dieron *5 a 8,5 kg.*", fr: "Les régimes donnaient *5 à 8,5 kg.*", pt: "Programas de dieta deram *5 a 8,5 kg.*", tr: "Diyet programları *5 ila 8,5 kg* verdi." }
+        - { en: "That was in the *first six months.*", nl: "Dat was in de *eerste zes maanden.*", de: "Das war in den *ersten sechs Monaten.*", es: "Eso fue en los *primeros seis meses.*", fr: "C'était sur les *six premiers mois.*", pt: "Isso foi nos *primeiros seis meses.*", tr: "Bu *ilk altı ayda* oldu." }
+      payoff: { en: "Pair your training with *a diet.*", nl: "Combineer je training met *een dieet.*", de: "Kombiniere dein Training mit *einer Diät.*", es: "Combina tu entrenamiento con *una dieta.*", fr: "Associe ton entraînement à *un régime.*", pt: "Junta ao treino *uma dieta.*", tr: "Antrenmanını *bir diyetle* birleştir." }
       vakjes:
         bewijs:
           ref: 2
-          bron: "A review of 80 weight loss trials with at least a year of follow-up … Advice alone and exercise alone gave little weight loss"
+          bron: "A review of 80 weight loss trials with at least a year of follow-up … programs with a diet (diet alone, diet and exercise, or meal replacements) gave an average loss of 5 to 8.5 kg, or 5 to 9% of starting weight, in the first six months … Advice alone and exercise alone gave little weight loss"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "exercise alone", nl: "alleen sporten", de: "nur Sport", es: "solo ejercicio", fr: "sport seul", pt: "só exercício", tr: "sadece egzersiz" }
+          waarde: 15
+          boven: { en: "little", nl: "weinig", de: "wenig", es: "poco", fr: "peu", pt: "pouco", tr: "az" }
+          regel: 2
+        rechts:
+          label: { en: "with a diet", nl: "met dieet", de: "mit Diät", es: "con dieta", fr: "avec régime", pt: "com dieta", tr: "diyetle" }
+          waarde: 100
+          boven: { en: "5 to 8.5", nl: "5 tot 8,5", de: "5 bis 8,5", es: "5 a 8,5", fr: "5 à 8,5", pt: "5 a 8,5", tr: "5 ila 8,5" }
+          regel: 3
 
   - key: spieropbouw-tempo
     kind: fact

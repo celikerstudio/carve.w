@@ -28,20 +28,25 @@ tips:
       title: "Hemen sonra"
       body: "Efsane: ağırlıktan hemen sonra buz banyosu en iyisi. Alışkanlık olursa kas yapım sinyallerini azaltabilir."
     film:
-      reviewed: "ac47408996271ca8"
       v: 2
+      reviewed: "8df738302e76a58d"
       nr: 8
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "An ice bath right after lifting is *best.*", nl: "Een ijsbad direct na het tillen is *het best.*", de: "Das Eisbad direkt nach dem Krafttraining ist *das Beste.*", es: "El baño de hielo justo tras las pesas es *lo mejor.*", fr: "Le bain glacé juste après la muscu, c'est *le mieux.*", pt: "O banho de gelo logo após o treino é *o melhor.*", tr: "Antrenmandan hemen sonra buz banyosu *en iyisi.*" }
-      dacht: { en: "right after lifting", nl: "direct na het tillen", de: "direkt nach dem Training", es: "justo tras entrenar", fr: "juste après la séance", pt: "logo após o treino", tr: "hemen sonra" }
-      klopt: { en: "hours later or rest days", nl: "uren later of rustdag", de: "Stunden später oder Ruhetag", es: "horas después o descanso", fr: "des heures après, ou repos", pt: "horas depois ou descanso", tr: "saatler sonra veya dinlenme" }
-      zinnen:
-        aanloop: { en: "Cold can dampen *muscle-growth signals.*", nl: "Kou kan *spiergroei-signalen* dempen.", de: "Kälte kann *Wachstumssignale* im Muskel dämpfen.", es: "El frío puede frenar *señales de crecimiento muscular.*", fr: "Le froid peut freiner *les signaux de croissance.*", pt: "O frio pode travar *sinais de crescimento muscular.*", tr: "Soğuk *kas büyüme sinyallerini* azaltabilir." }
-        uitkomst: { en: "As a habit, it *can slow growth.*", nl: "Als vaste gewoonte *kan het groei remmen.*", de: "Als Gewohnheit *kann es Wachstum bremsen.*", es: "Como hábito, *puede frenar tu crecimiento.*", fr: "En routine, *ça peut freiner ta croissance.*", pt: "Como hábito, *pode travar o teu crescimento.*", tr: "Alışkanlık olursa *büyümeyi yavaşlatabilir.*" }
-      payoff: { en: "Plunge on *a rest day* or hours later.", nl: "Duik *op een rustdag* of uren later.", de: "Eisbad am *Ruhetag* oder Stunden später.", es: "Hazlo en *día de descanso* o horas después.", fr: "Fais-le *un jour de repos* ou des heures après.", pt: "Faz isso em *dia de descanso* ou horas depois.", tr: "*Dinlenme gününde* ya da saatler sonra yap." }
-      sub: { en: "Cold is optional for recovery.", nl: "Kou is optioneel voor je herstel.", de: "Kälte ist für die Erholung optional.", es: "El frío es opcional para recuperar.", fr: "Le froid est facultatif pour récupérer.", pt: "O frio é opcional para recuperar.", tr: "Soğuk toparlanma için isteğe bağlı." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Is an ice bath right after lifting best?", nl: "Is een ijsbad direct na krachttraining het beste?", de: "Ist ein Eisbad direkt nach dem Krafttraining am besten?", es: "¿Es mejor un baño de hielo justo después de entrenar fuerza?", fr: "Un bain glacé juste après la muscu, c'est mieux ?", pt: "Banho de gelo logo após o treino é o melhor?", tr: "Ağırlık antrenmanından hemen sonra buz banyosu en iyisi mi?" }
+      regels:
+        - { en: "*Probably not.*", nl: "*Waarschijnlijk niet.*", de: "*Wahrscheinlich nicht.*", es: "*Probablemente no.*", fr: "*Probablement pas.*", pt: "*Provavelmente não.*", tr: "*Muhtemelen hayır.*" }
+        - { en: "Done routinely, it may *dampen growth signals.*", nl: "Standaard gedaan kan het *groeisignalen dempen.*", de: "Routinemäßig kann es *Wachstumssignale dämpfen.*", es: "Si es rutina, puede *frenar las señales de crecimiento.*", fr: "Fait régulièrement, il peut *freiner les signaux de croissance.*", pt: "Se for rotina, pode *reduzir os sinais de crescimento.*", tr: "Rutin olursa *büyüme sinyallerini azaltabilir.*" }
+        - { en: "Rest days or *hours later* work better.", nl: "Rustdagen of *uren later* werken beter.", de: "Ruhetage oder *Stunden später* sind besser.", es: "Descanso o *unas horas después* funciona mejor.", fr: "Les jours de repos ou *quelques heures après* sont mieux.", pt: "Dias de descanso ou *horas depois* funcionam melhor.", tr: "Dinlenme günleri ya da *saatler sonrası* daha iyi." }
+      payoff: { en: "Save the ice bath for *later.*", nl: "Bewaar het ijsbad voor *later.*", de: "Heb dir das Eisbad für *später* auf.", es: "Deja el baño de hielo para *más tarde.*", fr: "Garde le bain glacé pour *plus tard.*", pt: "Guarda o banho de gelo para *mais tarde.*", tr: "Buz banyosunu *sonraya* sakla." }
+      scene:
+        sjabloon: "lijstje"
+        voorwerp: "ice-cube"
+        woorden:
+          - { en: "rest day", nl: "rustdag", de: "Ruhetag", es: "día de descanso", fr: "jour de repos", pt: "dia de descanso", tr: "dinlenme günü" }
+          - { en: "hours later", nl: "uren later", de: "Stunden später", es: "horas después", fr: "heures après", pt: "horas depois", tr: "saatler sonra" }
+        regel: 3
+        vink: "payoff"
 
   - key: wanneer-wel
     kind: fact

@@ -53,24 +53,32 @@ tips:
       title: "6 gün"
       body: "Efsane: haftada altı gün çalışmalısın. Haftalık set aynıyken 1 ya da 5'ten fazla gün büyümede fark etmedi."
     film:
-      reviewed: "eec75541cc68d50f"
       v: 2
+      reviewed: "026f2844c486629e"
       nr: 56
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "More days means *more muscle.*", nl: "Meer dagen betekent *meer spier.*", de: "Mehr Tage bedeuten *mehr Muskeln.*", es: "Más días significan *más músculo.*", fr: "Plus de jours donne *plus de muscle.*", pt: "Mais dias dão *mais músculo.*", tr: "Daha çok gün *daha çok kas* demektir." }
-      dacht: { en: "more days, more muscle", nl: "meer dagen, meer spier", de: "mehr Tage, mehr Muskeln", es: "más días, más músculo", fr: "plus de jours, plus de muscle", pt: "mais dias, mais músculo", tr: "çok gün, çok kas" }
-      klopt: { en: "same sets, same muscle", nl: "zelfde sets, zelfde spier", de: "gleiche Sätze, gleiche Muskeln", es: "mismas series, mismo músculo", fr: "mêmes séries, même muscle", pt: "mesmas séries, mesmo músculo", tr: "aynı set, aynı kas" }
-      zinnen:
-        aanloop: { en: "The ACSM compared *1 day* with 5+ days.", nl: "De ACSM vergeleek *1 dag* met 5+ dagen.", de: "Das ACSM verglich *1 Tag* mit 5+ Tagen.", es: "El ACSM comparó *1 día* con 5+ días.", fr: "L'ACSM a comparé *1 jour* et 5+ jours.", pt: "O ACSM comparou *1 dia* com 5+ dias.", tr: "ACSM *1 günü* 5+ günle karşılaştırdı." }
-        uitkomst: { en: "With the same sets, growth *didn't differ.*", nl: "Bij gelijke sets: *geen verschil* in groei.", de: "Bei gleichen Sätzen: *kein Unterschied* im Wachstum.", es: "Con las mismas series: *sin diferencia* en crecimiento.", fr: "À séries égales : *aucune différence* de croissance.", pt: "Com as mesmas séries: *sem diferença* no crescimento.", tr: "Aynı setlerle büyümede *fark yoktu.*" }
-      payoff: { en: "Count your *sets per week.*", nl: "Tel je *sets per week.*", de: "Zähl deine *Sätze pro Woche.*", es: "Cuenta tus *series por semana.*", fr: "Compte tes *séries par semaine.*", pt: "Conta as tuas *séries por semana.*", tr: "*Haftalık setlerini* say." }
-      sub: { en: "Minimum: twice a week, all major muscles.", nl: "Minimum: twee keer per week, alle grote spieren.", de: "Minimum: zweimal pro Woche, alle großen Muskeln.", es: "Mínimo: dos veces por semana, todos los músculos grandes.", fr: "Minimum : deux fois par semaine, tous les gros muscles.", pt: "Mínimo: duas vezes por semana, todos os músculos grandes.", tr: "En az: haftada iki kez, tüm büyük kaslar." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Do more training days build more muscle?", nl: "Bouwen meer trainingsdagen meer spier?", de: "Bauen mehr Trainingstage mehr Muskeln auf?", es: "¿Más días de entrenamiento dan más músculo?", fr: "Plus de jours d'entraînement donnent-ils plus de muscle ?", pt: "Mais dias de treino dão mais músculo?", tr: "Daha fazla antrenman günü daha fazla kas yapar mı?" }
+      regels:
+        - { en: "*No,* not at equal weekly sets.", nl: "*Nee,* niet bij evenveel sets per week.", de: "*Nein,* nicht bei gleich vielen Sätzen pro Woche.", es: "*No,* no con los mismos sets semanales.", fr: "*Non,* pas à séries hebdomadaires égales.", pt: "*Não,* não com as mesmas séries semanais.", tr: "*Hayır,* haftalık set sayısı eşitse değil." }
+        - { en: "1 day or more than 5: *same growth.*", nl: "1 dag of meer dan 5: *zelfde groei.*", de: "1 Tag oder mehr als 5: *gleiches Wachstum.*", es: "1 día o más de 5: *mismo crecimiento.*", fr: "1 jour ou plus de 5 : *même croissance.*", pt: "1 dia ou mais de 5: *mesmo crescimento.*", tr: "1 gün ya da 5'ten fazla: *aynı büyüme.*" }
+        - { en: "Your *total volume* is what counts.", nl: "Het gaat om je *totale volume.*", de: "Dein *Gesamtvolumen* zählt.", es: "Lo que cuenta es tu *volumen total.*", fr: "Ce qui compte, c'est ton *volume total.*", pt: "O que conta é o teu *volume total.*", tr: "Önemli olan *toplam hacmin.*" }
+      payoff: { en: "Train on the days *that fit your week.*", nl: "Train op dagen *die in je week passen.*", de: "Trainiere an den Tagen, *die in deine Woche passen.*", es: "Entrena los días *que te encajen en la semana.*", fr: "Entraîne-toi les jours *qui collent à ta semaine.*", pt: "Treina nos dias *que cabem na tua semana.*", tr: "Haftana *uyan günlerde* antrenman yap." }
       vakjes:
         bewijs:
           ref: 1
-          bron: "For muscle growth, 1 day versus more than 5 days a week made no difference when total volume was equal"
+          bron: "1 day versus more than 5 days a week made no difference when total volume was equal"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "1 day", nl: "1 dag", de: "1 Tag", es: "1 día", fr: "1 jour", pt: "1 dia", tr: "1 gün" }
+          waarde: 100
+          regel: 2
+        rechts:
+          label: { en: "5+ days", nl: "5+ dagen", de: "5+ Tage", es: "5+ días", fr: "5+ jours", pt: "5+ dias", tr: "5+ gün" }
+          waarde: 100
+          boven: { en: "same growth", nl: "zelfde groei", de: "gleiches Wachstum", es: "mismo crecimiento", fr: "même croissance", pt: "mesmo crescimento", tr: "aynı büyüme" }
+          regel: 2
 
   - key: twee-betekenissen
     kind: fact

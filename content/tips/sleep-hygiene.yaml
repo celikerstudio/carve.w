@@ -120,24 +120,28 @@ tips:
       title: "Yatmadan bir kadeh"
       body: "Efsane: yatmadan içmek uyutur. Yaklaşık iki kadehten itibaren alkol REM uykusunu geciktirip kısaltır."
     film:
-      reviewed: "a476c732c2391886"
       v: 2
+      reviewed: "8219ccd4300844f7"
       nr: 105
-      vorm: kort
-      categorie: slaap
-      mythe: true
-      haak: { en: "A nightcap *helps you sleep.*", nl: "Een slaapmutsje *helpt je slapen.*", de: "Ein Schlummertrunk *hilft beim Schlafen.*", es: "Una copa antes de dormir *ayuda a dormir.*", fr: "Un dernier verre *aide à dormir.*", pt: "Um copo antes de deitar *ajuda a dormir.*", tr: "Yatmadan önce bir kadeh *uyutur.*" }
-      dacht: { en: "sleep better", nl: "beter slapen", de: "besser schlafen", es: "dormir mejor", fr: "mieux dormir", pt: "dormir melhor", tr: "daha iyi uyumak" }
-      klopt: { en: "less REM sleep", nl: "minder REM-slaap", de: "weniger REM-Schlaf", es: "menos sueño REM", fr: "moins de sommeil REM", pt: "menos sono REM", tr: "daha az REM uykusu" }
-      zinnen:
-        aanloop: { en: "*27 studies* looked at alcohol and sleep.", nl: "*27 studies* keken naar alcohol en slaap.", de: "*27 Studien* untersuchten Alkohol und Schlaf.", es: "*27 estudios* miraron alcohol y sueño.", fr: "*27 études* ont regardé l'alcool et le sommeil.", pt: "*27 estudos* analisaram álcool e sono.", tr: "*27 çalışma* alkol ve uykuya baktı." }
-        uitkomst: { en: "From about two drinks, alcohol *disturbs REM sleep.*", nl: "Vanaf zo'n twee glazen *verstoort* alcohol REM-slaap.", de: "Ab etwa zwei Gläsern *stört* Alkohol den REM-Schlaf.", es: "Desde unas dos copas *altera* el sueño REM.", fr: "Dès deux verres, l'alcool *perturbe le sommeil REM.*", pt: "Com uns dois copos, o álcool *perturba o REM.*", tr: "Yaklaşık iki kadehten sonra alkol *REM uykusunu bozar.*" }
-      payoff: { en: "Skip the *nightcap.*", nl: "Laat het *slaapmutsje* staan.", de: "Lass den *Schlummertrunk* weg.", es: "Salta la *copa* antes de dormir.", fr: "Laisse tomber le *dernier verre.*", pt: "Dispensa o *copo* antes de deitar.", tr: "Yatmadan önceki *kadehi* atla." }
-      sub: { en: "More drinks disturb REM sleep more.", nl: "Meer glazen verstoren je REM-slaap meer.", de: "Mehr Gläser stören den REM-Schlaf stärker.", es: "Más copas alteran más el sueño REM.", fr: "Plus de verres perturbent davantage le REM.", pt: "Mais copos perturbam mais o sono REM.", tr: "Kadeh sayısı arttıkça REM uykusu daha çok bozulur." }
+      vorm: "verhaal"
+      categorie: "slaap"
+      haak: { en: "Does a nightcap help you sleep?", nl: "Helpt een slaapmutsje bij slapen?", de: "Hilft ein Schlummertrunk beim Schlafen?", es: "¿Una copa antes de dormir ayuda a dormir?", fr: "Un dernier verre aide-t-il à dormir ?", pt: "Um copo antes de dormir ajuda a dormir?", tr: "Yatmadan önce içki uyumana yardım eder mi?" }
+      regels:
+        - { en: "*No.* It delays REM sleep.", nl: "*Nee.* Het vertraagt je REM-slaap.", de: "*Nein.* Er verzögert den REM-Schlaf.", es: "*No.* Retrasa el sueño REM.", fr: "*Non.* Ça retarde le sommeil REM.", pt: "*Não.* Atrasa o sono REM.", tr: "*Hayır.* REM uykusunu geciktirir." }
+        - { en: "27 studies saw that from *two drinks.*", nl: "27 studies zagen dat al bij *twee drankjes.*", de: "27 Studien sahen das schon bei *zwei Drinks.*", es: "27 estudios lo vieron con *dos copas.*", fr: "27 études l'ont vu dès *deux verres.*", pt: "27 estudos viram isso com *dois copos.*", tr: "27 çalışma bunu *iki içkide* gördü." }
+        - { en: "Falling asleep faster came only at *five.*", nl: "Sneller inslapen kwam pas bij *vijf.*", de: "Schnelleres Einschlafen kam erst bei *fünf.*", es: "Dormirse antes solo ocurrió con *cinco.*", fr: "Un endormissement plus rapide n'arrivait qu'à *cinq.*", pt: "Adormecer mais depressa só com *cinco.*", tr: "Daha hızlı uyumak ancak *beşte* oldu." }
+      payoff: { en: "Don't use alcohol *as a sleep aid.*", nl: "Gebruik alcohol niet *als slaapmiddel.*", de: "Nutze Alkohol nicht *als Schlafmittel.*", es: "No uses alcohol *para dormir.*", fr: "N'utilise pas l'alcool *pour dormir.*", pt: "Não uses álcool *para dormir.*", tr: "Alkolü *uyku yardımcısı* olarak kullanma." }
       vakjes:
         bewijs:
           ref: 6
-          bron: "A review of 27 studies in healthy adults found that alcohol delayed and shortened REM sleep, already from a low dose of about two standard drinks, and more so with more drinks"
+          bron: "A review of 27 studies in healthy adults found that alcohol delayed and shortened REM sleep, already from a low dose of about two standard drinks … Falling asleep faster happened only at a high dose of about five drinks"
+      scene:
+        sjabloon: "optellen"
+        voorwerp: "wine-glass"
+        aantal: 2
+        stuk: { en: "one drink", nl: "één drankje", de: "ein Drink", es: "una copa", fr: "un verre", pt: "um copo", tr: "bir içki" }
+        som: { en: "less REM", nl: "minder REM", de: "weniger REM", es: "menos REM", fr: "moins de REM", pt: "menos REM", tr: "daha az REM" }
+        regel: 2
 
   - key: avondtraining
     kind: myth
@@ -165,24 +169,29 @@ tips:
       title: "Akşam antrenmanı"
       body: "Efsane: uykunu mahveder. 23 çalışmada etmedi. Yatmaya bir saatten az kala biten sert antrenman edebilir."
     film:
-      reviewed: "c3ac259f7a6b4f99"
       v: 2
+      reviewed: "6d51eedaeae83396"
       nr: 104
-      vorm: kort
-      categorie: slaap
-      mythe: true
-      haak: { en: "Evening training *ruins your sleep.*", nl: "Avondtraining *verpest je slaap.*", de: "Abendtraining *ruiniert deinen Schlaf.*", es: "Entrenar de noche *arruina tu sueño.*", fr: "S'entraîner le soir *ruine ton sommeil.*", pt: "Treinar à noite *estraga o teu sono.*", tr: "Akşam antrenmanı *uykunu bozar.*" }
-      dacht: { en: "worse sleep", nl: "slechter slapen", de: "schlechter schlafen", es: "dormir peor", fr: "dormir moins bien", pt: "dormir pior", tr: "uykunun bozulması" }
-      klopt: { en: "no worse sleep", nl: "niet slechter slapen", de: "nicht schlechter schlafen", es: "no dormir peor", fr: "pas moins bien dormir", pt: "não dormir pior", tr: "uykunun bozulmaması" }
-      zinnen:
-        aanloop: { en: "*23 studies* looked at one evening session.", nl: "*23 studies* keken naar één avondsessie.", de: "*23 Studien* untersuchten eine Abendeinheit.", es: "*23 estudios* miraron una sesión nocturna.", fr: "*23 études* ont regardé une séance du soir.", pt: "*23 estudos* analisaram uma sessão à noite.", tr: "*23 çalışma* tek bir akşam seansına baktı." }
-        uitkomst: { en: "Their sleep got *no worse.*", nl: "Hun slaap werd *niet slechter.*", de: "Ihr Schlaf wurde *nicht schlechter.*", es: "Su sueño *no empeoró.*", fr: "Leur sommeil *n'a pas empiré.*", pt: "O sono deles *não piorou.*", tr: "Uykuları *kötüleşmedi.*" }
-      payoff: { en: "Train *in the evening* if that suits you.", nl: "Train *'s avonds* als het uitkomt.", de: "Trainier *abends,* wenn es passt.", es: "Entrena *de noche* si te viene bien.", fr: "Entraîne-toi *le soir* si ça t'arrange.", pt: "Treina *à noite* se te der jeito.", tr: "Uygunsa *akşam* antrenman yap." }
-      sub: { en: "Hard sets right before bed might cost sleep.", nl: "Zware sets vlak voor bedtijd kosten misschien slaap.", de: "Harte Sätze direkt vor dem Schlafen kosten vielleicht Schlaf.", es: "Series duras justo antes de dormir quizá cuestan sueño.", fr: "Des séries dures juste avant de dormir coûtent peut-être du sommeil.", pt: "Séries duras mesmo antes de dormir podem custar sono.", tr: "Yatmadan hemen önce sert setler uykundan götürebilir." }
+      vorm: "verhaal"
+      categorie: "slaap"
+      haak: { en: "Does evening training ruin your sleep?", nl: "Verpest avondtraining je slaap?", de: "Ruiniert Abendtraining deinen Schlaf?", es: "¿Entrenar de noche arruina tu sueño?", fr: "S'entraîner le soir ruine-t-il ton sommeil ?", pt: "Treinar à noite estraga o teu sono?", tr: "Akşam antrenmanı uykunu bozar mı?" }
+      regels:
+        - { en: "*No,* not in 23 studies.", nl: "*Nee,* niet in 23 studies.", de: "*Nein,* nicht in 23 Studien.", es: "*No,* no en 23 estudios.", fr: "*Non,* pas dans 23 études.", pt: "*Não,* não em 23 estudos.", tr: "*Hayır,* 23 çalışmada değil." }
+        - { en: "One evening session didn't *worsen sleep.*", nl: "Eén avondsessie maakte je slaap *niet slechter.*", de: "Eine Abendeinheit *verschlechterte* den Schlaf nicht.", es: "Una sesión nocturna no *empeoró el sueño.*", fr: "Une séance du soir n'a pas *dégradé le sommeil.*", pt: "Uma sessão à noite não *piorou o sono.*", tr: "Tek akşam antrenmanı uykuyu *bozmadı.*" }
+        - { en: "Hard sessions within *an hour* might.", nl: "Zware sessies binnen *een uur* misschien wel.", de: "Harte Einheiten *innerhalb einer Stunde* vielleicht.", es: "Las sesiones duras *en la última hora* quizá sí.", fr: "Les séances dures *dans l'heure* peut-être.", pt: "Sessões duras *na última hora* talvez.", tr: "Son *bir saatteki* ağır antrenmanlar bozabilir." }
+      payoff: { en: "Finish the hard part *an hour before bed.*", nl: "Rond zwaar werk af *een uur voor bed.*", de: "Beende den harten Teil *eine Stunde vor dem Schlafen.*", es: "Termina lo duro *una hora antes de dormir.*", fr: "Finis le plus dur *une heure avant le coucher.*", pt: "Acaba a parte dura *uma hora antes de dormir.*", tr: "Zor kısmı *yatmadan bir saat önce* bitir." }
       vakjes:
         bewijs:
           ref: 7
-          bron: "A 2019 review of 23 studies found that, in the pooled results, a single evening session did not worsen sleep … The exception was vigorous exercise that ended one hour or less before bed, which might make falling asleep slower and sleep shorter"
+          bron: "A single evening session did not worsen sleep in a review of 23 studies; hard sessions ending an hour or less before bed might"
+      scene:
+        sjabloon: "lijstje"
+        voorwerp: "bed"
+        woorden:
+          - { en: "evening is fine", nl: "avond is prima", de: "Abend ist okay", es: "la noche vale", fr: "le soir, ça va", pt: "à noite pode", tr: "akşam olur" }
+          - { en: "hard part earlier", nl: "zwaar deel eerder", de: "Hartes früher", es: "lo duro antes", fr: "le dur avant", pt: "o duro antes", tr: "zoru erken" }
+        regel: 2
+        vink: "payoff"
 
   - key: zwaar-trainen-laat
     kind: fact

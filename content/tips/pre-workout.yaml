@@ -209,24 +209,48 @@ tips:
       title: "2,1 g"
       body: "Efsane: pre-workout kreatin ihtiyacını karşılar. Bu ortalama, sadece antrenman günlerinde. Günde 3-5 g gerekir."
     film:
-      reviewed: "83fa49e69dd2a924"
       v: 2
+      reviewed: "b0268349e302750f"
       nr: 87
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Your pre-workout *covers your creatine.*", nl: "Je pre-workout *dekt je creatine.*", de: "Dein Pre-Workout *deckt dein Kreatin.*", es: "Tu pre-entreno *cubre tu creatina.*", fr: "Ton pre-workout *couvre ta créatine.*", pt: "O teu pré-treino *cobre a tua creatina.*", tr: "Pre-workout'un *kreatinini karşılar.*" }
-      dacht: { en: "2.1 g is enough", nl: "2,1 g is genoeg", de: "2,1 g reichen", es: "2,1 g bastan", fr: "2,1 g suffisent", pt: "2,1 g chegam", tr: "2,1 g yeter" }
-      klopt: { en: "3 to 5 g daily", nl: "dagelijks 3 tot 5 g", de: "3 bis 5 g täglich", es: "3 a 5 g al día", fr: "3 à 5 g par jour", pt: "3 a 5 g por dia", tr: "günde 3 ila 5 g" }
-      zinnen:
-        aanloop: { en: "Pre-workouts with creatine hold *2.1 g* on average.", nl: "Pre-workouts met creatine bevatten gemiddeld *2,1 g.*", de: "Pre-Workouts mit Kreatin enthalten im Schnitt *2,1 g.*", es: "Los pre-entrenos con creatina llevan *2,1 g* de media.", fr: "Les pre-workouts à la créatine contiennent *2,1 g* en moyenne.", pt: "Os pré-treinos com creatina têm *2,1 g* em média.", tr: "Kreatinli pre-workout'larda ortalama *2,1 g* var." }
-        uitkomst: { en: "That is *short of 3 to 5 g.*", nl: "Dat blijft *onder de 3 tot 5 g.*", de: "Das liegt *unter 3 bis 5 g* täglich.", es: "Eso queda *por debajo de 3 a 5 g.*", fr: "C'est *en dessous de 3 à 5 g* par jour.", pt: "Fica *abaixo dos 3 a 5 g* diários.", tr: "Bu, günlük *3-5 g'ın altında.*" }
-      payoff: { en: "Take creatine *separately, every day.*", nl: "Neem creatine *apart, elke dag.*", de: "Nimm Kreatin *separat, jeden Tag.*", es: "Toma creatina *aparte, cada día.*", fr: "Prends la créatine *à part, chaque jour.*", pt: "Toma creatina *à parte, todos os dias.*", tr: "Kreatini *ayrı ve her gün* al." }
-      sub: { en: "And a pre-workout is taken on training days only.", nl: "En een pre-workout neem je alleen op trainingsdagen.", de: "Und ein Pre-Workout nimmst du nur an Trainingstagen.", es: "Y el pre-entreno solo se toma los días de entreno.", fr: "Et un pre-workout se prend seulement les jours d'entraînement.", pt: "E o pré-treino só se toma nos dias de treino.", tr: "Üstelik pre-workout yalnızca antrenman günlerinde alınır." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does your pre-workout cover your creatine?", nl: "Dekt je pre-workout je creatine?", de: "Deckt dein Pre-Workout dein Kreatin ab?", es: "¿Tu pre-entreno cubre tu creatina?", fr: "Ta pré-workout couvre-t-elle ta créatine ?", pt: "O teu pré-treino cobre a tua creatina?", tr: "Antrenman öncesi ürünün kreatinini karşılar mı?" }
+      regels:
+        - { en: "*Usually not enough.*", nl: "*Meestal te weinig.*", de: "*Meist nicht genug.*", es: "*Normalmente no basta.*", fr: "*En général, pas assez.*", pt: "*Normalmente não chega.*", tr: "*Genelde yetmez.*" }
+        - { en: "The average one holds *2.1 g.*", nl: "Gemiddeld zit er *2,1 g* in.", de: "Im Schnitt stecken *2,1 g* drin.", es: "De media trae *2,1 g.*", fr: "En moyenne, il y a *2,1 g.*", pt: "Em média tem *2,1 g.*", tr: "Ortalama üründe *2,1 g* var." }
+        - { en: "You need *3 to 5 g* a day.", nl: "Dagelijks nodig: *3 tot 5 g.*", de: "Du brauchst *3 bis 5 g* pro Tag.", es: "Necesitas *3 a 5 g* al día.", fr: "Il te faut *3 à 5 g* par jour.", pt: "Precisas de *3 a 5 g* por dia.", tr: "Günde *3 ila 5 g* gerekir." }
+      payoff: { en: "Take creatine *on its own,* daily.", nl: "Neem creatine *los,* elke dag.", de: "Nimm Kreatin *separat,* täglich.", es: "Toma creatina *por separado,* a diario.", fr: "Prends ta créatine *à part,* chaque jour.", pt: "Toma creatina *à parte,* todos os dias.", tr: "Kreatini *ayrı olarak,* her gün al." }
       vakjes:
         bewijs:
           ref: 2
-          bron: "Creatine is in about half of all pre-workouts, at 2.1 g on average … which takes 3 to 5 g a day"
+          bron: "Creatine is in about half of all pre-workouts, at 2.1 g on average … It works by filling your muscles over weeks, which takes 3 to 5 g a day"
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "g per day", nl: "g per dag", de: "g pro Tag", es: "g al día", fr: "g par jour", pt: "g por dia", tr: "günde g" }
+          van: 0
+          tot: 6
+          streepjes:
+            - op: 0
+            - op: 1
+            - op: 2
+            - op: 3
+            - op: 4
+            - op: 5
+            - op: 6
+        lijn:
+          knik: 3
+          label: { en: "stores fill", nl: "voorraad vult", de: "Speicher füllen sich", es: "reservas se llenan", fr: "stocks se remplissent", pt: "reservas enchem", tr: "depolar dolar" }
+          regel: 3
+        punt:
+          op: 2.1
+          label: { en: "pre-workout", nl: "pre-workout", de: "Pre-Workout", es: "pre-entreno", fr: "pré-workout", pt: "pré-treino", tr: "antrenman öncesi" }
+          regel: 2
+        banden:
+          - van: 3
+            tot: 5
+            label: { en: "needed", nl: "nodig", de: "nötig", es: "necesario", fr: "nécessaire", pt: "necessário", tr: "gerekli" }
+            regel: 3
 
   - key: tieners
     kind: fact

@@ -79,24 +79,44 @@ tips:
       title: "20-60"
       body: "Efsane: metabolizma 30'larda yavaşlar. Yağsız kütleye göre düzeltilince 20-60 yaş arası sabit kalır."
     film:
-      reviewed: "1c4fb2649131e31f"
       v: 2
+      reviewed: "02520cc680861825"
       nr: 74
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Your metabolism slows *as you age.*", nl: "Je stofwisseling vertraagt *met de jaren.*", de: "Dein Stoffwechsel wird *mit dem Alter langsamer.*", es: "Tu metabolismo se frena *con los años.*", fr: "Ton métabolisme ralentit *avec l'âge.*", pt: "O teu metabolismo abranda *com a idade.*", tr: "Metabolizman *yaşla yavaşlar.*" }
-      dacht: { en: "slower every year", nl: "elk jaar trager", de: "jedes Jahr langsamer", es: "cada año más lento", fr: "plus lent chaque année", pt: "mais lento a cada ano", tr: "her yıl daha yavaş" }
-      klopt: { en: "stable from 20 to 60", nl: "stabiel van 20 tot 60", de: "stabil von 20 bis 60", es: "estable de 20 a 60", fr: "stable de 20 à 60 ans", pt: "estável dos 20 aos 60", tr: "20'den 60'a sabit" }
-      zinnen:
-        aanloop: { en: "Burn was measured from *newborns to 95-year-olds.*", nl: "Verbruik gemeten van *pasgeborenen tot 95-jarigen.*", de: "Verbrauch gemessen von *Neugeborenen bis 95-Jährigen.*", es: "Gasto medido de *recién nacidos a 95 años.*", fr: "Dépense mesurée de *nouveau-nés à 95 ans.*", pt: "Gasto medido de *recém-nascidos a 95 anos.*", tr: "Harcama *yeni doğandan 95 yaşına* ölçüldü." }
-        uitkomst: { en: "Adjusted for lean mass, burn holds *until 60.*", nl: "Gecorrigeerd voor spiermassa blijft verbruik *stabiel tot 60.*", de: "Bereinigt um Muskelmasse bleibt der Verbrauch *stabil bis 60.*", es: "Ajustado por masa magra: *estable hasta los 60.*", fr: "À masse maigre égale, dépense *stable jusqu'à 60 ans.*", pt: "Ajustado à massa magra, gasto *estável até aos 60.*", tr: "Yağsız kütleye göre harcama *60'a kadar sabit.*" }
-      payoff: { en: "Before blaming age, *check your counting.*", nl: "Check eerst *of je goed telt.*", de: "Prüf zuerst, *ob du richtig zählst.*", es: "Primero comprueba *que cuentas bien.*", fr: "Vérifie d'abord *que tu comptes bien.*", pt: "Primeiro confirma *se contas bem.*", tr: "Önce *doğru sayıp saymadığına* bak." }
-      sub: { en: "After 60, burn does decline.", nl: "Na je 60e daalt het verbruik wél.", de: "Nach 60 sinkt der Verbrauch tatsächlich.", es: "Después de los 60, el gasto sí baja.", fr: "Après 60 ans, la dépense baisse bien.", pt: "Depois dos 60, o gasto desce mesmo.", tr: "60'tan sonra harcama gerçekten düşer." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does metabolism slow down as you age?", nl: "Vertraagt je stofwisseling met de leeftijd?", de: "Wird dein Stoffwechsel mit dem Alter langsamer?", es: "¿Se ralentiza el metabolismo con la edad?", fr: "Le métabolisme ralentit-il avec l'âge ?", pt: "O metabolismo abranda com a idade?", tr: "Yaşlandıkça metabolizma yavaşlar mı?" }
+      regels:
+        - { en: "*No.* Not before about 60.", nl: "*Nee.* Niet voor je 60e.", de: "*Nein.* Nicht vor etwa 60.", es: "*No.* No antes de los 60.", fr: "*Non.* Pas avant 60 ans environ.", pt: "*Não.* Não antes dos 60.", tr: "*Hayır.* 60'a kadar değil." }
+        - { en: "Adjusted for lean mass, it's *stable.*", nl: "Gecorrigeerd voor spiermassa is het *stabiel.*", de: "Bereinigt um die Muskelmasse ist er *stabil.*", es: "Ajustado por masa magra, es *estable.*", fr: "Ajusté à la masse maigre, il est *stable.*", pt: "Ajustado à massa magra, é *estável.*", tr: "Yağsız kütleye göre *sabittir.*" }
+        - { en: "That holds from *20 to 60.*", nl: "Dat geldt van *20 tot 60.*", de: "Das gilt von *20 bis 60.*", es: "Eso vale de *20 a 60.*", fr: "Ça vaut de *20 à 60 ans.*", pt: "Isso vale dos *20 aos 60.*", tr: "Bu, *20 ile 60* arasında geçerli." }
+        - { en: "After that it *declines.*", nl: "Daarna *daalt* het.", de: "Danach *sinkt* er.", es: "Después *baja.*", fr: "Ensuite il *baisse.*", pt: "Depois *desce.*", tr: "Sonra *düşer.*" }
+      payoff: { en: "Check your *food log* first.", nl: "Check eerst je *eetlog.*", de: "Check zuerst dein *Ernährungslog.*", es: "Revisa primero tu *registro de comidas.*", fr: "Vérifie d'abord ton *journal alimentaire.*", pt: "Verifica primeiro o teu *registo alimentar.*", tr: "Önce *yemek kaydına* bak." }
       vakjes:
         bewijs:
           ref: 3
-          bron: "people aged 8 days to 95 years … energy expenditure adjusted for fat-free mass stays stable from 20 to 60 years and then declines in older adults"
+          bron: "energy expenditure adjusted for fat-free mass stays stable from 20 to 60 years and then declines in older adults"
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "age", nl: "leeftijd", de: "Alter", es: "edad", fr: "âge", pt: "idade", tr: "yaş" }
+          van: 10
+          tot: 70
+          streepjes:
+            - op: 20
+            - op: 30
+            - op: 40
+            - op: 50
+            - op: 60
+            - op: 70
+        lijn:
+          knik: 20
+          label: { en: "daily burn", nl: "dagverbruik", de: "Tagesverbrauch", es: "gasto diario", fr: "dépense quotidienne", pt: "gasto diário", tr: "günlük yakım" }
+          regel: 1
+        banden:
+          - van: 20
+            tot: 60
+            label: { en: "stable", nl: "stabiel", de: "stabil", es: "estable", fr: "stable", pt: "estável", tr: "sabit" }
+            regel: 3
 
   - key: kapotte-stofwisseling
     kind: myth

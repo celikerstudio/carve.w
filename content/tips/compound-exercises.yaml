@@ -28,23 +28,31 @@ tips:
       title: "İlk hareket"
       body: "Güç en çok antrenmanın başındaki harekette arttı. En çok güçlenmek istediğin hareketle başla."
     film:
-      reviewed: "c6506b487aaceaa1"
       v: 2
+      reviewed: "8e7911d0d5625507"
       nr: 33
-      vorm: kort
-      categorie: training
-      haak: { en: "Which lift goes *first* in your workout?", nl: "Welke oefening staat *eerst* in je training?", de: "Welche Übung kommt in deinem Training *zuerst?*", es: "¿Qué ejercicio va *primero* en tu entrenamiento?", fr: "Quel exercice vient *en premier* dans ta séance ?", pt: "Que exercício vem *primeiro* no teu treino?", tr: "Antrenmanda hangi hareket *ilk* gelir?" }
-      dacht: { en: "compound lifts always first", nl: "altijd samengesteld eerst", de: "Grundübungen immer zuerst", es: "los compuestos siempre primero", fr: "les polyarticulaires toujours d'abord", pt: "os compostos sempre primeiro", tr: "bileşik hareketler hep önce" }
-      klopt: { en: "your main lift first", nl: "je belangrijkste lift eerst", de: "deine wichtigste Übung zuerst", es: "tu ejercicio principal primero", fr: "ton exercice principal d'abord", pt: "o teu exercício principal primeiro", tr: "en önemli hareket önce" }
-      zinnen:
-        aanloop: { en: "The ACSM pooled *137 reviews.*", nl: "De ACSM bundelde *137 reviews.*", de: "Das ACSM bündelte *137 Reviews.*", es: "El ACSM reunió *137 revisiones.*", fr: "L'ACSM a réuni *137 revues.*", pt: "O ACSM reuniu *137 revisões.*", tr: "ACSM *137 derlemeyi* bir araya getirdi." }
-        uitkomst: { en: "Strength rose most in what came *first.*", nl: "Kracht steeg het meest in wat *eerst* kwam.", de: "Kraft stieg am meisten bei dem, was *zuerst* kam.", es: "La fuerza subió más en lo que iba *primero.*", fr: "La force a plus progressé sur le *premier* exercice.", pt: "A força subiu mais no que vinha *primeiro.*", tr: "Güç en çok *öndeki* harekette arttı." }
-      payoff: { en: "Put your *main lift* first.", nl: "Zet je *hoofdoefening* vooraan.", de: "Setz deine *Hauptübung* an den Anfang.", es: "Pon tu *ejercicio principal* primero.", fr: "Place ton *exercice principal* en premier.", pt: "Põe o teu *exercício principal* primeiro.", tr: "*Ana hareketini* başa koy." }
-      sub: { en: "For muscle growth, order made no difference.", nl: "Voor spiergroei maakte de volgorde niets uit.", de: "Für das Muskelwachstum spielte die Reihenfolge keine Rolle.", es: "Para el músculo, el orden no importó.", fr: "Pour la masse musculaire, l'ordre n'a rien changé.", pt: "Para o músculo, a ordem não fez diferença.", tr: "Kas büyümesinde sıra fark etmedi." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "What should you do first in a session?", nl: "Wat doe je het eerst in een training?", de: "Was solltest du im Training zuerst machen?", es: "¿Qué deberías hacer primero en un entrenamiento?", fr: "Que faire en premier dans une séance ?", pt: "O que deves fazer primeiro numa sessão?", tr: "Antrenmanda önce ne yapmalısın?" }
+      regels:
+        - { en: "The lift you *most want* to improve.", nl: "De oefening die je *het liefst* verbetert.", de: "Die Übung, die du *am meisten* verbessern willst.", es: "El ejercicio que *más quieres* mejorar.", fr: "Le mouvement que tu veux *le plus* améliorer.", pt: "O exercício que *mais queres* melhorar.", tr: "En çok *geliştirmek istediğin* hareket." }
+        - { en: "Strength rose more in *first exercises.*", nl: "Kracht steeg meer bij *eerste oefeningen.*", de: "Kraft stieg stärker bei *ersten Übungen.*", es: "La fuerza subió más en *los primeros ejercicios.*", fr: "La force a plus progressé sur *les premiers exercices.*", pt: "A força subiu mais nos *primeiros exercícios.*", tr: "Güç *ilk hareketlerde* daha çok arttı." }
+        - { en: "Muscle growth *didn't depend* on order.", nl: "Spiergroei *hing niet af* van volgorde.", de: "Muskelwachstum *hing nicht ab* von der Reihenfolge.", es: "El crecimiento muscular *no dependió* del orden.", fr: "La croissance musculaire *ne dépendait pas* de l'ordre.", pt: "O crescimento muscular *não dependeu* da ordem.", tr: "Kas büyümesi sıraya *bağlı değildi.*" }
+      payoff: { en: "Put your *main lift* first.", nl: "Zet je *hoofdoefening* voorop.", de: "Stell deine *Hauptübung* an den Anfang.", es: "Pon tu *ejercicio principal* primero.", fr: "Mets ton *exercice principal* en premier.", pt: "Põe o teu *exercício principal* primeiro.", tr: "*Ana hareketini* öne koy." }
       vakjes:
         bewijs:
           ref: 1
-          bron: "strength went up more in exercises done at the beginning of a training session than in exercises done at the end. For muscle growth, exercise order did not matter … an overview of 137 reviews in healthy adults"
+          bron: "It found that strength went up more in exercises done at the beginning of a training session than in exercises done at the end. For muscle growth, exercise order did not matter"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "done last", nl: "als laatste", de: "zuletzt gemacht", es: "al final", fr: "fait en dernier", pt: "feito no fim", tr: "en son" }
+          waarde: 60
+          regel: 2
+        rechts:
+          label: { en: "done first", nl: "als eerste", de: "zuerst gemacht", es: "al principio", fr: "fait en premier", pt: "feito primeiro", tr: "en önce" }
+          waarde: 100
+          regel: 2
 
   - key: volgorde-spiergroei
     kind: myth

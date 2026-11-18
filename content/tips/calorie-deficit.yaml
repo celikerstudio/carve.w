@@ -109,24 +109,33 @@ tips:
       title: "Pazartesi"
       body: "Efsane: pazartesi daha ağır olmak kilo aldın demek. Bir çalışmada kilo pazar ve pazartesi zirve yapıp hafta içi düştü."
     film:
-      reviewed: "6ec01bd5d85306b0"
       v: 2
+      reviewed: "b685912d7c858bc2"
       nr: 26
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Heavier on Monday means you *gained weight.*", nl: "Zwaarder op maandag betekent *aangekomen.*", de: "Montags schwerer heißt *zugenommen.*", es: "Más pesado el lunes es que has *engordado.*", fr: "Plus lourd le lundi, c'est que tu as *pris du poids.*", pt: "Mais pesado à segunda é porque *engordaste.*", tr: "Pazartesi daha ağırsan *kilo almışsındır.*" }
-      dacht: { en: "really gained", nl: "echt aangekomen", de: "wirklich zugenommen", es: "engordado de verdad", fr: "vraiment pris du poids", pt: "mesmo engordado", tr: "gerçekten kilo almak" }
-      klopt: { en: "a normal weekly swing", nl: "normaal weekritme", de: "normaler Wochenverlauf", es: "oscilación semanal normal", fr: "variation normale de la semaine", pt: "oscilação semanal normal", tr: "normal haftalık dalgalanma" }
-      zinnen:
-        aanloop: { en: "A study tracked the weight of *80 adults.*", nl: "Onderzoek volgde het gewicht van *80 volwassenen.*", de: "Eine Studie verfolgte das Gewicht von *80 Erwachsenen.*", es: "Un estudio siguió el peso de *80 adultos.*", fr: "Une étude a suivi le poids de *80 adultes.*", pt: "Um estudo seguiu o peso de *80 adultos.*", tr: "Bir çalışma *80 yetişkinin* kilosunu izledi." }
-        uitkomst: { en: "Weight peaked Sunday and Monday, then *fell.*", nl: "Gewicht piekte zondag en maandag en *zakte daarna.*", de: "So und Mo am schwersten, *dann sank es.*", es: "El peso subió domingo y lunes y *luego bajó.*", fr: "Le poids culminait dimanche et lundi, puis *baissait.*", pt: "Pesava mais ao domingo e segunda, *depois descia.*", tr: "Kilo pazar-pazartesi zirvedeydi, sonra *düştü.*" }
-      payoff: { en: "Compare *weekly averages,* not single mornings.", nl: "Vergelijk *weekgemiddelden,* geen losse ochtenden.", de: "Vergleiche *Wochenschnitte,* keine einzelnen Morgen.", es: "Compara *medias semanales,* no mañanas sueltas.", fr: "Compare *les moyennes de la semaine,* pas un matin.", pt: "Compara *médias semanais,* não manhãs soltas.", tr: "*Haftalık ortalamalara* bak, tek sabaha değil." }
-      sub: { en: "The authors call that normal.", nl: "De auteurs noemen dat normaal.", de: "Die Autoren nennen das normal.", es: "Los autores lo ven normal.", fr: "Les auteurs trouvent ça normal.", pt: "Os autores dizem que é normal.", tr: "Yazarlar bunu normal buluyor." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does a heavier Monday mean you gained?", nl: "Betekent een zwaardere maandag dat je bent aangekomen?", de: "Heißt ein schwererer Montag, dass du zugenommen hast?", es: "¿Un lunes más pesado significa que has engordado?", fr: "Un lundi plus lourd, ça veut dire que tu as pris ?", pt: "Uma segunda-feira mais pesada significa que engordaste?", tr: "Pazartesi daha ağırsan kilo mu aldın demektir?" }
+      regels:
+        - { en: "*Not on its own.*", nl: "*Niet zomaar.*", de: "*Nicht automatisch.*", es: "*No por sí solo.*", fr: "*Pas à lui seul.*", pt: "*Não por si só.*", tr: "*Tek başına değil.*" }
+        - { en: "In 80 adults, weight peaked *Sunday and Monday.*", nl: "Bij 80 volwassenen piekte gewicht *zondag en maandag.*", de: "Bei 80 Erwachsenen gipfelte das Gewicht *sonntags und montags.*", es: "En 80 adultos, el peso culminó *domingo y lunes.*", fr: "Chez 80 adultes, le poids culminait *dimanche et lundi.*", pt: "Em 80 adultos, o pico foi *domingo e segunda.*", tr: "80 yetişkinde kilo *pazar ve pazartesi* zirve yaptı." }
+        - { en: "Then it *fell* through the week.", nl: "Daarna *daalde* het door de week.", de: "Danach *sank* es durch die Woche.", es: "Luego *bajó* durante la semana.", fr: "Puis il *baissait* au fil de la semaine.", pt: "Depois *desceu* ao longo da semana.", tr: "Sonra hafta boyunca *düştü.*" }
+        - { en: "The authors call that *normal.*", nl: "De onderzoekers noemen dat *normaal.*", de: "Die Autoren nennen das *normal.*", es: "Los autores lo llaman *normal.*", fr: "Les auteurs trouvent ça *normal.*", pt: "Os autores dizem que é *normal.*", tr: "Yazarlar buna *normal* diyor." }
+      payoff: { en: "Compare *weekly averages,* not single mornings.", nl: "Vergelijk *weekgemiddelden,* niet losse ochtenden.", de: "Vergleiche *Wochenschnitte,* nicht einzelne Morgen.", es: "Compara *medias semanales,* no mañanas sueltas.", fr: "Compare *les moyennes hebdo,* pas un matin isolé.", pt: "Compara *médias semanais,* não manhãs soltas.", tr: "*Haftalık ortalamaları* karşılaştır, tek sabahları değil." }
       vakjes:
         bewijs:
           ref: 9
-          bron: "In a study of 80 adults, weight was highest on Sunday and Monday and fell during the week, and the authors call that normal"
+          bron: "In a study of 80 adults, weight was highest on Sunday and Monday and fell during the week, and the authors call that normal rather than a sign of weight gain"
+      scene:
+        sjabloon: "tijdlijn"
+        as:
+          label: { en: "Mon to Sun", nl: "ma tot zo", de: "Mo bis So", es: "lun a dom", fr: "lun à dim", pt: "seg a dom", tr: "Pzt - Paz" }
+          van: 0
+          tot: 6
+        lijn:
+          soort: "daalt"
+        stip:
+          label: { en: "weight", nl: "gewicht", de: "Gewicht", es: "peso", fr: "poids", pt: "peso", tr: "kilo" }
+          regel: 3
 
   - key: stofwisseling-kapot
     kind: myth
@@ -209,24 +218,32 @@ tips:
       title: "28 çalışma"
       body: "Efsane: oruç diyetten çok yağ yakar. 28 çalışmada her gün az yemekle aşağı yukarı aynı kilo ve yağ kaybettirdi."
     film:
-      reviewed: "af4bace0ed59afba"
       v: 2
+      reviewed: "d6f004ed391bd8b6"
       nr: 28
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Fasting burns *more fat* than dieting.", nl: "Vasten verbrandt *meer vet* dan lijnen.", de: "Fasten verbrennt *mehr Fett* als eine Diät.", es: "Ayunar quema *más grasa* que hacer dieta.", fr: "Jeûner brûle *plus de gras* qu'un régime.", pt: "Jejuar queima *mais gordura* do que fazer dieta.", tr: "Oruç diyetten *daha çok yağ* yakar." }
-      dacht: { en: "more fat lost", nl: "meer vet kwijt", de: "mehr Fett verloren", es: "más grasa perdida", fr: "plus de gras perdu", pt: "mais gordura perdida", tr: "daha çok yağ kaybı" }
-      klopt: { en: "no more fat lost", nl: "niet meer vet kwijt", de: "nicht mehr Fett verloren", es: "no más grasa perdida", fr: "pas plus de gras perdu", pt: "não mais gordura perdida", tr: "daha fazla yağ kaybı yok" }
-      zinnen:
-        aanloop: { en: "*28 trials* compared fasting with eating less daily.", nl: "*28 studies* vergeleken vasten met dagelijks minder eten.", de: "*28 Studien* verglichen Fasten mit täglich weniger essen.", es: "*28 estudios* compararon ayunar con comer menos a diario.", fr: "*28 études* ont comparé jeûne et manger moins chaque jour.", pt: "*28 estudos* compararam jejum e comer menos.", tr: "*28 çalışma* orucu her gün az yemekle karşılaştırdı." }
-        uitkomst: { en: "Combined, fasting gave *no extra fat loss.*", nl: "Samengenomen gaf vasten *geen extra vetverlies.*", de: "Zusammen brachte Fasten *keinen zusätzlichen Fettverlust.*", es: "En conjunto, ayunar no dio *más pérdida de grasa.*", fr: "Au total, jeûner n'a *pas fait perdre plus de gras.*", pt: "No conjunto, jejuar não deu *mais perda de gordura.*", tr: "Toplamda oruç *ek yağ kaybı* sağlamadı." }
-      payoff: { en: "Pick the way *you can keep up.*", nl: "Kies de manier *die je volhoudt.*", de: "Wähle den Weg, *den du durchhältst.*", es: "Elige la forma *que puedas mantener.*", fr: "Choisis la façon *que tu tiens.*", pt: "Escolhe a forma *que consegues manter.*", tr: "*Sürdürebileceğin* yolu seç." }
-      sub: { en: "Slightly more lean mass did go, though.", nl: "Wel ging er iets meer magere massa af.", de: "Etwas mehr fettfreie Masse ging allerdings verloren.", es: "Eso sí, se perdió algo más de masa magra.", fr: "En revanche, un peu plus de masse maigre est partie.", pt: "Mas perdeu-se um pouco mais de massa magra.", tr: "Yine de biraz daha fazla yağsız kütle gitti." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does fasting burn more fat than dieting?", nl: "Verbrandt vasten meer vet dan diëten?", de: "Verbrennt Fasten mehr Fett als Diäten?", es: "¿Ayunar quema más grasa que hacer dieta?", fr: "Jeûner brûle-t-il plus de gras que le régime ?", pt: "Jejuar queima mais gordura do que fazer dieta?", tr: "Oruç, diyetten daha fazla yağ yakar mı?" }
+      regels:
+        - { en: "*No,* it's about the same.", nl: "*Nee,* het is ongeveer gelijk.", de: "*Nein,* es ist etwa gleich.", es: "*No,* es más o menos igual.", fr: "*Non,* c'est à peu près pareil.", pt: "*Não,* é mais ou menos igual.", tr: "*Hayır,* aşağı yukarı aynı." }
+        - { en: "28 trials compared it with *eating less.*", nl: "28 studies vergeleken het met *minder eten.*", de: "28 Studien verglichen es mit *weniger Essen.*", es: "28 ensayos lo compararon con *comer menos.*", fr: "28 essais l'ont comparé à *manger moins.*", pt: "28 estudos compararam com *comer menos.*", tr: "28 çalışma bunu *daha az yemekle* karşılaştırdı." }
+        - { en: "Weight and fat loss *didn't change.*", nl: "Gewichts- en vetverlies *veranderden niet.*", de: "Gewichts- und Fettverlust *blieben gleich.*", es: "El peso y la grasa perdidos *no cambiaron.*", fr: "La perte de poids et de gras *n'a pas changé.*", pt: "A perda de peso e de gordura *não mudou.*", tr: "Kilo ve yağ kaybı *değişmedi.*" }
+      payoff: { en: "Pick the plan *you can keep.*", nl: "Kies het plan dat *je volhoudt.*", de: "Wähl den Plan, *den du durchhältst.*", es: "Elige el plan *que puedas mantener.*", fr: "Choisis le plan *que tu peux tenir.*", pt: "Escolhe o plano *que consegues manter.*", tr: "*Sürdürebileceğin* planı seç." }
       vakjes:
         bewijs:
           ref: 6
           bron: "A review of 28 trials of time-restricted eating, alternate-day fasting and 5:2 found that, combined, they did not change weight or fat loss compared with continuous restriction"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "fasting", nl: "vasten", de: "Fasten", es: "ayuno", fr: "jeûne", pt: "jejum", tr: "oruç" }
+          waarde: 100
+          regel: 2
+        rechts:
+          label: { en: "eating less", nl: "minder eten", de: "weniger essen", es: "comer menos", fr: "manger moins", pt: "comer menos", tr: "daha az yemek" }
+          waarde: 100
+          boven: { en: "same loss", nl: "zelfde verlies", de: "gleicher Verlust", es: "misma pérdida", fr: "même perte", pt: "mesma perda", tr: "aynı kayıp" }
+          regel: 3
 
   - key: eiwit-per-maaltijd
     kind: fact

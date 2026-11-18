@@ -106,23 +106,34 @@ tips:
       title: "Yulaf ve fasulye"
       body: "Koyu lifleri karşılaştırmaların %59'unda iştahı azalttı. Akışkan lifler %14'ünde."
     film:
-      reviewed: "beabdeaf03fc50ec"
       v: 2
+      reviewed: "db13b93a9bce3d4b"
       nr: 61
-      vorm: kort
-      categorie: training
-      haak: { en: "Fiber for hunger: pick the *sticky* kind.", nl: "Vezels tegen honger: kies de *stroperige.*", de: "Ballaststoffe gegen Hunger: nimm die *zähen.*", es: "Fibra contra el hambre: elige la *viscosa.*", fr: "Fibres contre la faim : prends les *visqueuses.*", pt: "Fibra contra a fome: escolhe a *viscosa.*", tr: "Açlığa karşı lif: *yapışkan* olanı seç." }
-      dacht: { en: "all fibers do the same", nl: "alle vezels doen hetzelfde", de: "alle Ballaststoffe wirken gleich", es: "toda la fibra hace lo mismo", fr: "toutes les fibres font pareil", pt: "toda a fibra faz o mesmo", tr: "tüm lifler aynı etkiyi yapar" }
-      klopt: { en: "sticky fibers work more often", nl: "stroperige vezels werken vaker", de: "zähe Ballaststoffe wirken öfter", es: "la fibra viscosa funciona más", fr: "les visqueuses marchent plus souvent", pt: "a fibra viscosa funciona mais", tr: "yapışkan lifler daha sık etkili" }
-      zinnen:
-        aanloop: { en: "A review counted *comparisons* where appetite dropped.", nl: "Een review telde *vergelijkingen* waarin de eetlust daalde.", de: "Ein Review zählte *Vergleiche*, in denen der Appetit sank.", es: "Una revisión contó *comparaciones* donde bajó el apetito.", fr: "Une revue a compté les *comparaisons* où l'appétit baissait.", pt: "Uma revisão contou *comparações* em que o apetite baixou.", tr: "Bir derleme iştahın düştüğü *karşılaştırmaları* saydı." }
-        uitkomst: { en: "Sticky fibers worked in *59%*, thin ones 14%.", nl: "Stroperige vezels remden in *59%*, dunnere in 14%.", de: "Zähe Ballaststoffe wirkten in *59%*, dünne in 14%.", es: "Viscosa funcionó en *59%*, fina en 14%.", fr: "Les fibres visqueuses ont marché dans *59%*, les autres 14%.", pt: "Viscosa funcionou em *59%*, fina em 14%.", tr: "Yapışkan lifler *%59*'da işe yaradı, ince lifler %14'te." }
-      payoff: { en: "Add *oats or beans* to your meals.", nl: "Eet *havermout of bonen* bij je maaltijd.", de: "Iss *Haferflocken oder Bohnen* zu deinen Mahlzeiten.", es: "Añade *avena o legumbres* a tus comidas.", fr: "Ajoute *avoine ou haricots* à tes repas.", pt: "Junta *aveia ou feijão* às tuas refeições.", tr: "Öğünlerine *yulaf veya fasulye* ekle." }
-      sub: { en: "Build it up slowly in what you already eat.", nl: "Bouw het langzaam op in wat je al eet.", de: "Bau es langsam in dein gewohntes Essen ein.", es: "Increméntalo poco a poco en lo que ya comes.", fr: "Intègre-les peu à peu à ce que tu manges déjà.", pt: "Aumenta aos poucos no que já comes.", tr: "Zaten yediklerine yavaş yavaş ekle." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Which fibre cuts your appetite best?", nl: "Welke vezel remt je eetlust het best?", de: "Welche Ballaststoffe dämpfen den Appetit am besten?", es: "¿Qué fibra te quita más el apetito?", fr: "Quelle fibre coupe le mieux l'appétit ?", pt: "Que fibra corta mais o apetite?", tr: "Hangi lif iştahını en iyi keser?" }
+      regels:
+        - { en: "The *thick, viscous* kind.", nl: "De *dikke, stroperige* soort.", de: "Die *zähflüssige* Sorte.", es: "La *espesa y viscosa.*", fr: "Celle qui est *épaisse et visqueuse.*", pt: "A *espessa e viscosa.*", tr: "*Koyu, yapışkan* olan." }
+        - { en: "It cut appetite in 59% of comparisons.", nl: "Ze remde eetlust in 59% van de vergelijkingen.", de: "Sie senkte den Appetit in 59 % der Vergleiche.", es: "Redujo el apetito en el 59 % de casos.", fr: "Elle a coupé l'appétit dans 59 % des comparaisons.", pt: "Reduziu o apetite em 59% das comparações.", tr: "Karşılaştırmaların %59'unda iştahı kesti." }
+        - { en: "Thinner fibre did so in *14%.*", nl: "Dunnere vezel deed dat in *14%.*", de: "Dünnflüssigere schaffte das in *14 %.*", es: "La más fina, en el *14 %.*", fr: "Une fibre plus fine : *14 %.*", pt: "A mais fina fê-lo em *14%.*", tr: "İnce lif bunu *%14'te* yaptı." }
+        - { en: "But the effect on weight was *small.*", nl: "Maar het effect op gewicht was *klein.*", de: "Aber der Effekt aufs Gewicht war *klein.*", es: "Pero el efecto en el peso fue *pequeño.*", fr: "Mais l'effet sur le poids était *faible.*", pt: "Mas o efeito no peso foi *pequeno.*", tr: "Ama kiloya etkisi *küçüktü.*" }
+      payoff: { en: "Add *oats or beans* to meals.", nl: "Voeg *haver of bonen* toe aan maaltijden.", de: "Nimm *Hafer oder Bohnen* in Mahlzeiten auf.", es: "Añade *avena o alubias* a las comidas.", fr: "Ajoute *de l'avoine ou des haricots* aux repas.", pt: "Junta *aveia ou feijão* às refeições.", tr: "Öğünlere *yulaf veya fasulye* ekle." }
       vakjes:
         bewijs:
           ref: 3
-          bron: "viscous fibers (pectins, beta-glucans and guar gum) reduced appetite in 59% of the comparisons, against 14% for less viscous fibers"
+          bron: "viscous fibers (pectins, beta-glucans and guar gum) reduced appetite in 59% of the comparisons, against 14% for less viscous fibers. Effects on how much people ate and on bodyweight were relatively small"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "thin fibre", nl: "dunne vezel", de: "dünne Ballaststoffe", es: "fibra fina", fr: "fibre fine", pt: "fibra fina", tr: "ince lif" }
+          waarde: 14
+          boven: { en: "14%", nl: "14%", de: "14 %", es: "14 %", fr: "14 %", pt: "14%", tr: "%14" }
+          regel: 3
+        rechts:
+          label: { en: "thick fibre", nl: "dikke vezel", de: "dicke Ballaststoffe", es: "fibra espesa", fr: "fibre épaisse", pt: "fibra espessa", tr: "koyu lif" }
+          waarde: 59
+          boven: { en: "59%", nl: "59%", de: "59 %", es: "59 %", fr: "59 %", pt: "59%", tr: "%59" }
+          regel: 2
 
   - key: groot-en-licht
     kind: fact
@@ -257,23 +268,29 @@ tips:
       title: "Çorbayla başla"
       body: "Cut'ta aç mısın? Tabağının yarısını sebze ya da meyveyle doldur, öğüne çorba ya da salatayla başla."
     film:
-      reviewed: "1c8c5dcdd999e238"
       v: 2
+      reviewed: "14c4e140674819ea"
       nr: 60
-      vorm: kort
-      categorie: training
-      haak: { en: "Hungry on a cut? A *fuller plate* helps.", nl: "Honger tijdens het cutten? Een *voller bord* helpt.", de: "Hunger beim Cutten? Ein *voller Teller* hilft.", es: "¿Hambre en definición? Un *plato más lleno* ayuda.", fr: "Faim en sèche ? Une *assiette pleine* aide.", pt: "Fome no cut? Um *prato mais cheio* ajuda.", tr: "Kesimde açlık mı? *Dolu bir tabak* yardımcı olur." }
-      dacht: { en: "smaller plate, less hunger", nl: "kleiner bord, minder honger", de: "kleinerer Teller, weniger Hunger", es: "plato pequeño, menos hambre", fr: "assiette plus petite, moins de faim", pt: "prato pequeno, menos fome", tr: "küçük tabak, az açlık" }
-      klopt: { en: "fuller plate, less hunger", nl: "voller bord, minder honger", de: "vollerer Teller, weniger Hunger", es: "plato lleno, menos hambre", fr: "assiette pleine, moins de faim", pt: "prato cheio, menos fome", tr: "dolu tabak, az açlık" }
-      zinnen:
-        aanloop: { en: "*97 women* got diet advice for a year.", nl: "*97 vrouwen* kregen een jaar lang dieetadvies.", de: "*97 Frauen* bekamen ein Jahr lang Diätberatung.", es: "*97 mujeres* recibieron consejos dietéticos un año.", fr: "*97 femmes* ont reçu des conseils pendant un an.", pt: "*97 mulheres* receberam conselhos dietéticos durante um ano.", tr: "*97 kadın* bir yıl diyet tavsiyesi aldı." }
-        uitkomst: { en: "More fruit and veg meant *less hunger.*", nl: "Meer groente en fruit gaf *minder honger.*", de: "Die Gruppe mit mehr Gemüse meldete *weniger Hunger.*", es: "El grupo con más verdura contó *menos hambre.*", fr: "Le groupe avec plus de légumes disait avoir *moins faim.*", pt: "O grupo com mais legumes relatou *menos fome.*", tr: "Sebzeli grup *daha az açlık* bildirdi." }
-      payoff: { en: "Fill half your plate with *vegetables or fruit.*", nl: "Vul je bord half met *groente of fruit.*", de: "Füll den Teller halb mit *Gemüse oder Obst.*", es: "Llena medio plato de *verdura o fruta.*", fr: "Remplis la moitié de l'assiette de *légumes ou fruits.*", pt: "Enche metade do prato com *legumes ou fruta.*", tr: "Tabağın yarısını *sebze veya meyveyle* doldur." }
-      sub: { en: "Start a meal with soup or salad.", nl: "Begin een maaltijd met soep of salade.", de: "Fang mit Suppe oder Salat an.", es: "Empieza la comida con sopa o ensalada.", fr: "Commence le repas par une soupe ou une salade.", pt: "Começa a refeição com sopa ou salada.", tr: "Öğüne çorba veya salatayla başla." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "What keeps you fuller on a cut?", nl: "Wat vult je meer tijdens een cut?", de: "Was sättigt dich in der Diät mehr?", es: "¿Qué te sacia más en definición?", fr: "Qu'est-ce qui cale le plus en sèche ?", pt: "O que te sacia mais numa definição?", tr: "Kesimde seni ne daha çok doyurur?" }
+      regels:
+        - { en: "*Fruit and veg* on your plate.", nl: "*Fruit en groente* op je bord.", de: "*Obst und Gemüse* auf deinem Teller.", es: "*Fruta y verdura* en tu plato.", fr: "*Fruits et légumes* dans ton assiette.", pt: "*Fruta e legumes* no teu prato.", tr: "Tabağında *meyve ve sebze.*" }
+        - { en: "97 women added them for a year.", nl: "97 vrouwen voegden ze een jaar toe.", de: "97 Frauen aßen sie ein Jahr lang zusätzlich.", es: "97 mujeres los añadieron durante un año.", fr: "97 femmes en ont ajouté pendant un an.", pt: "97 mulheres juntaram-nos durante um ano.", tr: "97 kadın bunları bir yıl ekledi." }
+        - { en: "They ate more food, felt *less hungry.*", nl: "Ze aten meer, voelden zich *minder hongerig.*", de: "Sie aßen mehr und hatten *weniger Hunger.*", es: "Comieron más y sintieron *menos hambre.*", fr: "Elles mangeaient plus, avaient *moins faim.*", pt: "Comeram mais e sentiram *menos fome.*", tr: "Daha çok yediler, *daha az acıktılar.*" }
+      payoff: { en: "Fill *half your plate* with them.", nl: "Vul *je half bord* ermee.", de: "Füll *deinen halben Teller* damit.", es: "Llena *medio plato* con ellos.", fr: "Remplis *la moitié de ton assiette* avec.", pt: "Enche *metade do prato* com eles.", tr: "Tabağının *yarısını* bunlarla doldur." }
       vakjes:
         bewijs:
           ref: 4
-          bron: "In a one-year trial, 97 women with obesity were advised either to cut fat, or to cut fat and eat more fruit and vegetables. Both groups lost weight. The second group ate a greater weight of food and reported less hunger"
+          bron: "97 women with obesity were advised either to cut fat, or to cut fat and eat more fruit and vegetables. Both groups lost weight. The second group ate a greater weight of food and reported less hunger"
+      scene:
+        sjabloon: "lijstje"
+        voorwerp: "plate"
+        woorden:
+          - { en: "veg", nl: "groente", de: "Gemüse", es: "verdura", fr: "légumes", pt: "legumes", tr: "sebze" }
+          - { en: "fruit", nl: "fruit", de: "Obst", es: "fruta", fr: "fruits", pt: "fruta", tr: "meyve" }
+        regel: 1
+        vink: "payoff"
 
   - key: kleiner-tekort
     kind: fact

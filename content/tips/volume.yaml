@@ -343,24 +343,28 @@ tips:
       title: "Tek set"
       body: "Efsane: yeni başlayan tek setle başlar. ACSM'nin 2026'daki hareket başına en az iki set önerisi onlar için de geçerli."
     film:
-      reviewed: "5256545af068923f"
       v: 2
+      reviewed: "bf8857005947aef5"
       nr: 115
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Beginners should start with *one set.*", nl: "Beginners starten met *één set.*", de: "Anfänger starten mit *einem Satz.*", es: "Los principiantes empiezan con *una serie.*", fr: "Les débutants commencent par *une série.*", pt: "Os iniciantes começam com *uma série.*", tr: "Yeni başlayanlar *tek setle* başlar." }
-      dacht: { en: "one set", nl: "één set", de: "ein Satz", es: "una serie", fr: "une série", pt: "uma série", tr: "tek set" }
-      klopt: { en: "at least 2 sets", nl: "minstens 2 sets", de: "mindestens 2 Sätze", es: "al menos 2 series", fr: "au moins 2 séries", pt: "pelo menos 2 séries", tr: "en az 2 set" }
-      zinnen:
-        aanloop: { en: "The *ACSM* advice covers beginners too.", nl: "Het *ACSM-advies* geldt ook voor beginners.", de: "Der *ACSM-Rat* gilt auch für Anfänger.", es: "El consejo del *ACSM* vale también para principiantes.", fr: "Le conseil de l'*ACSM* vaut aussi pour les débutants.", pt: "O conselho do *ACSM* vale também para iniciantes.", tr: "*ACSM* tavsiyesi yeni başlayanlar için de geçerli." }
-        uitkomst: { en: "Beginners too need *at least 2 sets.*", nl: "Ook beginners doen *minstens 2 sets.*", de: "Auch Anfänger machen *mindestens 2 Sätze.*", es: "Los principiantes también hacen *al menos 2 series.*", fr: "Les débutants font aussi *au moins 2 séries.*", pt: "Os iniciantes também fazem *pelo menos 2 séries.*", tr: "Yeni başlayanlar da *en az 2 set* yapar." }
-      payoff: { en: "Do *2 sets* per exercise from day one.", nl: "Doe *2 sets* per oefening, vanaf dag één.", de: "Mach *2 Sätze* pro Übung, ab Tag eins.", es: "Haz *2 series* por ejercicio desde el día uno.", fr: "Fais *2 séries* par exercice dès le premier jour.", pt: "Faz *2 séries* por exercício desde o primeiro dia.", tr: "İlk günden *2 set* yap, her egzersiz için." }
-      sub: { en: "A single set drops out of the advice.", nl: "Een enkele set valt weg uit het advies.", de: "Der einzelne Satz fällt aus dem Rat.", es: "La serie única ya no está en el consejo.", fr: "La série unique disparaît du conseil.", pt: "A série única saiu do conselho.", tr: "Tek set tavsiyeden çıktı." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Should beginners start with one set?", nl: "Moeten beginners met één set starten?", de: "Sollten Anfänger mit einem Satz starten?", es: "¿Deben los principiantes empezar con una serie?", fr: "Les débutants doivent-ils commencer par une série ?", pt: "Os iniciantes devem começar com uma série?", tr: "Yeni başlayanlar tek setle mi başlamalı?" }
+      regels:
+        - { en: "*No,* start with two.", nl: "*Nee,* begin met twee.", de: "*Nein,* starte mit zwei.", es: "*No,* empieza con dos.", fr: "*Non,* commence par deux.", pt: "*Não,* começa com duas.", tr: "*Hayır,* ikiyle başla." }
+        - { en: "The ACSM advice covers *novices too.*", nl: "Het ACSM-advies geldt *ook voor beginners.*", de: "Die ACSM-Empfehlung gilt *auch für Neulinge.*", es: "El consejo del ACSM incluye *a novatos.*", fr: "Le conseil de l'ACSM vaut *aussi pour les novices.*", pt: "O conselho do ACSM inclui *também novatos.*", tr: "ACSM tavsiyesi *yeni başlayanları da* kapsar." }
+        - { en: "One set is *below that advice.*", nl: "Eén set zit *onder dat advies.*", de: "Ein Satz liegt *unter dieser Empfehlung.*", es: "Una serie queda *por debajo del consejo.*", fr: "Une série est *sous ce conseil.*", pt: "Uma série fica *abaixo do conselho.*", tr: "Tek set *bu tavsiyenin altında.*" }
+      payoff: { en: "Do *two sets* per exercise.", nl: "Doe *twee sets* per oefening.", de: "Mach *zwei Sätze* pro Übung.", es: "Haz *dos series* por ejercicio.", fr: "Fais *deux séries* par exercice.", pt: "Faz *duas séries* por exercício.", tr: "Her harekette *iki set* yap." }
       vakjes:
         bewijs:
           ref: 1
-          bron: "The 2026 position stand applies from complete novices to experienced trainees … Do at least 2 sets per exercise"
+          bron: "healthy adults are advised to do at least two sets per exercise … two sets are better than one … The 2026 position stand applies from complete novices to experienced trainees"
+      scene:
+        sjabloon: "optellen"
+        voorwerp: "dumbbell"
+        aantal: 2
+        stuk: { en: "one set", nl: "één set", de: "ein Satz", es: "una serie", fr: "une série", pt: "uma série", tr: "bir set" }
+        som: { en: "your minimum", nl: "je minimum", de: "dein Minimum", es: "tu mínimo", fr: "ton minimum", pt: "o teu mínimo", tr: "minimumun" }
+        regel: 1
 
   - key: sets-opbouwen
     kind: fact

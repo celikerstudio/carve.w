@@ -27,24 +27,49 @@ tips:
       title: "21 gün"
       body: "Efsane: alışkanlık 21 günde oluşur. 20 çalışmalık bir derleme genelde 59-66 gün buldu."
     film:
-      reviewed: "c5d30b6e78ded8ae"
       v: 2
+      reviewed: "8c2f6e314264431c"
       nr: 35
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "A habit takes *21 days.*", nl: "Een gewoonte duurt *21 dagen.*", de: "Eine Gewohnheit dauert *21 Tage.*", es: "Un hábito tarda *21 días.*", fr: "Une habitude prend *21 jours.*", pt: "Um hábito demora *21 dias.*", tr: "Bir alışkanlık *21 gün* sürer." }
-      dacht: { en: "21 days", nl: "21 dagen", de: "21 Tage", es: "21 días", fr: "21 jours", pt: "21 dias", tr: "21 gün" }
-      klopt: { en: "59 to 66 days", nl: "59 tot 66 dagen", de: "59 bis 66 Tage", es: "59 a 66 días", fr: "59 à 66 jours", pt: "59 a 66 dias", tr: "59-66 gün" }
-      zinnen:
-        aanloop: { en: "*20 studies* looked at how long it takes.", nl: "*20 studies* keken hoe lang het duurt.", de: "*20 Studien* untersuchten, wie lange es dauert.", es: "*20 estudios* miraron cuánto tarda.", fr: "*20 études* ont regardé combien de temps ça prend.", pt: "*20 estudos* analisaram quanto tempo demora.", tr: "*20 çalışma* ne kadar sürdüğüne baktı." }
-        uitkomst: { en: "A habit takes *about two months.*", nl: "Een gewoonte kost *zo'n twee maanden.*", de: "Eine Gewohnheit braucht *etwa zwei Monate.*", es: "Un hábito cuesta *unos dos meses.*", fr: "Une habitude demande *environ deux mois.*", pt: "Um hábito leva *cerca de dois meses.*", tr: "Bir alışkanlık *yaklaşık iki ay* sürer." }
-      payoff: { en: "Plan *two to five months,* not three weeks.", nl: "Plan *twee tot vijf maanden,* geen drie weken.", de: "Plane *zwei bis fünf Monate,* nicht drei Wochen.", es: "Planea *dos a cinco meses,* no tres semanas.", fr: "Prévois *deux à cinq mois,* pas trois semaines.", pt: "Planeia *dois a cinco meses,* não três semanas.", tr: "*İki ila beş ay* planla, üç hafta değil." }
-      sub: { en: "It differs a lot from person to person.", nl: "Het verschilt sterk van mens tot mens.", de: "Es unterscheidet sich stark von Mensch zu Mensch.", es: "Varía mucho de una persona a otra.", fr: "Ça varie beaucoup d'une personne à l'autre.", pt: "Varia muito de pessoa para pessoa.", tr: "Kişiden kişiye çok değişir." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does a habit take 21 days?", nl: "Duurt een gewoonte 21 dagen?", de: "Dauert eine Gewohnheit 21 Tage?", es: "¿Un hábito tarda 21 días?", fr: "Une habitude prend-elle 21 jours ?", pt: "Um hábito demora 21 dias?", tr: "Alışkanlık 21 günde mi oluşur?" }
+      regels:
+        - { en: "*Longer than that.*", nl: "*Langer dan dat.*", de: "*Länger als das.*", es: "*Más que eso.*", fr: "*Plus longtemps que ça.*", pt: "*Mais do que isso.*", tr: "*Bundan daha uzun.*" }
+        - { en: "20 studies found *59 to 66 days.*", nl: "20 studies vonden *59 tot 66 dagen.*", de: "20 Studien fanden *59 bis 66 Tage.*", es: "20 estudios encontraron *59 a 66 días.*", fr: "20 études ont trouvé *59 à 66 jours.*", pt: "20 estudos encontraram *59 a 66 dias.*", tr: "20 çalışma *59 ila 66 gün* buldu." }
+        - { en: "Plan on *two to five months.*", nl: "Reken op *twee tot vijf maanden.*", de: "Plane *zwei bis fünf Monate* ein.", es: "Cuenta con *dos a cinco meses.*", fr: "Compte *deux à cinq mois.*", pt: "Conta com *dois a cinco meses.*", tr: "*İki ila beş ay* hesapla." }
+      payoff: { en: "Start small and *keep repeating.*", nl: "Begin klein en *blijf herhalen.*", de: "Fang klein an und *wiederhole weiter.*", es: "Empieza pequeño y *sigue repitiendo.*", fr: "Commence petit et *continue de répéter.*", pt: "Começa pequeno e *continua a repetir.*", tr: "Küçük başla ve *tekrarlamaya devam et.*" }
       vakjes:
         bewijs:
           ref: 1
-          bron: "A 2024 systematic review and meta-analysis of 20 studies … refute the idea that habits form in about 21 days … Medians were 59 to 66 days"
+          bron: "A 2024 systematic review and meta-analysis of 20 studies with 2,601 people … Medians were 59 to 66 days … Plan on at least two to five months before a new habit feels automatic, not 21 days"
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "days", nl: "dagen", de: "Tage", es: "días", fr: "jours", pt: "dias", tr: "gün" }
+          van: 0
+          tot: 70
+          streepjes:
+            - op: 0
+            - op: 10
+            - op: 20
+            - op: 30
+            - op: 40
+            - op: 50
+            - op: 60
+            - op: 70
+        lijn:
+          knik: 66
+          label: { en: "habit", nl: "gewoonte", de: "Gewohnheit", es: "hábito", fr: "habitude", pt: "hábito", tr: "alışkanlık" }
+          regel: 3
+        punt:
+          op: 21
+          label: { en: "21 days", nl: "21 dagen", de: "21 Tage", es: "21 días", fr: "21 jours", pt: "21 dias", tr: "21 gün" }
+          regel: 1
+        banden:
+          - van: 59
+            tot: 66
+            label: { en: "typical", nl: "typisch", de: "typisch", es: "típico", fr: "typique", pt: "típico", tr: "tipik" }
+            regel: 2
 
   - key: twee-tot-vijf-maanden
     kind: fact
@@ -124,24 +149,43 @@ tips:
       title: "Bir gün kaçırmak"
       body: "Efsane: bir gün kaçırmak alışkanlığı bozar. 12 haftalık bir çalışmada pek fark etmedi. Ertesi gün devam et."
     film:
-      reviewed: "8f951698325fdc70"
       v: 2
+      reviewed: "d2b9f7814e5ed3ec"
       nr: 34
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "One missed day *breaks your habit.*", nl: "Eén gemiste dag *breekt je gewoonte.*", de: "Ein verpasster Tag *zerstört die Gewohnheit.*", es: "Un día perdido *rompe el hábito.*", fr: "Un jour manqué *casse l'habitude.*", pt: "Um dia falhado *quebra o hábito.*", tr: "Kaçırılan bir gün *alışkanlığı bozar.*" }
-      dacht: { en: "habit broken", nl: "gewoonte kapot", de: "Gewohnheit kaputt", es: "hábito roto", fr: "habitude cassée", pt: "hábito quebrado", tr: "alışkanlık bozulur" }
-      klopt: { en: "no noticeable effect", nl: "geen merkbaar effect", de: "kein spürbarer Effekt", es: "sin efecto notable", fr: "aucun effet notable", pt: "sem efeito notável", tr: "belirgin etki yok" }
-      zinnen:
-        aanloop: { en: "*96 people* repeated one behaviour for 12 weeks.", nl: "*96 mensen* herhaalden 12 weken dagelijks een gedrag.", de: "*96 Personen* wiederholten 12 Wochen täglich ein Verhalten.", es: "*96 personas* repitieron un hábito a diario 12 semanas.", fr: "*96 personnes* ont répété un comportement 12 semaines.", pt: "*96 pessoas* repetiram um comportamento 12 semanas.", tr: "*96 kişi* 12 hafta bir davranışı tekrarladı." }
-        uitkomst: { en: "One missed day had *no noticeable effect.*", nl: "Eén gemiste dag had *geen merkbaar effect.*", de: "Ein verpasster Tag hatte *keinen spürbaren Effekt.*", es: "Un día perdido no tuvo *efecto notable.*", fr: "Un jour manqué n'a eu *aucun effet notable.*", pt: "Um dia falhado não teve *efeito notável.*", tr: "Kaçırılan bir gün *belirgin etki* yapmadı." }
-      payoff: { en: "Next day, *just carry on.*", nl: "Ga de volgende dag *gewoon door.*", de: "Mach am nächsten Tag *einfach weiter.*", es: "Al día siguiente, *sigue como siempre.*", fr: "Le lendemain, *continue simplement.*", pt: "No dia seguinte, *continua como sempre.*", tr: "Ertesi gün *aynen devam et.*" }
-      sub: { en: "No need to make up for it by doing double.", nl: "Dubbel doen om het goed te maken hoeft niet.", de: "Doppelt nachholen ist nicht nötig.", es: "No hace falta compensar haciendo el doble.", fr: "Pas besoin de rattraper en faisant double.", pt: "Não precisas de compensar a dobrar.", tr: "Telafi için iki katı yapmana gerek yok." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does one missed day break a habit?", nl: "Breekt één gemiste dag een gewoonte?", de: "Zerstört ein verpasster Tag eine Gewohnheit?", es: "¿Un día perdido rompe un hábito?", fr: "Un jour manqué casse-t-il une habitude ?", pt: "Um dia falhado quebra um hábito?", tr: "Bir kaçırılan gün alışkanlığı bozar mı?" }
+      regels:
+        - { en: "*Not at all.*", nl: "*Helemaal niet.*", de: "*Überhaupt nicht.*", es: "*Para nada.*", fr: "*Pas du tout.*", pt: "*Nada disso.*", tr: "*Hiç de değil.*" }
+        - { en: "Over 12 weeks, one miss *didn't matter.*", nl: "Over 12 weken *maakte één misser niets uit.*", de: "Über 12 Wochen *spielte ein Ausfall keine Rolle.*", es: "En 12 semanas, un fallo *no importó.*", fr: "Sur 12 semaines, un oubli *n'a rien changé.*", pt: "Em 12 semanas, uma falha *não importou.*", tr: "12 haftada tek aksama *fark etmedi.*" }
+        - { en: "Don't *double up* the next day.", nl: "Doe de dag erna *niet dubbel.*", de: "Hol es am nächsten Tag *nicht doppelt* nach.", es: "No *dupliques* al día siguiente.", fr: "Ne *double pas* le lendemain.", pt: "Não *dobres* no dia seguinte.", tr: "Ertesi gün *ikiye katlama.*" }
+        - { en: "Just *carry on* as normal.", nl: "Ga gewoon *door* zoals normaal.", de: "Mach einfach *normal weiter.*", es: "Simplemente *sigue* como siempre.", fr: "Reprends simplement *comme d'habitude.*", pt: "Continua *como de costume.*", tr: "Normal şekilde *devam et.*" }
+      payoff: { en: "Next day, *back to the plan.*", nl: "De dag erna, *terug naar het plan.*", de: "Am nächsten Tag, *zurück zum Plan.*", es: "Al día siguiente, *vuelve al plan.*", fr: "Le lendemain, *retour au plan.*", pt: "No dia seguinte, *volta ao plano.*", tr: "Ertesi gün *plana dön.*" }
       vakjes:
         bewijs:
           ref: 2
-          bron: "In a study of 96 volunteers who repeated a chosen behaviour daily for 12 weeks, missing one opportunity did not materially affect the habit formation process"
+          bron: "Carry on the next day with the normal plan. In a study of 96 volunteers who repeated a chosen behaviour daily for 12 weeks, missing one opportunity did not materially affect the habit formation process … You do not need to make up for it by doing double"
+      scene:
+        sjabloon: "tijdlijn"
+        as:
+          label: { en: "weeks", nl: "weken", de: "Wochen", es: "semanas", fr: "semaines", pt: "semanas", tr: "hafta" }
+          van: 0
+          tot: 12
+          streepjes:
+            - op: 0
+            - op: 4
+            - op: 8
+            - op: 12
+        lijn:
+          soort: "stijgt"
+        moment:
+          op: 5
+          label: { en: "missed day", nl: "gemiste dag", de: "verpasster Tag", es: "día perdido", fr: "jour manqué", pt: "dia falhado", tr: "kaçırılan gün" }
+          regel: 2
+        stip:
+          label: { en: "your habit", nl: "jouw gewoonte", de: "deine Gewohnheit", es: "tu hábito", fr: "ton habitude", pt: "o teu hábito", tr: "alışkanlığın" }
+          regel: 2
+        puls: "payoff"
 
   - key: niet-inhalen
     kind: fact
@@ -221,23 +265,32 @@ tips:
       title: "Kahvaltıdan sonra"
       body: "Alışkanlığı böyle bir rutine bağlamak, 192 yetişkinde sabit saat kadar işe yaradı."
     film:
-      reviewed: "b3f7ec900cb9a210"
       v: 2
+      reviewed: "38d8d20a7a929ca1"
       nr: 37
-      vorm: kort
-      categorie: training
-      haak: { en: "What helps a habit *stick?*", nl: "Wat helpt een gewoonte te *blijven?*", de: "Was hilft einer Gewohnheit, *zu bleiben?*", es: "¿Qué ayuda a que un hábito *se quede?*", fr: "Qu'est-ce qui fait *tenir* une habitude ?", pt: "O que ajuda um hábito a *ficar?*", tr: "Bir alışkanlığın *kalıcı* olmasına ne yardım eder?" }
-      dacht: { en: "only a fixed time", nl: "alleen een vaste tijd", de: "nur eine feste Uhrzeit", es: "solo una hora fija", fr: "seulement une heure fixe", pt: "só uma hora fixa", tr: "sadece sabit saat" }
-      klopt: { en: "a routine works too", nl: "een routine werkt ook", de: "eine Routine geht auch", es: "una rutina también vale", fr: "une routine marche aussi", pt: "uma rotina também serve", tr: "rutin de işe yarar" }
-      zinnen:
-        aanloop: { en: "A trial compared two cues in *192 adults.*", nl: "Een studie vergeleek twee signalen bij *192 volwassenen.*", de: "Eine Studie verglich zwei Auslöser bei *192 Erwachsenen.*", es: "Un estudio comparó dos señales en *192 adultos.*", fr: "Une étude a comparé deux signaux chez *192 adultes.*", pt: "Um estudo comparou dois sinais em *192 adultos.*", tr: "Bir çalışma *192 yetişkinde* iki ipucunu karşılaştırdı." }
-        uitkomst: { en: "Routine or set time worked *about equally well.*", nl: "Routine of vaste tijd werkte *ongeveer even goed.*", de: "Routine oder feste Zeit wirkten *etwa gleich gut.*", es: "Rutina u hora fija funcionaron *casi igual de bien.*", fr: "Routine ou heure fixe : *à peu près pareil.*", pt: "Rotina ou hora fixa funcionaram *quase igual.*", tr: "Rutin ya da sabit saat *yaklaşık aynı* çalıştı." }
-      payoff: { en: "Pick a cue, like *after breakfast.*", nl: "Kies een signaal, bijvoorbeeld *na het ontbijt.*", de: "Wähle einen Auslöser, etwa *nach dem Frühstück.*", es: "Elige una señal, como *después del desayuno.*", fr: "Choisis un signal, comme *après le petit-déj.*", pt: "Escolhe um sinal, como *depois do pequeno-almoço.*", tr: "Bir ipucu seç, mesela *kahvaltıdan sonra.*" }
-      sub: { en: "Choose what fits your day, then repeat it.", nl: "Kies wat bij je dag past, en herhaal het.", de: "Wähl, was zu deinem Tag passt, und wiederhol es.", es: "Elige lo que encaje en tu día y repítelo.", fr: "Prends ce qui s'intègre à ta journée et répète.", pt: "Escolhe o que cabe no teu dia e repete.", tr: "Gününe uyanı seç ve tekrarla." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Does a habit need a set time?", nl: "Heeft een gewoonte een vaste tijd nodig?", de: "Braucht eine Gewohnheit eine feste Uhrzeit?", es: "¿Un hábito necesita una hora fija?", fr: "Une habitude a-t-elle besoin d'une heure fixe ?", pt: "Um hábito precisa de hora fixa?", tr: "Bir alışkanlığın sabit saati olmalı mı?" }
+      regels:
+        - { en: "*Not really.*", nl: "*Niet echt.*", de: "*Nicht wirklich.*", es: "*No realmente.*", fr: "*Pas vraiment.*", pt: "*Não propriamente.*", tr: "*Pek değil.*" }
+        - { en: "After breakfast worked about as well as 9:00.", nl: "Na ontbijt ongeveer even goed als 9:00.", de: "Nach dem Frühstück klappte etwa so gut wie 9:00.", es: "Tras el desayuno funcionó casi igual que 9:00.", fr: "Après le petit-déjeuner marchait à peu près comme 9:00.", pt: "Depois do pequeno-almoço funcionou quase como às 9:00.", tr: "Kahvaltıdan sonra, 9:00 kadar işe yaradı." }
+        - { en: "That was in *192 adults.*", nl: "Dat was bij *192 volwassenen.*", de: "Das war bei *192 Erwachsenen.*", es: "Fue en *192 adultos.*", fr: "C'était chez *192 adultes.*", pt: "Foi em *192 adultos.*", tr: "Bu *192 yetişkinde* görüldü." }
+      payoff: { en: "Hook it to *something you already do.*", nl: "Koppel het aan *iets wat je al doet.*", de: "Häng es an *etwas, das du schon tust.*", es: "Únelo a *algo que ya haces.*", fr: "Accroche-la à *un geste habituel.*", pt: "Liga-o a *algo que já fazes.*", tr: "Onu *zaten yaptığın bir şeye* bağla." }
       vakjes:
         bewijs:
           ref: 5
           bron: "In a trial with 192 adults, linking a nutrition habit to an existing routine (\"after breakfast\") and linking it to a set time (\"at 9:00\") worked about equally well"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "after breakfast", nl: "na het ontbijt", de: "nach dem Frühstück", es: "tras el desayuno", fr: "après le petit-déj", pt: "depois do pequeno-almoço", tr: "kahvaltıdan sonra" }
+          waarde: 100
+          regel: 2
+        rechts:
+          label: { en: "at 09:00", nl: "om 09:00", de: "um 09:00", es: "a las 09:00", fr: "à 09:00", pt: "às 09:00", tr: "09:00'da" }
+          waarde: 100
+          boven: { en: "equal", nl: "gelijk", de: "gleich", es: "igual", fr: "égal", pt: "igual", tr: "eşit" }
+          regel: 2
 
   - key: zelf-kiezen
     kind: fact

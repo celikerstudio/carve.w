@@ -140,24 +140,32 @@ tips:
       title: "50 g karbonhidrat"
       body: "Efsane: büyümek için antrenman sonrası karbonhidrat şart. 25 g whey'e eklemek kas yapımını artırmadı."
     film:
-      reviewed: "02eb6ed0a2c9afb1"
       v: 2
+      reviewed: "322dee6f96c2810c"
       nr: 84
-      vorm: kort
-      categorie: eiwit
-      mythe: true
-      haak: { en: "After lifting you need *carbs* to grow.", nl: "Na het tillen heb je *koolhydraten* nodig om te groeien.", de: "Nach dem Training brauchst du *Kohlenhydrate* zum Wachsen.", es: "Tras las pesas necesitas *hidratos* para crecer.", fr: "Après la muscu, il faut des *glucides* pour grossir.", pt: "Depois do treino precisas de *hidratos* para crescer.", tr: "Büyümek için antrenmandan sonra *karbonhidrat* şart." }
-      dacht: { en: "protein and carbs", nl: "eiwit én koolhydraten", de: "Protein und Kohlenhydrate", es: "proteína e hidratos", fr: "protéines et glucides", pt: "proteína e hidratos", tr: "protein ve karbonhidrat" }
-      klopt: { en: "protein alone is enough", nl: "alleen eiwit is genoeg", de: "Protein allein reicht", es: "la proteína sola basta", fr: "les protéines suffisent seules", pt: "só a proteína chega", tr: "tek başına protein yeter" }
-      zinnen:
-        aanloop: { en: "They added *50 g of carbs* to whey.", nl: "Ze voegden *50 g koolhydraten* toe aan whey.", de: "Zu Whey kamen *50 g Kohlenhydrate* dazu.", es: "Añadieron *50 g de hidratos* al whey.", fr: "On a ajouté *50 g de glucides* au whey.", pt: "Juntaram *50 g de hidratos* ao whey.", tr: "Whey'e *50 g karbonhidrat* eklediler." }
-        uitkomst: { en: "Extra carbs *didn't raise muscle building.*", nl: "Koolhydraten erbij *verhoogden de spieropbouw niet.*", de: "Extra-Kohlenhydrate *steigerten den Muskelaufbau nicht.*", es: "Los hidratos extra *no subieron la síntesis muscular.*", fr: "Les glucides en plus *n'ont pas augmenté la synthèse musculaire.*", pt: "Os hidratos extra *não aumentaram a síntese muscular.*", tr: "Ek karbonhidrat *kas yapımını artırmadı.*" }
-      payoff: { en: "After lifting, eat mostly *protein.*", nl: "Eet na het tillen vooral *eiwit.*", de: "Iss nach dem Training vor allem *Protein.*", es: "Tras entrenar, come sobre todo *proteína.*", fr: "Après la séance, mange surtout des *protéines.*", pt: "Depois do treino, come sobretudo *proteína.*", tr: "Antrenmandan sonra çoğunlukla *protein* ye." }
-      sub: { en: "Training again soon? Then carbs do count.", nl: "Train je zo weer? Dan tellen ze wel.", de: "Trainierst du bald wieder? Dann zählen sie.", es: "¿Entrenas pronto otra vez? Entonces cuentan.", fr: "Tu t'entraînes bientôt ? Alors ils comptent.", pt: "Voltas a treinar já? Então contam.", tr: "Yakında yine çalışıyorsan karbonhidrat sayılır." }
+      vorm: "verhaal"
+      categorie: "eiwit"
+      haak: { en: "Do you need carbs after lifting to grow?", nl: "Heb je koolhydraten na het liften nodig om te groeien?", de: "Brauchst du nach dem Training Kohlenhydrate zum Wachsen?", es: "¿Necesitas carbohidratos tras entrenar para crecer?", fr: "Faut-il des glucides après la muscu pour progresser ?", pt: "Precisas de hidratos depois de treinar para crescer?", tr: "Büyümek için antrenman sonrası karbonhidrat şart mı?" }
+      regels:
+        - { en: "*Not with enough protein.*", nl: "*Niet met genoeg eiwit.*", de: "*Nicht mit genug Protein.*", es: "*No con suficiente proteína.*", fr: "*Pas avec assez de protéines.*", pt: "*Não com proteína suficiente.*", tr: "*Yeterli proteinle değil.*" }
+        - { en: "Add 50 g carbs to 25 g whey.", nl: "50 g koolhydraten erbij op 25 g whey.", de: "50 g Kohlenhydrate zu 25 g Whey.", es: "50 g de carbos sobre 25 g de whey.", fr: "50 g de glucides ajoutés à 25 g de whey.", pt: "Junta 50 g de hidratos a 25 g whey.", tr: "25 g whey'e 50 g karbonhidrat ekle." }
+        - { en: "Muscle building *didn't rise.*", nl: "Spieropbouw *steeg niet.*", de: "Der Muskelaufbau *stieg nicht.*", es: "La síntesis muscular *no subió.*", fr: "La construction musculaire *n'a pas augmenté.*", pt: "A construção muscular *não aumentou.*", tr: "Kas yapımı *artmadı.*" }
+      payoff: { en: "Carbs matter if you train *again soon.*", nl: "Koolhydraten tellen als je *snel weer* traint.", de: "Kohlenhydrate zählen, wenn du *bald wieder* trainierst.", es: "Los carbos importan si entrenas *pronto otra vez.*", fr: "Les glucides comptent si tu t'entraînes *bientôt.*", pt: "Os hidratos contam se treinares *outra vez em breve.*", tr: "Yakında *tekrar* antrenman yapacaksan karbonhidrat önemli." }
       vakjes:
         bewijs:
           ref: 7
-          bron: "In a study of nine young men, adding 50 g of carbohydrate to 25 g of whey after leg training did not raise muscle protein building any further"
+          bron: "adding 50 g of carbohydrate to 25 g of whey after leg training did not raise muscle protein building any further"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "whey", nl: "whey", de: "whey", es: "whey", fr: "whey", pt: "whey", tr: "whey" }
+          waarde: 100
+          regel: 2
+        rechts:
+          label: { en: "whey + carbs", nl: "whey + koolhydraten", de: "Whey + Kohlenhydrate", es: "whey + carbos", fr: "whey + glucides", pt: "whey + hidratos", tr: "whey + karbonhidrat" }
+          waarde: 100
+          boven: { en: "no extra", nl: "niets extra", de: "kein Extra", es: "sin extra", fr: "rien en plus", pt: "nada a mais", tr: "ekstra yok" }
+          regel: 3
 
   - key: wanneer-koolhydraten
     kind: fact

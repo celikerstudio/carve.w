@@ -28,24 +28,43 @@ tips:
       title: "8-12 tekrar"
       body: "Efsane: sadece 8-12 tekrar kas yapar. Büyüme maksimumun %30'undan %100'üne kadar benzerdi."
     film:
-      reviewed: "d49b94ae881d41d6"
       v: 2
+      reviewed: "b5f132667b3be3b6"
       nr: 100
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Only *8 to 12 reps* build muscle.", nl: "Alleen *8 tot 12 herhalingen* bouwt spier.", de: "Nur *8 bis 12 Wiederholungen* bauen Muskeln.", es: "Solo *8 a 12 repeticiones* construyen músculo.", fr: "Seules *8 à 12 reps* font du muscle.", pt: "Só *8 a 12 repetições* constroem músculo.", tr: "Sadece *8-12 tekrar* kas yapar." }
-      dacht: { en: "only 8 to 12 reps", nl: "alleen 8 tot 12 reps", de: "nur 8 bis 12 Wdh.", es: "solo 8 a 12 reps", fr: "seulement 8 à 12 reps", pt: "só 8 a 12 reps", tr: "yalnızca 8-12 tekrar" }
-      klopt: { en: "light and heavy both work", nl: "licht en zwaar werken allebei", de: "30 bis 100% vom Max", es: "30 a 100% del máx.", fr: "30 à 100% du max", pt: "30 a 100% do máx.", tr: "maksimumun %30-100'ü" }
-      zinnen:
-        aanloop: { en: "*137 reviews* compared light with heavy loads.", nl: "*137 reviews* vergeleken lichte met zware gewichten.", de: "*137 Reviews* verglichen leichte mit schweren Gewichten.", es: "*137 revisiones* compararon pesos ligeros y pesados.", fr: "*137 revues* ont comparé charges légères et lourdes.", pt: "*137 revisões* compararam cargas leves e pesadas.", tr: "*137 derleme* hafif ve ağır yükleri karşılaştırdı." }
-        uitkomst: { en: "Growth was *similar,* 30% to 100% of max.", nl: "Groei was *vergelijkbaar,* van 30 tot 100% max.", de: "Das Wachstum war *ähnlich,* 30 bis 100% Max.", es: "Crecimiento *similar* del 30 al 100% máx.", fr: "Croissance *similaire* de 30 à 100% du max.", pt: "Crescimento *semelhante* de 30 a 100% máx.", tr: "Büyüme *benzerdi,* maksimumun %30-100'ünde." }
-      payoff: { en: "Choose weight and reps *to fit your goal.*", nl: "Kies gewicht en reps *naar je doel.*", de: "Wähl Gewicht und Wiederholungen *nach deinem Ziel.*", es: "Elige peso y repeticiones *según tu meta.*", fr: "Choisis poids et reps *selon ton objectif.*", pt: "Escolhe peso e repetições *para o teu objetivo.*", tr: "Ağırlık ve tekrarı *hedefine göre* seç." }
-      sub: { en: "Heavy weights still win for maximum strength.", nl: "Zware gewichten winnen nog voor maximale kracht.", de: "Schwere Gewichte gewinnen weiter bei maximaler Kraft.", es: "Los pesos pesados siguen ganando en fuerza máxima.", fr: "Les charges lourdes gagnent encore pour la force max.", pt: "Cargas pesadas continuam a ganhar em força máxima.", tr: "Maksimum güç için ağır ağırlıklar hâlâ kazanır." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Do only 8 to 12 reps build muscle?", nl: "Bouwen alleen 8 tot 12 herhalingen spier?", de: "Bauen nur 8 bis 12 Wiederholungen Muskeln auf?", es: "¿Solo 8 a 12 repeticiones construyen músculo?", fr: "Seules 8 à 12 répétitions construisent-elles du muscle ?", pt: "Só 8 a 12 repetições constroem músculo?", tr: "Sadece 8 ila 12 tekrar kas yapar mı?" }
+      regels:
+        - { en: "*Far from it.*", nl: "*Ver van dat.*", de: "*Weit gefehlt.*", es: "*Para nada.*", fr: "*Pas du tout.*", pt: "*Nada disso.*", tr: "*Hiç de değil.*" }
+        - { en: "The ACSM overview of *137 reviews* disagrees.", nl: "Het ACSM-overzicht van *137 reviews* spreekt dat tegen.", de: "Die ACSM-Übersicht von *137 Reviews* widerspricht.", es: "El resumen del ACSM de *137 revisiones* lo desmiente.", fr: "La synthèse de l'ACSM sur *137 revues* dit le contraire.", pt: "A síntese do ACSM de *137 revisões* discorda.", tr: "ACSM'nin *137 derlemelik* özeti aksini söylüyor." }
+        - { en: "Growth was *similar* from 30 to 100%.", nl: "De groei was *vergelijkbaar* van 30 tot 100%.", de: "Das Wachstum war *ähnlich* von 30 bis 100 %.", es: "El crecimiento fue *similar* de 30 a 100 %.", fr: "La croissance était *similaire* de 30 à 100 %.", pt: "O crescimento foi *semelhante* de 30 a 100%.", tr: "Büyüme %30 ile %100 arasında *benzerdi.*" }
+      payoff: { en: "Want strength? *Go heavier.*", nl: "Wil je kracht? *Ga zwaarder.*", de: "Willst du Kraft? *Geh schwerer.*", es: "¿Quieres fuerza? *Sube el peso.*", fr: "Tu veux de la force ? *Alourdis.*", pt: "Queres força? *Vai mais pesado.*", tr: "Güç mü istiyorsun? *Ağırlaştır.*" }
       vakjes:
         bewijs:
           ref: 1
-          bron: "The 2026 ACSM overview of 137 reviews found that muscle growth did not differ between low loads (30% of your one-rep max) and high loads (100%) … Believing only 8 to 12 builds muscle"
+          bron: "The 2026 ACSM overview of 137 reviews found that muscle growth did not differ between low loads (30% of your one-rep max) and high loads (100%) … a wide range of weights works: the 2026 ACSM position stand found similar growth from 30% to 100% of your one-rep max … The 2009 position stand advised beginners to use a weight they can lift 8 to 12 times"
+      scene:
+        sjabloon: "plafond"
+        as:
+          label: { en: "% of max", nl: "% van max", de: "% vom Max", es: "% del máx.", fr: "% du max", pt: "% do máx.", tr: "% maks" }
+          van: 0
+          tot: 100
+          streepjes:
+            - op: 0
+            - op: 20
+            - op: 40
+            - op: 60
+            - op: 80
+            - op: 100
+        lijn:
+          knik: 30
+          label: { en: "growth", nl: "groei", de: "Wachstum", es: "crecimiento", fr: "croissance", pt: "crescimento", tr: "büyüme" }
+          regel: 2
+        banden:
+          - van: 30
+            tot: 100
+            label: { en: "similar", nl: "vergelijkbaar", de: "ähnlich", es: "similar", fr: "similaire", pt: "semelhante", tr: "benzer" }
+            regel: 3
 
   - key: kracht-zwaar
     kind: fact
@@ -101,24 +120,32 @@ tips:
       title: "Hafif ağırlık"
       body: "Efsane: hafif ağırlık kas yapmaz. Tükenişe kadar %60'ın altındaki yükler ağırlar kadar büyüttü."
     film:
-      reviewed: "41c8ee065dcee708"
       v: 2
+      reviewed: "c3694d15d2784473"
       nr: 99
-      vorm: kort
-      categorie: training
-      mythe: true
-      haak: { en: "Light weights *don't build muscle.*", nl: "Lichte gewichten *bouwen geen spier.*", de: "Leichte Gewichte *bauen keine Muskeln.*", es: "Los pesos ligeros *no dan músculo.*", fr: "Les charges légères *ne font pas de muscle.*", pt: "Pesos leves *não dão músculo.*", tr: "Hafif ağırlıklar *kas yapmaz.*" }
-      dacht: { en: "light gives less muscle", nl: "licht geeft minder spier", de: "leicht gibt weniger Muskeln", es: "ligero da menos músculo", fr: "léger donne moins de muscle", pt: "leve dá menos músculo", tr: "hafif daha az kas yapar" }
-      klopt: { en: "light to failure: same", nl: "licht tot falen: evenveel", de: "leicht bis Versagen: gleich viel", es: "ligero al fallo: igual", fr: "léger à l'échec : autant", pt: "leve até à falha: igual", tr: "hafif tükenişe: aynı" }
-      zinnen:
-        aanloop: { en: "*21 studies* took every set to failure.", nl: "*21 studies* gingen elke set tot falen.", de: "*21 Studien* trieben jeden Satz bis zum Versagen.", es: "*21 estudios* llevaron cada serie al fallo.", fr: "*21 études* ont poussé chaque série à l'échec.", pt: "*21 estudos* levaram cada série à falha.", tr: "*21 çalışma* her seti tükenişe götürdü." }
-        uitkomst: { en: "Light loads grew *about as much muscle.*", nl: "Lichte gewichten gaven *ongeveer evenveel groei.*", de: "Leichte Gewichte brachten *etwa gleich viel Wachstum.*", es: "Los pesos ligeros dieron *casi el mismo crecimiento.*", fr: "Les charges légères ont donné *à peu près autant.*", pt: "Cargas leves deram *quase o mesmo crescimento.*", tr: "Hafif yükler *neredeyse aynı büyümeyi* sağladı." }
-      payoff: { en: "Take light sets *until they get hard.*", nl: "Neem lichte sets *tot ze zwaar worden.*", de: "Mach leichte Sätze, *bis sie hart werden.*", es: "Haz series ligeras *hasta que cuesten.*", fr: "Fais des séries légères *jusqu'à ce que ça pèse.*", pt: "Faz séries leves *até custarem.*", tr: "Hafif setleri *zorlaşana kadar* sürdür." }
-      sub: { en: "Light here means up to 60% of your max.", nl: "Licht is hier tot 60% van je max.", de: "Leicht heißt hier bis 60 % deines Max.", es: "Ligero aquí es hasta el 60 % de tu máx.", fr: "Léger veut dire ici jusqu'à 60 % du max.", pt: "Leve aqui é até 60 % do teu máx.", tr: "Hafif burada maksimumunun %60'ına kadar." }
+      vorm: "verhaal"
+      categorie: "training"
+      haak: { en: "Can light weights build muscle?", nl: "Kun je spier opbouwen met lichte gewichten?", de: "Können leichte Gewichte Muskeln aufbauen?", es: "¿Pueden las pesas ligeras construir músculo?", fr: "Des charges légères peuvent-elles construire du muscle ?", pt: "Pesos leves conseguem construir músculo?", tr: "Hafif ağırlıklar kas yapar mı?" }
+      regels:
+        - { en: "Yes, *if sets go to failure.*", nl: "Ja, *als je tot falen gaat.*", de: "Ja, *wenn du bis zum Versagen gehst.*", es: "Sí, *si llegas al fallo.*", fr: "Oui, *si tu vas à l'échec.*", pt: "Sim, *se fores até à falha.*", tr: "Evet, *setler tükenmeye kadar giderse.*" }
+        - { en: "In 21 studies, light loads grew *similar muscle.*", nl: "Lichte lasten gaven in 21 studies *vergelijkbare spiergroei.*", de: "In 21 Studien brachten leichte Lasten *ähnlichen Muskelzuwachs.*", es: "En 21 estudios, cargas ligeras dieron *músculo similar.*", fr: "Dans 21 études, les charges légères donnaient *autant de muscle.*", pt: "Em 21 estudos, cargas leves deram *músculo semelhante.*", tr: "21 çalışmada hafif yükler *benzer kas* kazandırdı." }
+        - { en: "Light meant *60% of max* or less.", nl: "Licht was *60% van je max* of minder.", de: "Leicht hieß *60 % vom Maximum* oder weniger.", es: "Ligero era *60 % del máximo* o menos.", fr: "Léger voulait dire *60 % du max* ou moins.", pt: "Leve era *60% do máximo* ou menos.", tr: "Hafif, *maksimumun %60* ve altı demekti." }
+      payoff: { en: "Don't stop a light set *while it's easy.*", nl: "Stop lichte sets niet *terwijl ze makkelijk zijn.*", de: "Stopp leichte Sätze nicht, *solange sie leicht sind.*", es: "No pares una serie ligera *mientras sea fácil.*", fr: "N'arrête pas une série légère *tant qu'elle est facile.*", pt: "Não pares uma série leve *enquanto for fácil.*", tr: "Hafif seti *kolayken* bırakma." }
       vakjes:
         bewijs:
           ref: 2
           bron: "A 2017 meta-analysis of 21 studies compared lighter loads (60% of your one-rep max or less) with heavier ones. With every set taken to failure, muscle growth was similar"
+      scene:
+        sjabloon: "vergelijken"
+        links:
+          label: { en: "60% or less", nl: "60% of minder", de: "60 % oder weniger", es: "60 % o menos", fr: "60 % ou moins", pt: "60% ou menos", tr: "%60 veya az" }
+          waarde: 100
+          regel: 2
+        rechts:
+          label: { en: "heavier", nl: "zwaarder", de: "schwerer", es: "más pesado", fr: "plus lourd", pt: "mais pesado", tr: "daha ağır" }
+          waarde: 100
+          boven: { en: "same growth", nl: "zelfde groei", de: "gleiches Wachstum", es: "mismo crecimiento", fr: "même croissance", pt: "mesmo crescimento", tr: "aynı büyüme" }
+          regel: 2
 
   - key: licht-maar-zwaar
     kind: fact

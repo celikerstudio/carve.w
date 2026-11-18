@@ -84,7 +84,7 @@ tips:
     film:
       reviewed: "86daa5212d428dc8"
       v: 2
-      nr: 34
+      nr: 13
       vorm: kort
       categorie: training
       haak: { en: "What did you lift *last time?*", nl: "Wat tilde je *vorige keer?*", de: "Was hast du *letztes Mal* gehoben?", es: "¿Qué levantaste *la última vez?*", fr: "Qu'as-tu soulevé *la dernière fois ?*", pt: "O que levantaste *da última vez?*", tr: "*Geçen sefer* ne kaldırdın?" }
@@ -129,7 +129,7 @@ tips:
     film:
       reviewed: "ea61272a6fa05363"
       v: 2
-      nr: 35
+      nr: 14
       vorm: kort
       categorie: training
       haak: { en: "How hard should your *last set* be?", nl: "Hoe zwaar moet je *laatste set* zijn?", de: "Wie hart sollte dein *letzter Satz* sein?", es: "¿Qué tan dura debe ser tu *última serie?*", fr: "À quel point ta *dernière série* doit-elle être dure ?", pt: "Quão dura deve ser a tua *última série?*", tr: "*Son setin* ne kadar zor olmalı?" }
@@ -173,7 +173,7 @@ tips:
     film:
       reviewed: "f2a0ac9fe75f9e59"
       v: 2
-      nr: 7
+      nr: 15
       vorm: kort
       categorie: training
       mythe: true

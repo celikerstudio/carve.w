@@ -30,7 +30,7 @@ tips:
     film:
       reviewed: "bcb3c5c972747b66"
       v: 2
-      nr: 40
+      nr: 33
       vorm: kort
       categorie: training
       haak: { en: "Which lift goes *first* in your workout?", nl: "Welke oefening staat *eerst* in je training?", de: "Welche Übung kommt in deinem Training *zuerst?*", es: "¿Qué ejercicio va *primero* en tu entrenamiento?", fr: "Quel exercice vient *en premier* dans ta séance ?", pt: "Que exercício vem *primeiro* no teu treino?", tr: "Antrenmanda hangi hareket *ilk* gelir?" }

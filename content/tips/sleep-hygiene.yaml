@@ -55,7 +55,7 @@ tips:
     film:
       reviewed: "a8e291096523d11b"
       v: 2
-      nr: 6
+      nr: 2
       vorm: kort
       categorie: cafeine
       haak: { en: "When is your *last coffee?*", nl: "Wanneer drink je je *laatste koffie?*", de: "Wann trinkst du deinen *letzten Kaffee?*", es: "¿Cuándo tomas tu *último café?*", fr: "Quand bois-tu ton *dernier café ?*", pt: "Quando bebes o teu *último café?*", tr: "*Son kahveni* ne zaman içiyorsun?" }
@@ -99,7 +99,7 @@ tips:
     film:
       reviewed: "8c0b9d90866b28b0"
       v: 2
-      nr: 32
+      nr: 105
       vorm: kort
       categorie: slaap
       mythe: true
@@ -144,7 +144,7 @@ tips:
     film:
       reviewed: "a2a25b12ecdf168a"
       v: 2
-      nr: 31
+      nr: 104
       vorm: kort
       categorie: slaap
       mythe: true

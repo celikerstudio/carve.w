@@ -581,6 +581,7 @@ tips:
       title: "Yatmadan 6 saat önce"
       body: "O zaman bile 400 mg kafein bir saatten fazla uykuya mal oldu. İnsanlar fark etmedi."
     film:
+      nr: 106
       v: 1
       scenes:
         - type: statement
@@ -666,6 +667,7 @@ tips:
       title: "8,5 saat"
       body: "Bir çalışmada yatakta geçen bu süre yaklaşık 7 saat 25 dakika gerçek uyku verdi. 8 saat ya da fazlasını planla."
     film:
+      nr: 107
       v: 1
       scenes:
         - type: statement

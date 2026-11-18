@@ -30,7 +30,7 @@ tips:
     film:
       reviewed: "85012259ded518d2"
       v: 2
-      nr: 44
+      nr: 40
       vorm: kort
       categorie: training
       haak: { en: "Do you have to *load* creatine first?", nl: "Moet je creatine eerst *laden?*", de: "Musst du Kreatin erst *aufladen?*", es: "¿Hay que *cargar* creatina primero?", fr: "Faut-il d'abord *charger* la créatine ?", pt: "É preciso *carregar* a creatina primeiro?", tr: "Kreatini önce *yüklemen* gerekir mi?" }
@@ -296,7 +296,7 @@ tips:
     film:
       reviewed: "09dabebac68d617d"
       v: 2
-      nr: 43
+      nr: 39
       vorm: kort
       categorie: training
       haak: { en: "Pricier creatine works *better.*", nl: "Duurdere creatine werkt *beter.*", de: "Teureres Kreatin wirkt *besser.*", es: "La creatina más cara funciona *mejor.*", fr: "La créatine plus chère marche *mieux.*", pt: "A creatina mais cara funciona *melhor.*", tr: "Pahalı kreatin *daha iyi* çalışır." }
@@ -339,7 +339,7 @@ tips:
     film:
       reviewed: "3b98341770ed8890"
       v: 2
-      nr: 45
+      nr: 41
       vorm: kort
       categorie: training
       haak: { en: "Creatine week one: the scale goes *up.*", nl: "Week één creatine: weegschaal *omhoog.*", de: "Kreatin, Woche eins: Waage *steigt.*", es: "Creatina, semana uno: la báscula *sube.*", fr: "Créatine, semaine un : la balance *monte.*", pt: "Creatina, semana um: a balança *sobe.*", tr: "Kreatin, ilk hafta: kilo *artar.*" }
@@ -382,7 +382,7 @@ tips:
     film:
       reviewed: "5a0d5b52e229ff05"
       v: 2
-      nr: 42
+      nr: 38
       vorm: kort
       categorie: training
       haak: { en: "Your blood test shows *high creatinine.*", nl: "Je bloedtest toont een *hoge creatinine.*", de: "Dein Bluttest zeigt *hohes Kreatinin.*", es: "Tu análisis muestra *creatinina alta.*", fr: "Ta prise de sang montre une *créatinine haute.*", pt: "A tua análise mostra *creatinina alta.*", tr: "Kan testin *yüksek kreatinin* gösteriyor." }

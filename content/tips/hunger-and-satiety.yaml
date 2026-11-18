@@ -108,7 +108,7 @@ tips:
     film:
       reviewed: "cf4321648f994bab"
       v: 2
-      nr: 47
+      nr: 61
       vorm: kort
       categorie: training
       haak: { en: "Fiber for hunger: pick the *sticky* kind.", nl: "Vezels tegen honger: kies de *stroperige.*", de: "Ballaststoffe gegen Hunger: nimm die *zähen.*", es: "Fibra contra el hambre: elige la *viscosa.*", fr: "Fibres contre la faim : prends les *visqueuses.*", pt: "Fibra contra a fome: escolhe a *viscosa.*", tr: "Açlığa karşı lif: *yapışkan* olanı seç." }
@@ -259,7 +259,7 @@ tips:
     film:
       reviewed: "56e3abb897076c23"
       v: 2
-      nr: 46
+      nr: 60
       vorm: kort
       categorie: training
       haak: { en: "Hungry on a cut? A *fuller plate* helps.", nl: "Honger tijdens het cutten? Een *voller bord* helpt.", de: "Hunger beim Cutten? Ein *voller Teller* hilft.", es: "¿Hambre en definición? Un *plato más lleno* ayuda.", fr: "Faim en sèche ? Une *assiette pleine* aide.", pt: "Fome no cut? Um *prato mais cheio* ajuda.", tr: "Kesimde açlık mı? *Dolu bir tabak* yardımcı olur." }

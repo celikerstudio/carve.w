@@ -29,7 +29,7 @@ tips:
     film:
       reviewed: "25daf7c7e21c36e6"
       v: 2
-      nr: 48
+      nr: 63
       vorm: kort
       categorie: training
       haak: { en: "How much water do you need *a day?*", nl: "Hoeveel water heb je *per dag* nodig?", de: "Wie viel Wasser brauchst du *pro Tag?*", es: "¿Cuánta agua necesitas *al día?*", fr: "De combien d'eau as-tu besoin *par jour ?*", pt: "De quanta água precisas *por dia?*", tr: "Günde *ne kadar su* gerekir?" }
@@ -73,7 +73,7 @@ tips:
     film:
       reviewed: "cbcbb69ed4e5c84e"
       v: 2
-      nr: 49
+      nr: 65
       vorm: kort
       categorie: training
       haak: { en: "How do you know you drink *enough?*", nl: "Hoe weet je of je *genoeg* drinkt?", de: "Woran erkennst du, ob du *genug* trinkst?", es: "¿Cómo sabes si bebes *lo bastante?*", fr: "Comment savoir si tu bois *assez ?*", pt: "Como sabes se bebes *o suficiente?*", tr: "Yeterince su içtiğini *nasıl anlarsın?*" }
@@ -168,7 +168,7 @@ tips:
     film:
       reviewed: "a862a393088f83ad"
       v: 2
-      nr: 50
+      nr: 66
       vorm: kort
       categorie: training
       haak: { en: "How much *sweat* do you lose in a session?", nl: "Hoeveel *zweet* verlies je in een training?", de: "Wie viel *Schweiß* verlierst du beim Training?", es: "¿Cuánto *sudor* pierdes entrenando?", fr: "Combien de *sueur* perds-tu à l'entraînement ?", pt: "Quanto *suor* perdes num treino?", tr: "Antrenmanda ne kadar *ter* kaybedersin?" }
@@ -290,7 +290,7 @@ tips:
     film:
       reviewed: "d574a132cbf94df4"
       v: 2
-      nr: 19
+      nr: 62
       vorm: kort
       categorie: cafeine
       mythe: true

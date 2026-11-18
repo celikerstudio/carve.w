@@ -29,7 +29,7 @@ tips:
     film:
       reviewed: "0a2e68d0f608f669"
       v: 2
-      nr: 30
+      nr: 35
       vorm: kort
       categorie: training
       mythe: true
@@ -126,7 +126,7 @@ tips:
     film:
       reviewed: "8cb9c29c74b9ba11"
       v: 2
-      nr: 12
+      nr: 34
       vorm: kort
       categorie: training
       mythe: true
@@ -223,7 +223,7 @@ tips:
     film:
       reviewed: "362b21bf11caed56"
       v: 2
-      nr: 41
+      nr: 37
       vorm: kort
       categorie: training
       haak: { en: "What helps a habit *stick?*", nl: "Wat helpt een gewoonte te *blijven?*", de: "Was hilft einer Gewohnheit, *zu bleiben?*", es: "¿Qué ayuda a que un hábito *se quede?*", fr: "Qu'est-ce qui fait *tenir* une habitude ?", pt: "O que ajuda um hábito a *ficar?*", tr: "Bir alışkanlığın *kalıcı* olmasına ne yardım eder?" }

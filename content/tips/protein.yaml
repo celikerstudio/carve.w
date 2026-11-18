@@ -28,6 +28,7 @@ tips:
       title: "1,6-2,2 g"
       body: "Kas yapmak için günde kilo başına protein. 80 kiloda 128-176 g."
     film:
+      nr: 94
       v: 1
       scenes:
         - type: statement
@@ -160,7 +161,7 @@ tips:
     film:
       reviewed: "05d11f2b3345df1e"
       v: 2
-      nr: 5
+      nr: 4
       vorm: kort
       categorie: eiwit
       mythe: true
@@ -334,6 +335,7 @@ tips:
       title: "3-4 saatte bir"
       body: "Proteinini yay. 80 kiloda dört öğünde 30-40 g, tek dev akşam yemeği değil."
     film:
+      nr: 95
       v: 1
       scenes:
         - type: statement

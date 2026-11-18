@@ -3,6 +3,9 @@ emoji: "📊"
 tips:
   - key: eiwit-eerst
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Protein first"
       body: "At 1.6 to 2.2 g per kg. Then choose your fats, and fill the calories that are left with carbs."
@@ -27,6 +30,8 @@ tips:
 
   - key: vet-bandbreedte
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "0.6 to 1.0 g"
       body: "Fat per kg is a common start. Where you land depends on what keeps you full and how much you like carbs."
@@ -51,6 +56,8 @@ tips:
 
   - key: koolhydraten-start
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "3 to 5 g"
       body: "Carbs per kg is a common start, depending on your goal. Carbs refill the glycogen that powers training."
@@ -75,6 +82,8 @@ tips:
 
   - key: eiwit-verdelen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "20 to 40 g"
       body: "Protein per meal, spread over 3 to 5 meals a day."
@@ -99,6 +108,8 @@ tips:
 
   - key: rond-de-training
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "20 to 60 g"
       body: "Carbs before and after training. Keep some fat out of your pre-lift meal so it digests easier."
@@ -123,6 +134,8 @@ tips:
 
   - key: alleen-calorieen
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Only calories"
       body: "Myth: only calories matter. They decide gain or loss. Macros decide how much is muscle and how much fat."
@@ -147,6 +160,8 @@ tips:
 
   - key: rustdagen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Rest days"
       body: "Slightly fewer carbs than on hard training days. Keep your protein the same every day."

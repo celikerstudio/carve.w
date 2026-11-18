@@ -7,7 +7,7 @@
  *
  * Stopt met code 1 bij een fout. `pnpm sync-wiki` draait dezelfde controle en weigert ook.
  */
-import { lintTipFile } from '../../lib/wiki/tips';
+import { lintTipFileFull } from '../../lib/wiki/tips';
 import { readArticleFiles, readTipFiles } from './files';
 
 function main() {
@@ -18,9 +18,11 @@ function main() {
   const files = readTipFiles().filter((f) => !only.length || only.includes(f.slug));
 
   let failed = 0;
+  let withoutScore = 0;
   const perCategory = new Map<string, number>();
   for (const { file, slug, error } of files) {
-    const errors = error ? [error] : lintTipFile(file, slug, slugs);
+    const { errors, warnings } = error ? { errors: [error], warnings: [] as string[] } : lintTipFileFull(file, slug, slugs);
+    withoutScore += warnings.length;
     if (errors.length) {
       failed++;
       console.log(`✗ ${slug}`);
@@ -40,6 +42,7 @@ function main() {
     if (without.length) console.log(`Zonder tips (${without.length}): ${without.join(', ')}`);
   }
   console.log(`\n${files.length} bestanden, ${total} tips (${myths} mythes, ${total - myths} feiten), ${failed} met fouten.`);
+  if (withoutScore) console.log(`Waarschuwing: ${withoutScore} tips zonder score (nog geen fout, zie SCORE_REQUIRED).`);
   console.log(`Dat is ${total} dagen voor er iets terugkomt.`);
   process.exit(failed ? 1 : 0);
 }

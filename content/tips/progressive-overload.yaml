@@ -3,6 +3,8 @@ emoji: "🧗"
 tips:
   - key: langere-termijn
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "A bit harder"
       body: "Lifting helps before you add anything. To keep improving, you likely need to make it harder over time."
@@ -27,6 +29,8 @@ tips:
 
   - key: niet-elke-sessie
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "Every session"
       body: "Myth: add weight every session. An extra rep, a cleaner rep or one more set at the same weight is progress too."
@@ -48,9 +52,30 @@ tips:
     tr:
       title: "Her antrenman"
       body: "Efsane: her antrenmanda ağırlık ekle. Bir tekrar fazlası, daha temiz tekrar ya da bir set fazlası da ilerlemedir."
+    film:
+      reviewed: "b6b34d8dd783a0e6"
+      v: 2
+      nr: 26
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Add weight *every session.*", nl: "Elke training moet er *gewicht bij.*", de: "Jede Einheit muss *mehr Gewicht* drauf.", es: "Cada sesión hay que subir *el peso.*", fr: "Chaque séance, il faut *plus de poids.*", pt: "A cada sessão tens de subir *o peso.*", tr: "Her antrenmanda *ağırlık artmalı.*" }
+      dacht: { en: "always add weight", nl: "altijd meer gewicht", de: "mehr Gewicht", es: "más peso", fr: "plus de poids", pt: "mais peso", tr: "daha çok ağırlık" }
+      klopt: { en: "adding reps works too", nl: "herhalingen werken ook", de: "mehr Wiederholungen wirkt auch", es: "más repeticiones también sirve", fr: "plus de reps marche aussi", pt: "mais repetições também serve", tr: "tekrar artırmak da işe yarar" }
+      zinnen:
+        aanloop: { en: "*43 people* progressed with reps or with weight.", nl: "*43 mensen* gingen vooruit met reps of gewicht.", de: "*43 Personen* steigerten Wiederholungen oder Gewicht.", es: "*43 personas* progresaron con repeticiones o con peso.", fr: "*43 personnes* ont progressé en reps ou en poids.", pt: "*43 pessoas* progrediram com repetições ou com peso.", tr: "*43 kişi* tekrar ya da ağırlıkla ilerledi." }
+        uitkomst: { en: "After 8 weeks, both worked *about equally.*", nl: "Na 8 weken werkten beide *ongeveer even goed.*", de: "Nach 8 Wochen wirkten beide *etwa gleich gut.*", es: "A las 8 semanas, ambos funcionaron *casi igual.*", fr: "Après 8 semaines, les deux ont *aussi bien marché.*", pt: "Após 8 semanas, ambos funcionaram *quase igual.*", tr: "8 haftada ikisi de *yaklaşık aynı* işe yaradı." }
+      payoff: { en: "Add *a rep* before you add weight.", nl: "Voeg eerst *een herhaling* toe, dan gewicht.", de: "Füg erst *eine Wiederholung* hinzu, dann Gewicht.", es: "Añade primero *una repetición,* luego peso.", fr: "Ajoute d'abord *une rep,* puis du poids.", pt: "Acrescenta primeiro *uma repetição,* depois peso.", tr: "Önce *bir tekrar* ekle, sonra ağırlık." }
+      sub: { en: "A cleaner rep or one more set counts too.", nl: "Een nettere herhaling of een set extra telt ook.", de: "Eine sauberere Wiederholung oder ein Satz mehr zählt auch.", es: "Una repetición más limpia o una serie más también cuenta.", fr: "Une rep plus propre ou une série de plus compte aussi.", pt: "Uma repetição mais limpa ou mais uma série também conta.", tr: "Daha temiz bir tekrar ya da bir set de sayılır." }
+      vakjes:
+        bewijs:
+          ref: 6
+          bron: "In an 8-week trial of 43 people with lower body training experience, adding reps at a fixed weight and adding weight at a fixed rep range both worked, with similar results"
 
   - key: reps-erbij
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "More reps"
       body: "Adding reps or adding weight gave similar results over 8 weeks, in 43 people with leg training experience."
@@ -75,6 +100,8 @@ tips:
 
   - key: wanneer-zwaarder
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "2 to 10%"
       body: "Add that much after beating your rep target by 1 or 2, two sessions in a row. An old ACSM rule of thumb."
@@ -99,6 +126,8 @@ tips:
 
   - key: kleine-stap
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Small steps"
       body: "A big jump makes form and reps hard. A small step every few weeks adds up over a year."
@@ -123,6 +152,8 @@ tips:
 
   - key: slechte-dag
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Bad session"
       body: "Myth: a bad session means lost strength. Sleep, food and stress vary. Look at the trend over 3 or 4 weeks."
@@ -147,6 +178,8 @@ tips:
 
   - key: vastlopen
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "A stall"
       body: "Myth: a stall means your plan is wrong. Stalls are normal. Check log, sleep and food, then a set more or a smaller step."
@@ -171,6 +204,8 @@ tips:
 
   - key: techniek
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Deeper reps"
       body: "A deeper, controlled rep is harder than a bouncy one at the same weight. That's progress too."
@@ -195,6 +230,8 @@ tips:
 
   - key: kleine-oefeningen
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Lateral raises"
       body: "A small percentage can be less than your lightest plate there. Add reps until you can make the jump."

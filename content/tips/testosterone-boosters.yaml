@@ -3,6 +3,8 @@ emoji: "🧴"
 tips:
   - key: meeste-boosters-werken-niet
     kind: myth
+    score: 3
+    voor: man
     en:
       title: "52 studies"
       body: "Myth: a booster raises your testosterone. Most failed to raise it compared with placebo, in a review."
@@ -27,6 +29,8 @@ tips:
 
   - key: tribulus
     kind: myth
+    score: 2
+    voor: man
     en:
       title: "Tribulus"
       body: "Myth: tribulus makes you stronger. Human studies found no effect on strength or body composition."
@@ -51,6 +55,8 @@ tips:
 
   - key: d-asparaginezuur
     kind: myth
+    score: 2
+    voor: man
     en:
       title: "6 g"
       body: "Myth: D-aspartic acid boosts testosterone. In men who lift, 6 g a day for 14 days even lowered it."
@@ -75,6 +81,8 @@ tips:
 
   - key: nooit-getest
     kind: fact
+    score: 2
+    voor: man
     en:
       title: "67 of 109"
       body: "Ingredients in 50 booster products had no testosterone studies at all."
@@ -99,6 +107,8 @@ tips:
 
   - key: prohormonen-doping
     kind: fact
+    score: 2
+    voor: man
     en:
       title: "Drug test"
       body: "Prohormones lead to a positive test for anabolic steroids. They also seem to have no training value."
@@ -123,6 +133,8 @@ tips:
 
   - key: prohormonen-hdl
     kind: fact
+    score: 1
+    voor: man
     en:
       title: "HDL"
       body: "Some prohormones may raise estrogen and lower your HDL cholesterol. Most show no effect on testosterone."
@@ -147,6 +159,8 @@ tips:
 
   - key: laat-je-bloed-testen
     kind: fact
+    score: 3
+    voor: man
     en:
       title: "Blood test"
       body: "Think your testosterone is low? See your doctor. A blood test can tell you, a supplement can't."
@@ -171,6 +185,8 @@ tips:
 
   - key: zink-in-boosters
     kind: fact
+    score: 3
+    voor: man
     en:
       title: "272%"
       body: "Of the daily zinc allowance was the median in 50 boosters. 13 went over an upper intake limit."
@@ -195,6 +211,8 @@ tips:
 
   - key: fenegriek
     kind: fact
+    score: 1
+    voor: man
     en:
       title: "Fenugreek"
       body: "Two small studies in lifting men found better results. The ISSN says it's too early to tell."

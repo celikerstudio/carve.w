@@ -13,7 +13,11 @@
     "wiki:check": "tsx scripts/wiki/check.ts",
     "wiki:bron": "tsx scripts/wiki/fetch-source.ts",
     "wiki:dekking": "tsx scripts/wiki/coverage.ts",
-    "wiki:tips": "tsx scripts/wiki/tips.ts"
+    "wiki:tips": "tsx scripts/wiki/tips.ts",
+    "wiki:tip-scores": "tsx scripts/wiki/tip-scores.ts",
+    "wiki:films": "tsx scripts/wiki/film-check.ts",
+    "wiki:film-reviews": "tsx scripts/wiki/film-reviews.ts",
+    "wiki:film-corpus": "tsx scripts/wiki/film-corpus.ts"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.50",

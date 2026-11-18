@@ -3,6 +3,8 @@ emoji: "🔋"
 tips:
   - key: dosis-en-duur
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "4 to 6 g"
       body: "Beta-alanine a day for at least 2 to 4 weeks, in doses of 2 g or less. It builds up in muscle over weeks."
@@ -27,6 +29,8 @@ tips:
 
   - key: voor-de-training
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Before training"
       body: "Myth: take it right before training. It works by building carnosine over weeks. Single big doses didn't help."
@@ -51,6 +55,8 @@ tips:
 
   - key: een-tot-vier-minuten
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "1 to 4 minutes"
       body: "Hard efforts of that length, where the burn makes you stop. That's where beta-alanine helps."
@@ -75,6 +81,8 @@ tips:
 
   - key: korte-sprints
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Under 60 seconds"
       body: "Myth: beta-alanine helps short sprints. A meta-analysis found no benefit in efforts that short."
@@ -99,6 +107,8 @@ tips:
 
   - key: tintelen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "60 to 90 minutes"
       body: "The prickling in your face, neck and hands usually fades within that time. It isn't harmful."
@@ -123,6 +133,8 @@ tips:
 
   - key: minder-tintelen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "1.6 g"
       body: "Smaller doses like this, or a sustained-release product, reduce the tingle. Less, not always none."
@@ -147,6 +159,8 @@ tips:
 
   - key: wedstrijd-of-test
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Fixed distance"
       body: "It helped most in tests to exhaustion. For a race over a set distance, the effect is less certain."
@@ -171,6 +185,8 @@ tips:
 
   - key: kracht
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "Stronger"
       body: "Myth: beta-alanine makes you stronger. It may help training volume, but whether that adds strength isn't known yet."
@@ -195,6 +211,8 @@ tips:
 
   - key: stoppen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "6 to 15 weeks"
       body: "That's how long muscle carnosine took to return to normal after stopping, in one study."
@@ -219,6 +237,8 @@ tips:
 
   - key: langer-dan-een-jaar
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "1 year"
       body: "Beta-alanine seems safe at normal doses, but there's no safety data on use beyond a year."

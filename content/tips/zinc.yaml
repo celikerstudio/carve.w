@@ -3,6 +3,8 @@ emoji: "🦪"
 tips:
   - key: hoeveel-per-dag
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "9.4 to 16.3 mg"
       body: "Zinc a day for men, 7.5 to 12.7 mg for women, says EFSA. Phytate in your diet decides where you land."
@@ -27,6 +29,8 @@ tips:
 
   - key: fytaat
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "50%"
       body: "More zinc may be needed by vegetarians. Phytate in plant foods binds zinc and blocks its absorption."
@@ -51,6 +55,8 @@ tips:
 
   - key: grens-telt-eten-mee
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "25 mg"
       body: "Myth: the 25 mg limit is for supplements only. It's for all your zinc, food and supplements together."
@@ -75,6 +81,8 @@ tips:
 
   - key: capsule-van-30-mg
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "30 mg"
       body: "In a common zinc capsule. That's over the 25 mg daily limit on its own, before you count your food."
@@ -99,6 +107,8 @@ tips:
 
   - key: zink-uit-eten
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "13 mg"
       body: "Of zinc a day already comes from food for men in Europe. Women get about 9 mg."
@@ -123,6 +133,8 @@ tips:
 
   - key: koper
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Copper"
       body: "Too much zinc for a long time goes with signs of copper deficiency."
@@ -147,6 +159,8 @@ tips:
 
   - key: grote-dosis-in-een-keer
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Big dose"
       body: "A large single dose of zinc brings nausea, vomiting, stomach pain and diarrhoea."
@@ -171,6 +185,8 @@ tips:
 
   - key: testosteron
     kind: myth
+    score: 1
+    voor: man
     en:
       title: "Testosterone"
       body: "Myth: zinc raises testosterone. A review of 52 studies didn't rate it so, and 2 of 3 ZMA studies saw no change."
@@ -195,6 +211,8 @@ tips:
 
   - key: zma-en-tekort
     kind: fact
+    score: 1
+    voor: man
     en:
       title: "ZMA"
       body: "The one ZMA study with a testosterone rise also found zinc and magnesium depletion. A deficiency may explain it."
@@ -219,6 +237,8 @@ tips:
 
   - key: calcium-en-ijzer
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Calcium and iron"
       body: "Large doses of calcium and lots of iron in your diet can lower how much zinc you absorb."

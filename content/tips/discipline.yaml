@@ -3,6 +3,8 @@ emoji: "🧱"
 tips:
   - key: motivatie-of-discipline
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Motivation"
       body: "Comes and goes. Discipline is the habits and commitments that keep you going when it dips."
@@ -27,6 +29,8 @@ tips:
 
   - key: zin-niet-nodig
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Feeling like it"
       body: "Myth: you need to feel motivated. Routines that keep you going matter more than being in the mood."
@@ -51,6 +55,8 @@ tips:
 
   - key: als-dan
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "If-then"
       body: "If it's Tuesday 7 pm, I go to the gym. Linking a trigger to an action makes training more automatic."
@@ -75,6 +81,9 @@ tips:
 
   - key: vijf-minuten
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "5 minutes"
       body: "Can't get going? Start with a 5-minute warm-up. A small first step gets you past the inertia."
@@ -99,6 +108,8 @@ tips:
 
   - key: minimale-training
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "2 lifts, 2 sets"
       body: "That's a minimum session for low days. You keep the habit going and still get data."
@@ -123,6 +134,8 @@ tips:
 
   - key: drukke-dag
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Busy day"
       body: "Myth: a busy day means no workout. A short backup session keeps you on track."
@@ -147,6 +160,8 @@ tips:
 
   - key: minder-keuzes
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Fewer choices"
       body: "A fixed gym time, default meals and a standard shopping list spare your willpower, even when stressed."

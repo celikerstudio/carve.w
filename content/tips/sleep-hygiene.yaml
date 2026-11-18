@@ -3,6 +3,8 @@ emoji: "🛏️"
 tips:
   - key: weinig-getoetst
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Sleep tips"
       body: "They're linked to how people sleep. What each tip does on its own has mostly not been tested."
@@ -27,6 +29,8 @@ tips:
 
   - key: laatste-koffie
     kind: fact
+    score: 5
+    voor: iedereen
     en:
       title: "8.8 hours"
       body: "Between your last coffee and bed, a model estimates. Going to bed at 23:00? Then stop before about 14:00."
@@ -48,9 +52,29 @@ tips:
     tr:
       title: "8,8 saat"
       body: "Bir modele göre son kahve ile yatış arasında bu kadar olmalı. 23:00'te mi yatıyorsun? O zaman 14:00 civarı bırak."
+    film:
+      reviewed: "a8e291096523d11b"
+      v: 2
+      nr: 6
+      vorm: kort
+      categorie: cafeine
+      haak: { en: "When is your *last coffee?*", nl: "Wanneer drink je je *laatste koffie?*", de: "Wann trinkst du deinen *letzten Kaffee?*", es: "¿Cuándo tomas tu *último café?*", fr: "Quand bois-tu ton *dernier café ?*", pt: "Quando bebes o teu *último café?*", tr: "*Son kahveni* ne zaman içiyorsun?" }
+      dacht: { en: "stop in the evening", nl: "'s avonds stoppen", de: "abends aufhören", es: "parar por la noche", fr: "arrêter le soir", pt: "parar à noite", tr: "akşam bırakmak" }
+      klopt: { en: "stop around 14:00", nl: "rond 14:00 stoppen", de: "bis etwa 14:00", es: "parar hacia las 14:00", fr: "arrêter vers 14 h", pt: "parar por volta das 14:00", tr: "14:00 civarı bırakmak" }
+      zinnen:
+        aanloop: { en: "A model worked this out from *24 studies.*", nl: "Uit *24 studies* rekende een model dit uit.", de: "Ein Modell errechnete es aus *24 Studien.*", es: "Un modelo lo calculó con *24 estudios.*", fr: "Un modèle l'a calculé sur *24 études.*", pt: "Um modelo calculou-o a partir de *24 estudos.*", tr: "Bir model bunu *24 çalışmadan* hesapladı." }
+        uitkomst: { en: "At least *8.8 hours* between coffee and bed.", nl: "Minstens *8,8 uur* tussen laatste koffie en bed.", de: "Mindestens *8,8 Stunden* zwischen letztem Kaffee und Bett.", es: "Al menos *8,8 horas* entre café y cama.", fr: "Au moins *8,8 heures* entre café et coucher.", pt: "Pelo menos *8,8 horas* entre café e cama.", tr: "Kahve ile yatış arasında *en az 8,8 saat.*" }
+      payoff: { en: "In bed at 23:00? Stop *before 14:00.*", nl: "Slaap je om 23:00? Stop *vóór 14:00.*", de: "Um 23:00 im Bett? Hör *vor 14:00* auf.", es: "Cama a las 23:00: para *antes de las 14:00.*", fr: "Couché à 23 h ? Arrête *avant 14 h.*", pt: "Deitas-te às 23:00? Para *antes das 14:00.*", tr: "23:00'te mi yatıyorsun? *14:00'ten önce* bırak." }
+      sub: { en: "A pre-workout needs at least 13.2 hours.", nl: "Een pre-workout heeft minstens 13,2 uur nodig.", de: "Ein Pre-Workout braucht mindestens 13,2 Stunden.", es: "Un pre-entreno necesita al menos 13,2 horas.", fr: "Un pré-workout demande au moins 13,2 heures.", pt: "Um pré-treino precisa de pelo menos 13,2 horas.", tr: "Pre-workout için en az 13,2 saat gerekir." }
+      vakjes:
+        bewijs:
+          ref: 3
+          bron: "A review of 24 studies found that caffeine cut total sleep by 45 minutes on average … at least 8.8 hours for a cup of coffee (107 mg) and at least 13.2 hours for a standard serving of pre-workout (217.5 mg) … For a bedtime of 23:00, that means coffee before about 14:00"
 
   - key: slaapmutsje
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "Nightcap"
       body: "Myth: a nightcap helps you sleep. From about two drinks, alcohol already delays and shortens REM sleep."
@@ -72,9 +96,30 @@ tips:
     tr:
       title: "Yatmadan bir kadeh"
       body: "Efsane: yatmadan içmek uyutur. Yaklaşık iki kadehten itibaren alkol REM uykusunu geciktirip kısaltır."
+    film:
+      reviewed: "8c0b9d90866b28b0"
+      v: 2
+      nr: 32
+      vorm: kort
+      categorie: slaap
+      mythe: true
+      haak: { en: "A nightcap *helps you sleep.*", nl: "Een slaapmutsje *helpt je slapen.*", de: "Ein Schlummertrunk *hilft beim Schlafen.*", es: "Una copa antes de dormir *ayuda a dormir.*", fr: "Un dernier verre *aide à dormir.*", pt: "Um copo antes de deitar *ajuda a dormir.*", tr: "Yatmadan önce bir kadeh *uyutur.*" }
+      dacht: { en: "sleep better", nl: "beter slapen", de: "besser schlafen", es: "dormir mejor", fr: "mieux dormir", pt: "dormir melhor", tr: "daha iyi uyumak" }
+      klopt: { en: "less REM sleep", nl: "minder REM-slaap", de: "weniger REM-Schlaf", es: "menos sueño REM", fr: "moins de sommeil REM", pt: "menos sono REM", tr: "daha az REM uykusu" }
+      zinnen:
+        aanloop: { en: "*27 studies* looked at alcohol and sleep.", nl: "*27 studies* keken naar alcohol en slaap.", de: "*27 Studien* untersuchten Alkohol und Schlaf.", es: "*27 estudios* miraron alcohol y sueño.", fr: "*27 études* ont regardé l'alcool et le sommeil.", pt: "*27 estudos* analisaram álcool e sono.", tr: "*27 çalışma* alkol ve uykuya baktı." }
+        uitkomst: { en: "From about two drinks, alcohol *disturbs REM sleep.*", nl: "Vanaf zo'n twee glazen *verstoort* alcohol REM-slaap.", de: "Ab etwa zwei Gläsern *stört* Alkohol den REM-Schlaf.", es: "Desde unas dos copas *altera* el sueño REM.", fr: "Dès deux verres, l'alcool *perturbe le sommeil REM.*", pt: "Com uns dois copos, o álcool *perturba o REM.*", tr: "Yaklaşık iki kadehten sonra alkol *REM uykusunu bozar.*" }
+      payoff: { en: "Skip the *nightcap.*", nl: "Laat het *slaapmutsje* staan.", de: "Lass den *Schlummertrunk* weg.", es: "Salta la *copa* antes de dormir.", fr: "Laisse tomber le *dernier verre.*", pt: "Dispensa o *copo* antes de deitar.", tr: "Yatmadan önceki *kadehi* atla." }
+      sub: { en: "More drinks disturb REM sleep more.", nl: "Meer glazen verstoren je REM-slaap meer.", de: "Mehr Gläser stören den REM-Schlaf stärker.", es: "Más copas alteran más el sueño REM.", fr: "Plus de verres perturbent davantage le REM.", pt: "Mais copos perturbam mais o sono REM.", tr: "Kadeh sayısı arttıkça REM uykusu daha çok bozulur." }
+      vakjes:
+        bewijs:
+          ref: 6
+          bron: "A review of 27 studies in healthy adults found that alcohol delayed and shortened REM sleep, already from a low dose of about two standard drinks, and more so with more drinks"
 
   - key: avondtraining
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "Evening training"
       body: "Myth: it ruins your sleep. In 23 studies it didn't. Hard sessions ending within an hour of bed might."
@@ -96,9 +141,30 @@ tips:
     tr:
       title: "Akşam antrenmanı"
       body: "Efsane: uykunu mahveder. 23 çalışmada etmedi. Yatmaya bir saatten az kala biten sert antrenman edebilir."
+    film:
+      reviewed: "a2a25b12ecdf168a"
+      v: 2
+      nr: 31
+      vorm: kort
+      categorie: slaap
+      mythe: true
+      haak: { en: "Evening training *ruins your sleep.*", nl: "Avondtraining *verpest je slaap.*", de: "Abendtraining *ruiniert deinen Schlaf.*", es: "Entrenar de noche *arruina tu sueño.*", fr: "S'entraîner le soir *ruine ton sommeil.*", pt: "Treinar à noite *estraga o teu sono.*", tr: "Akşam antrenmanı *uykunu bozar.*" }
+      dacht: { en: "worse sleep", nl: "slechter slapen", de: "schlechter schlafen", es: "dormir peor", fr: "dormir moins bien", pt: "dormir pior", tr: "uykunun bozulması" }
+      klopt: { en: "no worse sleep", nl: "niet slechter slapen", de: "nicht schlechter schlafen", es: "no dormir peor", fr: "pas moins bien dormir", pt: "não dormir pior", tr: "uykunun bozulmaması" }
+      zinnen:
+        aanloop: { en: "*23 studies* looked at one evening session.", nl: "*23 studies* keken naar één avondsessie.", de: "*23 Studien* untersuchten eine Abendeinheit.", es: "*23 estudios* miraron una sesión nocturna.", fr: "*23 études* ont regardé une séance du soir.", pt: "*23 estudos* analisaram uma sessão à noite.", tr: "*23 çalışma* tek bir akşam seansına baktı." }
+        uitkomst: { en: "Their sleep got *no worse.*", nl: "Hun slaap werd *niet slechter.*", de: "Ihr Schlaf wurde *nicht schlechter.*", es: "Su sueño *no empeoró.*", fr: "Leur sommeil *n'a pas empiré.*", pt: "O sono deles *não piorou.*", tr: "Uykuları *kötüleşmedi.*" }
+      payoff: { en: "Train *in the evening* if that suits you.", nl: "Train *'s avonds* als het uitkomt.", de: "Trainier *abends,* wenn es passt.", es: "Entrena *de noche* si te viene bien.", fr: "Entraîne-toi *le soir* si ça t'arrange.", pt: "Treina *à noite* se te der jeito.", tr: "Uygunsa *akşam* antrenman yap." }
+      sub: { en: "Hard sets right before bed might cost sleep.", nl: "Zware sets vlak voor bedtijd kosten misschien slaap.", de: "Harte Sätze direkt vor dem Schlafen kosten vielleicht Schlaf.", es: "Series duras justo antes de dormir quizá cuestan sueño.", fr: "Des séries dures juste avant de dormir coûtent peut-être du sommeil.", pt: "Séries duras mesmo antes de dormir podem custar sono.", tr: "Yatmadan hemen önce sert setler uykundan götürebilir." }
+      vakjes:
+        bewijs:
+          ref: 7
+          bron: "A 2019 review of 23 studies found that, in the pooled results, a single evening session did not worsen sleep … The exception was vigorous exercise that ended one hour or less before bed, which might make falling asleep slower and sleep shorter"
 
   - key: zwaar-trainen-laat
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "2 to 4 hours"
       body: "Before bed, a hard session didn't disrupt sleep in healthy adults. Leave at least an hour."
@@ -123,6 +189,8 @@ tips:
 
   - key: schermen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "10 minutes"
       body: "Longer to fall asleep after 4 hours on an e-reader instead of a book, with less melatonin. One small study."
@@ -147,6 +215,8 @@ tips:
 
   - key: niet-te-warm
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Too warm"
       body: "A hot bedroom makes you wake more and cuts deep and REM sleep. Cold didn't, if you had enough bedding."
@@ -171,6 +241,8 @@ tips:
 
   - key: geen-ideale-graad
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "18 to 20 °C"
       body: "Myth: 18 to 20 °C is the ideal bedroom. The review on sleep gives no ideal number. Just don't let it get too warm."
@@ -195,6 +267,8 @@ tips:
 
   - key: vaste-bedtijd
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "20 to 48%"
       body: "Lower risk of dying in more regular sleepers, among 60,977 people. A link from observation, not proof."
@@ -219,6 +293,8 @@ tips:
 
   - key: geen-oplossing-insomnia
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Insomnia"
       body: "Myth: sleep tips fix insomnia. They helped less than CBT-I, a therapy for it. Awake for weeks? See a doctor."

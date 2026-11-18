@@ -3,6 +3,8 @@ emoji: "🤝"
 tips:
   - key: terugleggen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Re-rack"
       body: "Put plates and dumbbells back when you're done. Leaving them out is one of the most common gym mistakes."
@@ -27,6 +29,8 @@ tips:
 
   - key: afnemen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Wipe it down"
       body: "Wipe the bench after your set and train on a towel. Nobody wants to lie in someone else's sweat."
@@ -51,6 +55,8 @@ tips:
 
   - key: delen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Busy gym"
       body: "Don't hog a station. Ask to work in, share on busy days, and move on once you're done."
@@ -75,6 +81,8 @@ tips:
 
   - key: niet-filmen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Filming"
       body: "Don't film other people without their consent. It's one of the more common gym mistakes."
@@ -99,6 +107,8 @@ tips:
 
   - key: spotten
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Offering a spot"
       body: "Only if someone asks and you know how. Otherwise, give them room."
@@ -123,6 +133,8 @@ tips:
 
   - key: ruimte-geven
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Give room"
       body: "Don't crowd someone mid-set or block mirrors and walkways. Clear space prevents accidents."

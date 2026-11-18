@@ -3,6 +3,8 @@ emoji: "💧"
 tips:
   - key: liters-per-dag
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "2 to 2.5 litres"
       body: "A day for most women and men, water from food included. More when it's hot or you train hard."
@@ -24,9 +26,29 @@ tips:
     tr:
       title: "2-2,5 litre"
       body: "Çoğu kadın ve erkek için günlük, yiyeceklerdeki su dahil. Sıcakta ya da sert antrenmanda daha fazla."
+    film:
+      reviewed: "25daf7c7e21c36e6"
+      v: 2
+      nr: 48
+      vorm: kort
+      categorie: training
+      haak: { en: "How much water do you need *a day?*", nl: "Hoeveel water heb je *per dag* nodig?", de: "Wie viel Wasser brauchst du *pro Tag?*", es: "¿Cuánta agua necesitas *al día?*", fr: "De combien d'eau as-tu besoin *par jour ?*", pt: "De quanta água precisas *por dia?*", tr: "Günde *ne kadar su* gerekir?" }
+      dacht: { en: "only drinks count", nl: "alleen drinken telt", de: "nur Getränke zählen", es: "solo cuentan las bebidas", fr: "seules les boissons comptent", pt: "só contam as bebidas", tr: "yalnızca içecekler sayılır" }
+      klopt: { en: "food counts too", nl: "eten telt ook mee", de: "Essen zählt auch", es: "la comida también cuenta", fr: "la nourriture compte aussi", pt: "a comida também conta", tr: "yemek de sayılır" }
+      zinnen:
+        aanloop: { en: "The EFSA counts the *water in food.*", nl: "De EFSA telt het *water in eten* mee.", de: "Die EFSA zählt das *Wasser im Essen* mit.", es: "La EFSA cuenta el *agua de la comida.*", fr: "L'EFSA compte l'*eau des aliments.*", pt: "A EFSA conta a *água da comida.*", tr: "EFSA *yemekteki suyu* da sayar." }
+        uitkomst: { en: "Food and drink together: *2 to 2.5 litres.*", nl: "Eten en drinken samen: *2 tot 2,5 liter.*", de: "Essen und Trinken zusammen: *2 bis 2,5 Liter.*", es: "Comida y bebida juntas: *2 a 2,5 litros.*", fr: "Nourriture et boissons ensemble : *2 à 2,5 litres.*", pt: "Comida e bebida juntas: *2 a 2,5 litros.*", tr: "Yemek ve içecek birlikte: *2-2,5 litre.*" }
+      payoff: { en: "Drink extra in *heat or hard training.*", nl: "Drink extra bij *hitte of zware training.*", de: "Trink mehr bei *Hitze oder hartem Training.*", es: "Bebe más con *calor o entrenamiento duro.*", fr: "Bois plus par *forte chaleur ou effort.*", pt: "Bebe mais com *calor ou treino intenso.*", tr: "Sıcakta ya da *ağır antrenmanda* daha çok iç." }
+      sub: { en: "Women 2.0 litres, men 2.5 litres.", nl: "Vrouwen 2,0 liter, mannen 2,5 liter.", de: "Frauen 2,0 Liter, Männer 2,5 Liter.", es: "Mujeres 2,0 litros, hombres 2,5 litros.", fr: "Femmes 2,0 litres, hommes 2,5 litres.", pt: "Mulheres 2,0 litros, homens 2,5 litros.", tr: "Kadınlar 2,0 litre, erkekler 2,5 litre." }
+      vakjes:
+        bewijs:
+          ref: 3
+          bron: "sets an adequate intake of about 2.0 litres of water a day for women and 2.5 litres for men, counting water from food as well as drinks … Hot weather and hard training push your needs up"
 
   - key: plaskleur
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Pale yellow"
       body: "Pee that colour most of the day is fine. Dark? Drink more. A rough check, not a precise measurement."
@@ -48,9 +70,28 @@ tips:
     tr:
       title: "Açık sarı"
       body: "Gün boyu idrarın bu renkteyse iyi. Koyu mu? Daha çok iç. Kabaca bir kontrol, kesin ölçüm değil."
+    film:
+      reviewed: "cbcbb69ed4e5c84e"
+      v: 2
+      nr: 49
+      vorm: kort
+      categorie: training
+      haak: { en: "How do you know you drink *enough?*", nl: "Hoe weet je of je *genoeg* drinkt?", de: "Woran erkennst du, ob du *genug* trinkst?", es: "¿Cómo sabes si bebes *lo bastante?*", fr: "Comment savoir si tu bois *assez ?*", pt: "Como sabes se bebes *o suficiente?*", tr: "Yeterince su içtiğini *nasıl anlarsın?*" }
+      dacht: { en: "clear is the goal", nl: "kleurloos is het doel", de: "klar ist das Ziel", es: "incolora es el objetivo", fr: "incolore, c'est l'objectif", pt: "incolor é o objetivo", tr: "renksiz olması hedef" }
+      klopt: { en: "pale yellow is fine", nl: "lichtgeel is prima", de: "hellgelb ist okay", es: "amarillo claro está bien", fr: "jaune pâle suffit", pt: "amarelo claro chega", tr: "açık sarı yeterli" }
+      zinnen:
+        uitkomst: { en: "Urine color tracks how *concentrated* it is.", nl: "Plaskleur volgt hoe *geconcentreerd* je plas is.", de: "Urinfarbe folgt der *Konzentration* des Urins.", es: "El color de la orina refleja su *concentración.*", fr: "La couleur de l'urine suit sa *concentration.*", pt: "A cor da urina acompanha a sua *concentração.*", tr: "İdrar rengi *yoğunluğu* takip eder." }
+      payoff: { en: "Dark urine? Then drink *more.*", nl: "Is je plas donker, drink dan *meer.*", de: "Dunkler Urin? Dann trink *mehr.*", es: "¿Orina oscura? Entonces bebe *más.*", fr: "Urine foncée ? Alors bois *plus.*", pt: "Urina escura? Então bebe *mais.*", tr: "İdrar koyuysa *daha çok* iç." }
+      sub: { en: "A rough check, not a measurement.", nl: "Een grove check, geen meting.", de: "Ein grober Check, keine Messung.", es: "Un control aproximado, no una medición.", fr: "Un contrôle approximatif, pas une mesure.", pt: "Uma verificação grosseira, não uma medição.", tr: "Kaba bir kontrol, ölçüm değil." }
+      vakjes:
+        bewijs:
+          ref: 9
+          bron: "urine colour tracked how concentrated the urine was closely enough to use as a field check, though not as a precise measurement … Pale yellow most of the day is fine; if it is dark, drink more"
 
   - key: twee-procent
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "2%"
       body: "Of your bodyweight is the most to sweat off while training. At 80 kg that's 1.6 kg."
@@ -75,6 +116,8 @@ tips:
 
   - key: kracht-omlaag
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "5.5%"
       body: "Less strength from dehydration, across 28 studies. Muscle endurance dropped 8.3%."
@@ -99,6 +142,8 @@ tips:
 
   - key: zweet-wegen
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "1 kilo"
       body: "Lost in training is about a litre of sweat. Weigh before and after, and add what you drank."
@@ -120,9 +165,29 @@ tips:
     tr:
       title: "1 kilo"
       body: "Antrenmanda kaybedilen yaklaşık bir litre terdir. Önce ve sonra tartıl, içtiğini de ekle."
+    film:
+      reviewed: "a862a393088f83ad"
+      v: 2
+      nr: 50
+      vorm: kort
+      categorie: training
+      haak: { en: "How much *sweat* do you lose in a session?", nl: "Hoeveel *zweet* verlies je in een training?", de: "Wie viel *Schweiß* verlierst du beim Training?", es: "¿Cuánto *sudor* pierdes entrenando?", fr: "Combien de *sueur* perds-tu à l'entraînement ?", pt: "Quanto *suor* perdes num treino?", tr: "Antrenmanda ne kadar *ter* kaybedersin?" }
+      dacht: { en: "everyone drinks the same amount", nl: "voor iedereen even veel drinken", de: "alle trinken gleich viel", es: "todos beben lo mismo", fr: "tout le monde boit pareil", pt: "todos bebem o mesmo", tr: "herkes aynı kadar içer" }
+      klopt: { en: "drink to your own loss", nl: "drinken naar eigen zweetverlies", de: "nach eigenem Schweißverlust trinken", es: "beber según tu sudor", fr: "boire selon ta propre sueur", pt: "beber conforme o teu suor", tr: "kendi terine göre iç" }
+      zinnen:
+        aanloop: { en: "Sweat loss varies *a lot* between people.", nl: "Zweetverlies verschilt *sterk* per persoon.", de: "Der Schweißverlust unterscheidet sich *stark.*", es: "La pérdida de sudor varía *mucho* entre personas.", fr: "La sueur varie *beaucoup* selon les personnes.", pt: "A perda de suor varia *muito* entre pessoas.", tr: "Ter kaybı kişiden kişiye *çok* değişir." }
+        uitkomst: { en: "Each kilo lost means *a litre* of sweat.", nl: "Elke kilo minder is ongeveer *een liter zweet.*", de: "Jedes verlorene Kilo ist etwa *ein Liter Schweiß.*", es: "Cada kilo perdido es casi *un litro de sudor.*", fr: "Chaque kilo perdu vaut environ *un litre de sueur.*", pt: "Cada quilo perdido: cerca de *um litro de suor.*", tr: "Her kayıp kilo yaklaşık *bir litre ter* demektir." }
+      payoff: { en: "Weigh yourself *before and after* training.", nl: "Weeg je *voor en na* de training.", de: "Wiege dich *vor und nach* dem Training.", es: "Pésate *antes y después* de entrenar.", fr: "Pèse-toi *avant et après* l'entraînement.", pt: "Pesa-te *antes e depois* do treino.", tr: "Antrenmandan *önce ve sonra* tartıl." }
+      sub: { en: "Add what you drank, subtract any urine.", nl: "Tel op wat je dronk, trek plassen af.", de: "Zähl Getrunkenes dazu, zieh Urin ab.", es: "Suma lo que bebiste y resta la orina.", fr: "Ajoute ce que tu bois, retire l'urine.", pt: "Soma o que bebeste e subtrai a urina.", tr: "İçtiğini ekle, idrarı çıkar." }
+      vakjes:
+        bewijs:
+          ref: 1
+          bron: "Sweat rates differ a lot from person to person, and the ACSM advises this simple test to estimate yours … Every kilo you lose in a session is about a litre of sweat; add what you drank during it and subtract any urine you passed"
 
   - key: gelijk-terugdrinken
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Drink it back"
       body: "Myth: drink back exactly what you sweated. Men needed more to recover. With little salt, much came out as urine."
@@ -147,6 +212,8 @@ tips:
 
   - key: zout-erbij
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Add salt"
       body: "After a sweaty session, drink a bit more than you lost, with some salt. A salted meal does the job."
@@ -171,6 +238,8 @@ tips:
 
   - key: melk-blijft
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Milk"
       body: "Stayed in better than water over four hours at rest. Coffee, tea, beer and sports drinks were like water."
@@ -195,6 +264,8 @@ tips:
 
   - key: koffie-droogt-uit
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "4 cups"
       body: "Myth: coffee dehydrates you. Four cups a day kept regular drinkers as hydrated as water. It counts."
@@ -216,9 +287,30 @@ tips:
     tr:
       title: "4 fincan"
       body: "Efsane: kahve susuz bırakır. Günde dört fincan, düzenli içenleri su kadar iyi tuttu. Sayılır."
+    film:
+      reviewed: "d574a132cbf94df4"
+      v: 2
+      nr: 19
+      vorm: kort
+      categorie: cafeine
+      mythe: true
+      haak: { en: "Coffee *dries you out.*", nl: "Koffie *droogt je uit.*", de: "Kaffee *trocknet dich aus.*", es: "El café *te deshidrata.*", fr: "Le café *te déshydrate.*", pt: "O café *desidrata-te.*", tr: "Kahve *seni susuz bırakır.*" }
+      dacht: { en: "coffee dries you out", nl: "koffie droogt je uit", de: "Kaffee trocknet aus", es: "el café deshidrata", fr: "le café déshydrate", pt: "o café desidrata", tr: "kahve susuz bırakır" }
+      klopt: { en: "coffee hydrates like water", nl: "koffie hydrateert als water", de: "Kaffee hydriert wie Wasser", es: "el café hidrata como el agua", fr: "le café hydrate comme l'eau", pt: "o café hidrata como a água", tr: "kahve su gibi nemlendirir" }
+      zinnen:
+        aanloop: { en: "*50 men* drank 4 cups of coffee daily.", nl: "*50 mannen* dronken dagelijks 4 koppen koffie.", de: "*50 Männer* tranken täglich 4 Tassen Kaffee.", es: "*50 hombres* bebieron 4 tazas de café al día.", fr: "*50 hommes* ont bu 4 tasses de café par jour.", pt: "*50 homens* beberam 4 chávenas de café por dia.", tr: "*50 erkek* günde 4 fincan kahve içti." }
+        uitkomst: { en: "Coffee hydrated them *as well as water.*", nl: "Koffie hydrateerde *net zo goed als water.*", de: "Kaffee hydrierte *genauso gut wie Wasser.*", es: "El café hidrató *igual de bien que el agua.*", fr: "Le café a hydraté *aussi bien que l'eau.*", pt: "O café hidratou *tão bem como a água.*", tr: "Kahve onları *su kadar iyi* nemlendirdi." }
+      payoff: { en: "Count your coffee *towards your fluids.*", nl: "Tel je koffie *mee als vocht.*", de: "Zähl deinen Kaffee *zur Flüssigkeit.*", es: "Cuenta tu café *como líquido.*", fr: "Compte ton café *dans tes liquides.*", pt: "Conta o teu café *como líquido.*", tr: "Kahveni *sıvı* say." }
+      sub: { en: "That was for people who drink it daily.", nl: "Dat gold voor mensen die elke dag drinken.", de: "Das galt für Leute, die täglich trinken.", es: "Eso valía para quien lo bebe a diario.", fr: "Cela valait pour ceux qui en boivent chaque jour.", pt: "Isso valeu para quem bebe todos os dias.", tr: "Bu, her gün içenler için geçerliydi." }
+      vakjes:
+        bewijs:
+          ref: 6
+          bron: "In a study of 50 men who drank coffee every day, four cups a day (4 mg of caffeine per kg of bodyweight in total) kept them as well hydrated over three days as the same amount of water"
 
   - key: te-veel-water
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Too much water"
       body: "Myth: you can't drink too much. More than you sweat can dilute your blood sodium, mostly in events over 4 hours."

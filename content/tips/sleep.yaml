@@ -3,6 +3,8 @@ emoji: "😴"
 tips:
   - key: zeven-uur-of-meer
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "7 hours"
       body: "Or more, every night. That's the advice for adults aged 18 to 60."
@@ -24,9 +26,89 @@ tips:
     tr:
       title: "7 saat"
       body: "Ya da daha fazla, her gece. 18-60 yaş arası yetişkinler için öneri bu."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "How much sleep does an *adult* need?"
+            nl: "Hoeveel slaap heeft een *volwassene* nodig?"
+            de: "Wie viel Schlaf braucht ein *Erwachsener?*"
+            es: "¿Cuánto sueño necesita un *adulto?*"
+            fr: "De combien de sommeil un *adulte* a-t-il besoin ?"
+            pt: "De quanto sono precisa um *adulto?*"
+            tr: "Bir *yetişkinin* ne kadar uykuya ihtiyacı var?"
+        - type: threshold
+          lead:
+            en: "Every night"
+            nl: "Elke nacht"
+            de: "Jede Nacht"
+            es: "Cada noche"
+            fr: "Chaque nuit"
+            pt: "Todas as noites"
+            tr: "Her gece"
+          value: 7
+          unit: "h"
+          items: ["🌙"]
+          caption:
+            en: "The floor, not the target. It comes from the two main US sleep societies."
+            nl: "De ondergrens, geen doel. Het komt van de twee grote Amerikaanse slaapverenigingen."
+            de: "Die Untergrenze, kein Ziel. Es stammt von den zwei großen US-Schlafgesellschaften."
+            es: "El mínimo, no la meta. Viene de las dos grandes sociedades de EE. UU."
+            fr: "Le plancher, pas l'objectif. Ça vient des deux grandes sociétés américaines du sommeil."
+            pt: "O mínimo, não a meta. Vem das duas grandes sociedades de sono dos EUA."
+            tr: "Alt sınır, hedef değil. ABD'nin iki büyük uyku derneğinden geliyor."
+          source: "Adults need 7 or more hours of sleep a night, on a regular basis"
+          ref: 1
+        - type: figure
+          lead:
+            en: "Ages"
+            nl: "Leeftijd"
+            de: "Alter"
+            es: "Edad"
+            fr: "Âge"
+            pt: "Idade"
+            tr: "Yaş"
+          value: "18–60"
+          label:
+            en: "years of age"
+            nl: "jaar oud"
+            de: "Jahre alt"
+            es: "años de edad"
+            fr: "ans"
+            pt: "anos de idade"
+            tr: "yaş"
+          caption:
+            en: "One number does not fit everyone, and less sleep is no badge of honour."
+            nl: "Eén getal past niet bij iedereen, en minder slapen is geen prestatie."
+            de: "Eine Zahl passt nicht für alle, und weniger Schlaf ist keine Auszeichnung."
+            es: "Un número no sirve para todos, y dormir menos no es un mérito."
+            fr: "Un chiffre ne va pas à tous, et dormir moins n'est pas un exploit."
+            pt: "Um número não serve a todos, e dormir menos não é mérito."
+            tr: "Tek sayı herkese uymaz, az uyumak da bir başarı değil."
+          source: "it applies to adults aged 18 to 60"
+          ref: 1
+        - type: checklist
+          items:
+            - en: "Your minimum"
+              nl: "Je ondergrens"
+              de: "Deine Untergrenze"
+              es: "Tu mínimo"
+              fr: "Ton minimum"
+              pt: "O teu mínimo"
+              tr: "Alt sınırın"
+            - en: "Regularly, not occasionally"
+              nl: "Regelmatig, niet incidenteel"
+              de: "Regelmäßig, nicht selten"
+              es: "Con regularidad"
+              fr: "Régulièrement"
+              pt: "Com regularidade"
+              tr: "Düzenli olarak"
 
   - key: niet-precies-zeven
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Exactly 7 hours"
       body: "Myth: 7 hours is the magic number. The advice is 7 or more, and one number doesn't fit everyone."
@@ -51,6 +133,9 @@ tips:
 
   - key: slaap-en-vetverlies
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "0.6 vs 1.4 kg"
       body: "Fat lost on the same diet with 5.5 or 8.5 hours in bed, in a small study. Sleep counts on a cut."
@@ -72,9 +157,120 @@ tips:
     tr:
       title: "0,6'ya karşı 1,4 kg"
       body: "Küçük bir çalışmada aynı diyette 5,5 ya da 8,5 saat yatakta kalanların yağ kaybı. Uyku önemli."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "Same diet. Does sleep change *what you lose?*"
+            nl: "Zelfde dieet. Verandert slaap *wat je verliest?*"
+            de: "Gleiche Diät. Ändert Schlaf, *was du verlierst?*"
+            es: "Misma dieta. ¿Cambia el sueño *lo que pierdes?*"
+            fr: "Même régime. Le sommeil change *ce que tu perds ?*"
+            pt: "Mesma dieta. O sono muda *o que perdes?*"
+            tr: "Aynı diyet. Uyku *neyi kaybettiğini* değiştirir mi?"
+        - type: compare
+          lead:
+            en: "Fat lost, two weeks"
+            nl: "Vet verloren, twee weken"
+            de: "Fettverlust, zwei Wochen"
+            es: "Grasa perdida, dos semanas"
+            fr: "Gras perdu, deux semaines"
+            pt: "Gordura perdida, duas semanas"
+            tr: "Kaybedilen yağ, iki hafta"
+          unit: "kg"
+          items:
+            - value: 1.4
+              highlight: true
+              label:
+                en: "Long sleep"
+                nl: "Lang slapen"
+                de: "Lang schlafen"
+                es: "Dormir mucho"
+                fr: "Dormir longtemps"
+                pt: "Dormir muito"
+                tr: "Çok uyku"
+            - value: 0.6
+              label:
+                en: "Short sleep"
+                nl: "Kort slapen"
+                de: "Kurz schlafen"
+                es: "Dormir poco"
+                fr: "Dormir peu"
+                pt: "Dormir pouco"
+                tr: "Az uyku"
+          caption:
+            en: "Same diet. The short sleepers lost less than half the fat."
+            nl: "Zelfde dieet. Wie kort sliep, verloor minder dan de helft van het vet."
+            de: "Gleiche Diät. Die Kurzschläfer verloren weniger als die Hälfte des Fetts."
+            es: "Misma dieta. Quienes dormían poco perdieron menos de la mitad de grasa."
+            fr: "Même régime. Les petits dormeurs ont perdu moins de la moitié du gras."
+            pt: "Mesma dieta. Quem dormia pouco perdeu menos de metade da gordura."
+            tr: "Aynı diyet. Az uyuyanlar yağın yarısından azını kaybetti."
+          source: "they lost less of their weight as fat (0.6 kg against 1.4 kg)"
+          ref: 2
+        - type: compare
+          lead:
+            en: "Fat-free mass lost"
+            nl: "Vetvrije massa verloren"
+            de: "Fettfreie Masse verloren"
+            es: "Masa magra perdida"
+            fr: "Masse maigre perdue"
+            pt: "Massa magra perdida"
+            tr: "Kaybedilen yağsız kütle"
+          unit: "kg"
+          items:
+            - value: 2.4
+              highlight: true
+              label:
+                en: "Short sleep"
+                nl: "Kort slapen"
+                de: "Kurz schlafen"
+                es: "Dormir poco"
+                fr: "Dormir peu"
+                pt: "Dormir pouco"
+                tr: "Az uyku"
+            - value: 1.5
+              label:
+                en: "Long sleep"
+                nl: "Lang slapen"
+                de: "Lang schlafen"
+                es: "Dormir mucho"
+                fr: "Dormir longtemps"
+                pt: "Dormir muito"
+                tr: "Çok uyku"
+          caption:
+            en: "Not pure muscle: it includes water and glycogen. Small study."
+            nl: "Geen pure spier: ook water en glycogeen. Kleine studie."
+            de: "Kein reiner Muskel: auch Wasser und Glykogen. Kleine Studie."
+            es: "No es solo músculo: incluye agua y glucógeno. Estudio pequeño."
+            fr: "Pas que du muscle : aussi de l'eau et du glycogène. Petite étude."
+            pt: "Não é só músculo: inclui água e glicogénio. Estudo pequeno."
+            tr: "Saf kas değil, su ve glikojen de var. Küçük çalışma."
+          source: "more fat-free mass (2.4 kg against 1.5 kg)"
+          ref: 2
+        - type: checklist
+          items:
+            - en: "Guard your sleep"
+              nl: "Bescherm je slaap"
+              de: "Schütze deinen Schlaf"
+              es: "Protege tu sueño"
+              fr: "Protège ton sommeil"
+              pt: "Protege o teu sono"
+              tr: "Uykunu koru"
+            - en: "Plan more bed time"
+              nl: "Plan meer bedtijd"
+              de: "Mehr Bettzeit planen"
+              es: "Más tiempo en cama"
+              fr: "Plus de temps au lit"
+              pt: "Mais tempo na cama"
+              tr: "Yatakta daha çok zaman"
 
   - key: vetvrije-massa
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "2.4 vs 1.5 kg"
       body: "Fat-free mass lost by short versus long sleepers in that study. It includes water and glycogen, not just muscle."
@@ -99,6 +295,9 @@ tips:
 
   - key: langer-slapen-minder-eten
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "270 kcal"
       body: "Less a day eaten by short sleepers who slept 1.2 hours more after sleep counselling, over two weeks."
@@ -120,9 +319,89 @@ tips:
     tr:
       title: "270 kcal"
       body: "Az uyuyanlar uyku danışmanlığıyla 1,2 saat fazla uyuyunca iki haftada günde bu kadar az yedi."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "Does *one* short night make you eat more?"
+            nl: "Laat *één* korte nacht je meer eten?"
+            de: "Lässt *eine* kurze Nacht dich mehr essen?"
+            es: "¿Una *sola* noche corta te hace comer más?"
+            fr: "Une *seule* nuit courte te fait-elle manger plus ?"
+            pt: "Uma *única* noite curta faz-te comer mais?"
+            tr: "*Tek* kısa gece daha çok yedirir mi?"
+        - type: threshold
+          lead:
+            en: "After 4 hours of sleep"
+            nl: "Na 4 uur slaap"
+            de: "Nach 4 Stunden Schlaf"
+            es: "Tras 4 horas de sueño"
+            fr: "Après 4 heures de sommeil"
+            pt: "Após 4 horas de sono"
+            tr: "4 saat uykudan sonra"
+          value: 559
+          unit: "kcal"
+          items: ["🍕", "🍔"]
+          caption:
+            en: "Extra eaten the next day, compared with a night of 8 hours."
+            nl: "Extra gegeten de dag erna, vergeleken met een nacht van 8 uur."
+            de: "Mehr gegessen am nächsten Tag, verglichen mit 8 Stunden Schlaf."
+            es: "Comieron de más al día siguiente, frente a una noche de 8 horas."
+            fr: "Mangé en plus le lendemain, par rapport à 8 heures de sommeil."
+            pt: "Comeram a mais no dia seguinte, face a uma noite de 8 horas."
+            tr: "Ertesi gün, 8 saatlik geceye göre fazladan yenen."
+          source: "one night of about 4 hours of sleep was followed by about 559 kcal more eaten the next day than after a night of about 8 hours"
+          ref: 3
+        - type: figure
+          lead:
+            en: "Sleep 1.2 hours more"
+            nl: "1,2 uur langer slapen"
+            de: "1,2 Stunden länger schlafen"
+            es: "Dormir 1,2 horas más"
+            fr: "Dormir 1,2 h de plus"
+            pt: "Dormir mais 1,2 horas"
+            tr: "1,2 saat fazla uyumak"
+          value: "-270"
+          label:
+            en: "kcal a day"
+            nl: "kcal per dag"
+            de: "kcal am Tag"
+            es: "kcal al día"
+            fr: "kcal par jour"
+            pt: "kcal por dia"
+            tr: "kcal günde"
+          caption:
+            en: "Eaten less over two weeks, with no diet instructions."
+            nl: "Minder gegeten over twee weken, zonder dieetregels."
+            de: "Weniger gegessen über zwei Wochen, ohne Diätregeln."
+            es: "Comieron menos durante dos semanas, sin pautas de dieta."
+            fr: "Ils ont moins mangé pendant deux semaines, sans consigne de régime."
+            pt: "Comeram menos durante duas semanas, sem regras de dieta."
+            tr: "İki hafta boyunca diyet kuralı olmadan daha az yediler."
+          source: "slept about 1.2 hours more per night (measured with a wrist monitor) and ate about 270 kcal a day less than the control group, with no diet instructions"
+          ref: 4
+        - type: checklist
+          items:
+            - en: "Count your hours"
+              nl: "Tel je uren"
+              de: "Zähl deine Stunden"
+              es: "Cuenta tus horas"
+              fr: "Compte tes heures"
+              pt: "Conta as horas"
+              tr: "Saatlerini say"
+            - en: "Sleep first"
+              nl: "Eerst slapen"
+              de: "Erst schlafen"
+              es: "Primero dormir"
+              fr: "Dors d'abord"
+              pt: "Primeiro dormir"
+              tr: "Önce uyu"
 
   - key: een-nacht-zonder-slaap
     kind: fact
+    score: 2
+    voor: man
     en:
       title: "18%"
       body: "Less muscle building after a meal, after one sleepless night. Seen in the men, not the women, in a small study."
@@ -144,9 +423,89 @@ tips:
     tr:
       title: "%18"
       body: "Uykusuz bir geceden sonra yemeğin ardından kas yapımı bu kadar düştü. Erkeklerde, kadınlarda değil. Küçük çalışma."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "Can one sleepless night slow *muscle building?*"
+            nl: "Kan één slapeloze nacht je *spieropbouw* remmen?"
+            de: "Kann eine schlaflose Nacht den *Muskelaufbau* bremsen?"
+            es: "¿Una noche en vela frena el *músculo?*"
+            fr: "Une nuit blanche freine-t-elle le *muscle ?*"
+            pt: "Uma noite sem dormir trava o *músculo?*"
+            tr: "Uykusuz bir gece *kas yapımını* yavaşlatır mı?"
+        - type: threshold
+          lead:
+            en: "After one night without sleep"
+            nl: "Na één nacht zonder slaap"
+            de: "Nach einer Nacht ohne Schlaf"
+            es: "Tras una noche sin dormir"
+            fr: "Après une nuit blanche"
+            pt: "Após uma noite sem dormir"
+            tr: "Uykusuz bir geceden sonra"
+          value: 18
+          unit: "%"
+          items: ["💪"]
+          caption:
+            en: "Less muscle building after a meal. Seen in the men, not the women."
+            nl: "Minder spieropbouw na een maaltijd. Bij de mannen, niet bij de vrouwen."
+            de: "Weniger Muskelaufbau nach einer Mahlzeit. Bei Männern, nicht bei Frauen."
+            es: "Menos síntesis muscular tras comer. En hombres, no en mujeres."
+            fr: "Moins de construction musculaire après un repas. Chez les hommes, pas les femmes."
+            pt: "Menos síntese muscular depois de comer. Nos homens, não nas mulheres."
+            tr: "Yemekten sonra daha az kas yapımı. Erkeklerde, kadınlarda değil."
+          source: "one night without any sleep lowered muscle protein synthesis after a meal by 18%"
+          ref: 5
+        - type: figure
+          lead:
+            en: "The next day"
+            nl: "De dag erna"
+            de: "Am nächsten Tag"
+            es: "Al día siguiente"
+            fr: "Le lendemain"
+            pt: "No dia seguinte"
+            tr: "Ertesi gün"
+          value: "+21%"
+          label:
+            en: "cortisol"
+            nl: "cortisol"
+            de: "Cortisol"
+            es: "cortisol"
+            fr: "cortisol"
+            pt: "cortisol"
+            tr: "kortizol"
+          caption:
+            en: "A stress hormone. One extreme night, so not what a normal short night does."
+            nl: "Een stresshormoon. Eén extreme nacht, dus geen gewone korte nacht."
+            de: "Ein Stresshormon. Eine extreme Nacht, kein normaler kurzer Schlaf."
+            es: "Una hormona del estrés. Una noche extrema, no una noche corta normal."
+            fr: "Une hormone du stress. Une nuit extrême, pas une nuit courte normale."
+            pt: "Uma hormona do stress. Uma noite extrema, não uma noite curta normal."
+            tr: "Bir stres hormonu. Tek bir aşırı gece, normal kısa gece değil."
+          source: "cortisol was 21% higher over the next day"
+          ref: 5
+        - type: checklist
+          items:
+            - en: "Big session tomorrow?"
+              nl: "Morgen een zware training?"
+              de: "Morgen ein hartes Training?"
+              es: "¿Entreno duro mañana?"
+              fr: "Grosse séance demain ?"
+              pt: "Treino pesado amanhã?"
+              tr: "Yarın ağır antrenman?"
+            - en: "Protect tonight's sleep"
+              nl: "Bescherm vannacht je slaap"
+              de: "Schütze heute Nacht den Schlaf"
+              es: "Cuida el sueño hoy"
+              fr: "Protège ta nuit"
+              pt: "Protege o sono de hoje"
+              tr: "Bu geceki uykunu koru"
 
   - key: training-lijdt
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Short sleep"
       body: "Myth: sleep doesn't affect training. Short sleep cut endurance, power and speed, and made effort feel harder."
@@ -171,6 +530,9 @@ tips:
 
   - key: max-kracht-houdt-stand
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "Your max"
       body: "Myth: a sleepless night kills your max. Max force dropped least of all, and not significantly after no sleep at all."
@@ -195,6 +557,8 @@ tips:
 
   - key: je-merkt-het-niet
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "6 hours before bed"
       body: "Even then, 400 mg of caffeine cost over an hour of sleep. People didn't notice it."
@@ -216,9 +580,70 @@ tips:
     tr:
       title: "Yatmadan 6 saat önce"
       body: "O zaman bile 400 mg kafein bir saatten fazla uykuya mal oldu. İnsanlar fark etmedi."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "A late coffee. *Harmless at bedtime?*"
+            nl: "Een late koffie. *Onschuldig bij bedtijd?*"
+            de: "Später Kaffee. *Harmlos beim Einschlafen?*"
+            es: "Un café tardío. *¿Inofensivo al dormir?*"
+            fr: "Un café tardif. *Sans danger au coucher ?*"
+            pt: "Um café tardio. *Inofensivo ao deitar?*"
+            tr: "Geç içilen kahve. *Yatarken zararsız mı?*"
+        - type: threshold
+          lead:
+            en: "A large dose of caffeine"
+            nl: "Een flinke dosis cafeïne"
+            de: "Eine hohe Dosis Koffein"
+            es: "Una dosis alta de cafeína"
+            fr: "Une grosse dose de caféine"
+            pt: "Uma dose alta de cafeína"
+            tr: "Yüksek doz kafein"
+          value: 400
+          unit: "mg"
+          items: ["☕", "☕"]
+          caption:
+            en: "Taken 6 hours before bed, in a small home study."
+            nl: "6 uur voor bedtijd genomen, in een kleine thuisstudie."
+            de: "6 Stunden vor dem Bett genommen, in einer kleinen Heimstudie."
+            es: "Tomada 6 horas antes de dormir, en un pequeño estudio casero."
+            fr: "Prise 6 heures avant le coucher, dans une petite étude à domicile."
+            pt: "Tomada 6 horas antes de dormir, num pequeno estudo em casa."
+            tr: "Yatmadan 6 saat önce, küçük bir ev çalışmasında."
+          source: "400 mg at 6 hours before bed still cut sleep in one study"
+          ref: 7
+        - type: statement
+          text:
+            en: "Sleep was *over an hour* shorter. Nobody noticed."
+            nl: "Ruim *een uur* minder slaap. Niemand merkte het."
+            de: "Über *eine Stunde* weniger Schlaf. Niemand merkte es."
+            es: "Más de *una hora* menos. Nadie lo notó."
+            fr: "Plus d'*une heure* en moins. Personne ne l'a vu."
+            pt: "Mais de *uma hora* a menos. Ninguém deu por isso."
+            tr: "*Bir saatten* fazla az uyku. Kimse fark etmedi."
+        - type: checklist
+          items:
+            - en: "Keep caffeine early"
+              nl: "Cafeïne liever vroeg"
+              de: "Koffein früh am Tag"
+              es: "Cafeína temprano"
+              fr: "Caféine plutôt tôt"
+              pt: "Cafeína cedo"
+              tr: "Kafein erken saatlerde"
+            - en: "Sensitive? Earlier still"
+              nl: "Gevoelig? Nog eerder"
+              de: "Empfindlich? Noch früher"
+              es: "¿Sensible? Aún antes"
+              fr: "Sensible ? Encore plus tôt"
+              pt: "Sensível? Ainda mais cedo"
+              tr: "Hassassan? Daha erken"
 
   - key: tijd-in-bed
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "8.5 hours"
       body: "In bed gave about 7 hours 25 minutes of real sleep, in one study. Plan 8 hours or more in bed."
@@ -240,3 +665,81 @@ tips:
     tr:
       title: "8,5 saat"
       body: "Bir çalışmada yatakta geçen bu süre yaklaşık 7 saat 25 dakika gerçek uyku verdi. 8 saat ya da fazlasını planla."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "Time in bed. Is it *time asleep?*"
+            nl: "Tijd in bed. Is dat *tijd slapen?*"
+            de: "Zeit im Bett. Ist das *Schlafzeit?*"
+            es: "Tiempo en cama. ¿Es *tiempo dormido?*"
+            fr: "Temps au lit. Est-ce du *temps endormi ?*"
+            pt: "Tempo na cama. É *tempo a dormir?*"
+            tr: "Yatakta geçen süre. *Uyku süresi* mi?"
+        - type: threshold
+          lead:
+            en: "In bed, the full night"
+            nl: "In bed, de hele nacht"
+            de: "Im Bett, die ganze Nacht"
+            es: "En cama, la noche entera"
+            fr: "Au lit, toute la nuit"
+            pt: "Na cama, a noite toda"
+            tr: "Yatakta, bütün gece"
+          value: 8.5
+          unit: "h"
+          items: ["🛏️"]
+          caption:
+            en: "The time in bed in the study."
+            nl: "De tijd in bed in de studie."
+            de: "Die Zeit im Bett in der Studie."
+            es: "El tiempo en cama del estudio."
+            fr: "Le temps passé au lit dans l'étude."
+            pt: "O tempo na cama no estudo."
+            tr: "Çalışmadaki yatakta geçen süre."
+          source: "8.5 hours in bed each night (about 7 hours 25 minutes of measured sleep)"
+          ref: 2
+        - type: figure
+          lead:
+            en: "Measured sleep"
+            nl: "Gemeten slaap"
+            de: "Gemessener Schlaf"
+            es: "Sueño medido"
+            fr: "Sommeil mesuré"
+            pt: "Sono medido"
+            tr: "Ölçülen uyku"
+          value: "7:25"
+          label:
+            en: "hours of real sleep"
+            nl: "uur echte slaap"
+            de: "Stunden echter Schlaf"
+            es: "horas de sueño real"
+            fr: "heures de vrai sommeil"
+            pt: "horas de sono real"
+            tr: "saat gerçek uyku"
+          caption:
+            en: "Part of the night in bed is not sleep. Plan extra bed time."
+            nl: "Een deel van de nacht in bed is geen slaap. Plan extra bedtijd."
+            de: "Ein Teil der Bettzeit ist kein Schlaf. Plane mehr Bettzeit ein."
+            es: "Parte de la noche en cama no es sueño. Planea más tiempo."
+            fr: "Une partie de la nuit au lit n'est pas du sommeil. Prévois plus."
+            pt: "Parte da noite na cama não é sono. Planeia mais tempo."
+            tr: "Yatakta geçen sürenin bir kısmı uyku değil. Daha çok yatak süresi planla."
+          source: "8.5 hours in bed each night (about 7 hours 25 minutes of measured sleep)"
+          ref: 2
+        - type: checklist
+          items:
+            - en: "Plan extra bed time"
+              nl: "Plan extra bedtijd"
+              de: "Mehr Bettzeit planen"
+              es: "Más tiempo en cama"
+              fr: "Prévois plus de lit"
+              pt: "Mais tempo na cama"
+              tr: "Daha çok yatak süresi"
+            - en: "Count sleep, not bedtime"
+              nl: "Tel slaap, geen bedtijd"
+              de: "Zähl Schlaf, nicht Bettzeit"
+              es: "Cuenta sueño, no cama"
+              fr: "Compte le sommeil"
+              pt: "Conta o sono real"
+              tr: "Uykuyu say, yatağı değil"

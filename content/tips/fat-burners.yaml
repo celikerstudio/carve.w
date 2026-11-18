@@ -3,6 +3,9 @@ emoji: "💊"
 tips:
   - key: ongeveer-een-kilo
     kind: fact
+    score: 1
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "About 1 kg"
       body: "Extra weight loss from carnitine or CLA, in meta-analyses. Fat loss comes from a calorie deficit."
@@ -27,6 +30,9 @@ tips:
 
   - key: carnitine
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Carnitine"
       body: "Myth: carnitine burns your fat. Meta-analyses found 1.2 to 1.3 kg extra loss, and in one it shrank over time."
@@ -51,6 +57,9 @@ tips:
 
   - key: cla
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "1.08 kg"
       body: "Myth: CLA melts fat. People lost that much more than on placebo, under the 2.5 kg that counts as meaningful."
@@ -75,6 +84,9 @@ tips:
 
   - key: groene-thee
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Green tea extract"
       body: "Myth: green tea extract burns fat. A Cochrane review found a small loss that wasn't significant."
@@ -99,6 +111,8 @@ tips:
 
   - key: verstopte-cafeine
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Guarana"
       body: "Caffeine in a fat burner can hide as guarana, bissey nut or kola. Green tea extract can contain it too."
@@ -123,6 +137,8 @@ tips:
 
   - key: cafeine-optellen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "400 mg"
       body: "Caffeine a day max for healthy adults, 200 mg at once. Count your fat burner, coffee and pre-workout together."
@@ -147,6 +163,8 @@ tips:
 
   - key: geen-veilige-dosis
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "No safe dose"
       body: "EFSA found no dose of EGCG from green tea extract that it could call safe for your liver."
@@ -171,6 +189,8 @@ tips:
 
   - key: achthonderd-mg
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "800 mg"
       body: "Myth: under 800 mg EGCG a day is safe. Liver trouble was also reported with one product at 375 mg."
@@ -195,6 +215,8 @@ tips:
 
   - key: thee-of-extract
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Normal tea"
       body: "Brewed green tea is considered safe at usual amounts. Most liver injury cases were linked to supplements."
@@ -219,6 +241,8 @@ tips:
 
   - key: lange-termijn
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "On the shelf"
       body: "Doesn't mean proven safe. Many supplements never had safety studies at the doses and lengths people use."

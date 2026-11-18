@@ -3,6 +3,9 @@ emoji: "☀️"
 tips:
   - key: hoeveel-per-dag
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [50plus]
     en:
       title: "10 microgram"
       body: "Vitamin D a day, or 400 IU, is the Dutch advice. From age 70 it's 20 microgram (800 IU)."
@@ -27,6 +30,8 @@ tips:
 
   - key: microgram-en-ie
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "40 IU"
       body: "Is one microgram of vitamin D. So 10 microgram on a label is 400 IU."
@@ -51,6 +56,8 @@ tips:
 
   - key: meer-is-niet-beter
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "More"
       body: "Myth: more vitamin D is better. Beyond the recommended amount, there's no extra health benefit."
@@ -75,6 +82,8 @@ tips:
 
   - key: winterzon
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Winter sun"
       body: "In a Dutch winter it's too low for your skin to make vitamin D, however long you're outside."
@@ -99,6 +108,8 @@ tips:
 
   - key: zomerzon
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "15 to 30 minutes"
       body: "Outside a day between 11:00 and 15:00, face and hands bare, from March to October. That's the Dutch advice."
@@ -123,6 +134,8 @@ tips:
 
   - key: bovengrens-geen-dosis
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "100 microgram"
       body: "Myth: the upper limit is a dose to aim for. It's a ceiling for all sources, ten times the Dutch advice."
@@ -147,6 +160,8 @@ tips:
 
   - key: testosteron
     kind: myth
+    score: 1
+    voor: man
     en:
       title: "Testosterone"
       body: "Myth: vitamin D raises testosterone. A review including 10 vitamin D studies didn't rate it as doing so."
@@ -171,6 +186,8 @@ tips:
 
   - key: efsa-15-nederland-10
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "10 or 15"
       body: "Microgram? EFSA says 15, the Netherlands 10. Both are for little sun, from separate calculations."
@@ -195,6 +212,8 @@ tips:
 
   - key: zon-en-eten
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Two thirds"
       body: "Of your vitamin D comes from sunlight over a year, if you're light-skinned and often outside. A third from food."
@@ -219,6 +238,8 @@ tips:
 
   - key: wie-een-supplement
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Darker skin"
       body: "Or rarely outside by day, or face covered? Dutch advice: 10 microgram a day from age 4 to 69."

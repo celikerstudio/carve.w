@@ -3,6 +3,9 @@ emoji: "🏋️"
 tips:
   - key: schatten
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "RPE 8 to 9"
       body: "One heavy single at RPE 8 to 9 estimates your max. Less risk and less time than a real test."
@@ -27,6 +30,9 @@ tips:
 
   - key: niet-wekelijks-maxen
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "Every week"
       body: "Myth: test your max every week. It piles up fatigue and raises injury risk. Save it for planned checkpoints."
@@ -51,6 +57,9 @@ tips:
 
   - key: wanneer-testen
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "After a deload"
       body: "That's the time to test a true max. Warm up well and use spotters or safeties."
@@ -75,6 +84,9 @@ tips:
 
   - key: elke-3-6-weken
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "3 to 6 weeks"
       body: "Update your estimated max that often, and base the weights for your main lifts on it."
@@ -99,6 +111,9 @@ tips:
 
   - key: techniek-telt
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "Bad form"
       body: "A max lifted with sloppy technique isn't a reliable number. Stop when your form breaks down."
@@ -123,6 +138,9 @@ tips:
 
   - key: dagvorm
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "Off day"
       body: "Your percentages are a starting point. When your readiness shifts, adjust the weight with RPE."

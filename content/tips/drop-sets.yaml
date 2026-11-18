@@ -3,6 +3,9 @@ emoji: "🪜"
 tips:
   - key: hoe-het-werkt
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "10 to 25%"
       body: "Drop the weight that much after a near-failure set and keep going. One or two drops is enough."
@@ -27,6 +30,8 @@ tips:
 
   - key: waar-ze-passen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Curls"
       body: "Drop sets fit curls, laterals or leg extensions. Keep them out of heavy lifts that load your spine."
@@ -51,6 +56,8 @@ tips:
 
   - key: niet-elke-set
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Every set"
       body: "Myth: make every set a drop set. That spikes fatigue and wrecks recovery. Save them for your last set."
@@ -75,6 +82,8 @@ tips:
 
   - key: let-op-hoofdlifts
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Main lifts"
       body: "If your main lifts start to suffer, cut back on drop sets or skip them for a while."
@@ -99,6 +108,8 @@ tips:
 
   - key: techniek-onder-vermoeidheid
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Under the burn"
       body: "Keep your form tight as the burn builds. Sloppy late reps give you less out of a drop set."
@@ -123,6 +134,8 @@ tips:
 
   - key: korte-sessies
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Same time"
       body: "Drop sets add stress and time under tension to a muscle, without making your session longer."

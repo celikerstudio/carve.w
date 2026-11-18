@@ -3,6 +3,9 @@ emoji: "🧭"
 tips:
   - key: eerste-half-jaar
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "5 to 9%"
       body: "Of their weight lost in six months, on average, by people who finished weight loss trials. Then it levelled off."
@@ -27,6 +30,9 @@ tips:
 
   - key: jaren-later
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "3 to 4 kg"
       body: "Still off after two to four years for trial finishers. But 29% dropped out in year one, mostly not counted."
@@ -51,6 +57,9 @@ tips:
 
   - key: alleen-sporten
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Exercise alone"
       body: "Myth: exercise alone melts the weight off. In 80 trials it gave little loss. Programs with a diet did better."
@@ -72,9 +81,31 @@ tips:
     tr:
       title: "Sadece spor"
       body: "Efsane: tek başına spor kilo eritir. 80 çalışmada az kayıp sağladı. Diyetli programlar daha iyiydi."
+    film:
+      reviewed: "6a133cd935640bd2"
+      v: 2
+      nr: 27
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Exercise alone *melts the weight off.*", nl: "Van alleen sporten *smelt het vet weg.*", de: "Allein durch Sport *schmilzt das Gewicht.*", es: "Solo con ejercicio *adelgazas mucho.*", fr: "Le sport seul *fait fondre le poids.*", pt: "Só com exercício *perdes muito peso.*", tr: "Tek başına spor *kiloları eritir.*" }
+      dacht: { en: "lots of loss from exercise", nl: "veel verlies door sporten", de: "viel Verlust durch Sport", es: "mucha pérdida con ejercicio", fr: "beaucoup de perte par le sport", pt: "muita perda com exercício", tr: "sporla çok kilo kaybı" }
+      klopt: { en: "little loss from exercise", nl: "weinig verlies door sporten", de: "wenig Verlust durch Sport", es: "poca pérdida con ejercicio", fr: "peu de perte par le sport", pt: "pouca perda com exercício", tr: "sporla az kilo kaybı" }
+      zinnen:
+        aanloop: { en: "*80 trials* followed people at least a year.", nl: "*80 studies* volgden mensen minstens een jaar.", de: "*80 Studien* begleiteten Menschen mindestens ein Jahr.", es: "*80 estudios* siguieron a gente al menos un año.", fr: "*80 études* ont suivi des gens au moins un an.", pt: "*80 estudos* seguiram pessoas pelo menos um ano.", tr: "*80 çalışma* insanları en az bir yıl izledi." }
+        uitkomst: { en: "Exercise alone gave *little weight loss.*", nl: "Alleen sporten gaf *weinig gewichtsverlies.*", de: "Sport allein brachte *wenig Gewichtsverlust.*", es: "El ejercicio solo dio *poca pérdida de peso.*", fr: "Le sport seul a donné *peu de perte.*", pt: "Só o exercício deu *pouca perda de peso.*", tr: "Tek başına spor *az kilo kaybı* verdi." }
+      payoff: { en: "Pair training with *a reduced-calorie diet.*", nl: "Combineer sporten met *minder calorieën eten.*", de: "Kombiniere Training mit *weniger Kalorien.*", es: "Combina el entreno con *menos calorías.*", fr: "Associe l'entraînement à *moins de calories.*", pt: "Combina o treino com *menos calorias.*", tr: "Antrenmanı *daha az kaloriyle* birleştir." }
+      sub: { en: "Programs built on a diet did better.", nl: "Programma's met een dieet deden het beter.", de: "Programme mit Diät schnitten besser ab.", es: "Los programas con dieta fueron mejores.", fr: "Les programmes avec régime ont mieux marché.", pt: "Os programas com dieta foram melhores.", tr: "Diyetli programlar daha iyi sonuç verdi." }
+      vakjes:
+        bewijs:
+          ref: 2
+          bron: "A review of 80 weight loss trials with at least a year of follow-up … Advice alone and exercise alone gave little weight loss"
 
   - key: spieropbouw-tempo
     kind: fact
+    score: 2
+    voor: man
+    doel: [spieropbouw]
     en:
       title: "1.54 kg"
       body: "Fat-free mass gained by beginner men in about ten weeks of lifting. Trained men: 0.98 kg. No women studied."
@@ -99,6 +130,9 @@ tips:
 
   - key: niemand-houdt-het-vol
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "17.3%"
       body: "Myth: nobody keeps weight off. That many US adults who were ever overweight kept 10% off for a year or more."
@@ -123,6 +157,9 @@ tips:
 
   - key: register-lange-termijn
     kind: fact
+    score: 1
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "87%"
       body: "Of people in a US registry, who lost 13.6 kg and kept it off a year, were estimated to keep 10% off at 5 and 10 years."
@@ -147,6 +184,8 @@ tips:
 
   - key: register-kanttekening
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Success stories"
       body: "That registry is people who succeeded and report their own weight. So 87% isn't your odds at the start."
@@ -171,6 +210,9 @@ tips:
 
   - key: wat-terugkomen-voorspelt
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Regain"
       body: "More regain went with less exercise, less restraint around food and weighing less often, in that registry."
@@ -195,6 +237,8 @@ tips:
 
   - key: doelen-die-je-stuurt
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Goals you control"
       body: "You decide if you train three times this week, not what the scale says Monday. Pick goals of the first kind."

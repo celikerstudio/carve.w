@@ -3,6 +3,9 @@ emoji: "🦵"
 tips:
   - key: wat-eerst
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "First lift"
       body: "Strength rose most in what came first in a session. Start with the lift you most want to get stronger at."
@@ -24,9 +27,30 @@ tips:
     tr:
       title: "İlk hareket"
       body: "Güç en çok antrenmanın başındaki harekette arttı. En çok güçlenmek istediğin hareketle başla."
+    film:
+      reviewed: "bcb3c5c972747b66"
+      v: 2
+      nr: 40
+      vorm: kort
+      categorie: training
+      haak: { en: "Which lift goes *first* in your workout?", nl: "Welke oefening staat *eerst* in je training?", de: "Welche Übung kommt in deinem Training *zuerst?*", es: "¿Qué ejercicio va *primero* en tu entrenamiento?", fr: "Quel exercice vient *en premier* dans ta séance ?", pt: "Que exercício vem *primeiro* no teu treino?", tr: "Antrenmanda hangi hareket *ilk* gelir?" }
+      dacht: { en: "compound lifts always first", nl: "altijd samengesteld eerst", de: "Grundübungen immer zuerst", es: "los compuestos siempre primero", fr: "les polyarticulaires toujours d'abord", pt: "os compostos sempre primeiro", tr: "bileşik hareketler hep önce" }
+      klopt: { en: "your main lift first", nl: "je belangrijkste lift eerst", de: "deine wichtigste Übung zuerst", es: "tu ejercicio principal primero", fr: "ton exercice principal d'abord", pt: "o teu exercício principal primeiro", tr: "en önemli hareket önce" }
+      zinnen:
+        aanloop: { en: "The ACSM pooled *137 reviews.*", nl: "De ACSM bundelde *137 reviews.*", de: "Das ACSM bündelte *137 Reviews.*", es: "El ACSM reunió *137 revisiones.*", fr: "L'ACSM a réuni *137 revues.*", pt: "O ACSM reuniu *137 revisões.*", tr: "ACSM *137 derlemeyi* bir araya getirdi." }
+        uitkomst: { en: "Strength rose most in what came *first.*", nl: "Kracht steeg het meest in wat *eerst* kwam.", de: "Kraft stieg am meisten bei dem, was *zuerst* kam.", es: "La fuerza subió más en lo que iba *primero.*", fr: "La force a plus progressé sur le *premier* exercice.", pt: "A força subiu mais no que vinha *primeiro.*", tr: "Güç en çok *öndeki* harekette arttı." }
+      payoff: { en: "Put your *main lift* first.", nl: "Zet je *hoofdoefening* vooraan.", de: "Setz deine *Hauptübung* an den Anfang.", es: "Pon tu *ejercicio principal* primero.", fr: "Place ton *exercice principal* en premier.", pt: "Põe o teu *exercício principal* primeiro.", tr: "*Ana hareketini* başa koy." }
+      sub: { en: "For muscle growth, order made no difference.", nl: "Voor spiergroei maakte de volgorde niets uit.", de: "Für das Muskelwachstum spielte die Reihenfolge keine Rolle.", es: "Para el músculo, el orden no importó.", fr: "Pour la masse musculaire, l'ordre n'a rien changé.", pt: "Para o músculo, a ordem não fez diferença.", tr: "Kas büyümesinde sıra fark etmedi." }
+      vakjes:
+        bewijs:
+          ref: 1
+          bron: "strength went up more in exercises done at the beginning of a training session than in exercises done at the end. For muscle growth, exercise order did not matter … an overview of 137 reviews in healthy adults"
 
   - key: volgorde-spiergroei
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Order"
       body: "Myth: compound lifts must come first for growth. For muscle size, order made no difference. For strength it did."
@@ -51,6 +75,8 @@ tips:
 
   - key: isolatie-ook-eerst
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "11 studies"
       body: "Even isolation exercises gained more strength when done first. What you do early improves most."
@@ -75,6 +101,9 @@ tips:
 
   - key: isolatie-nutteloos
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Useless"
       body: "Myth: isolation exercises are useless. In a small meta-analysis they grew arms and legs as much as compound lifts."
@@ -99,6 +128,9 @@ tips:
 
   - key: pulldown-biceps
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "10 weeks"
       body: "Of lat pulldowns grew the biceps about as much as curls did, in untrained young men."
@@ -123,6 +155,8 @@ tips:
 
   - key: tijdwinst
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "One squat"
       body: "Trains thighs and glutes in one go. Isolation exercises need several moves for the same muscles."
@@ -147,6 +181,8 @@ tips:
 
   - key: voetbalproef
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "8 weeks"
       body: "Compound-only training raised strength and aerobic fitness more than isolation-only, in young soccer players."
@@ -171,6 +207,8 @@ tips:
 
   - key: waar-isolatie-helpt
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Lower back"
       body: "Isolation work may help your lower back muscles and fix imbalances between muscles, a review found."
@@ -195,6 +233,9 @@ tips:
 
   - key: curls-erbovenop
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Extra curls"
       body: "Myth: you need curls on top of pulldowns. A review found no extra arm growth from adding isolation work."
@@ -219,6 +260,9 @@ tips:
 
   - key: licht-leren
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "Start light"
       body: "Compound lifts carry the most weight. Learn the movement light first, and don't rush it with poor form."

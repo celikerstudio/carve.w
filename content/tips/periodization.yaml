@@ -3,6 +3,8 @@ emoji: "🗺️"
 tips:
   - key: wat-het-is
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Planning ahead"
       body: "Periodization plans how your training changes over weeks and months, instead of the same every session."
@@ -27,6 +29,8 @@ tips:
 
   - key: lineair-golvend
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Linear or undulating"
       body: "Linear: heavier, fewer reps over weeks. Undulating: weight and reps change per session or week."
@@ -51,6 +55,9 @@ tips:
 
   - key: geen-extra-spier
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "More muscle"
       body: "Myth: periodization builds more muscle. The ACSM found growth wasn't affected by it, whatever the type."
@@ -75,6 +82,8 @@ tips:
 
   - key: niet-nodig
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Must-have"
       body: "Myth: you need periodization to progress. With good overload, the ACSM found it no better than a plan without."
@@ -99,6 +108,8 @@ tips:
 
   - key: kracht-open
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Still open"
       body: "The effect on strength. The ACSM couldn't tell. A 2022 review saw a small edge with equal work."
@@ -123,6 +134,9 @@ tips:
 
   - key: golvend-ervaren
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "Experienced lifters"
       body: "Only they got stronger on undulating than linear, in a 2022 review. For growth, both did the same."
@@ -147,6 +161,9 @@ tips:
 
   - key: beginnen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "Starting out"
       body: "A steady routine where you slowly add weight, reps or sets is a fine start. Periodizing is optional."
@@ -171,6 +188,8 @@ tips:
 
   - key: alles-wisselen
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Change it all"
       body: "Myth: periodizing means changing everything weekly. Random changes make your progress hard to see."
@@ -195,6 +214,8 @@ tips:
 
   - key: zware-lichte-dag
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Heavy and light"
       body: "A heavier day of 4 sets of 5 to 6 and a lighter day of 3 sets of 10 to 12. Add weight on each separately."

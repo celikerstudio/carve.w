@@ -3,6 +3,9 @@ emoji: "🥤"
 tips:
   - key: alleen-als-eten-tekortschiet
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "150 to 300 kcal"
       body: "Can't reach that surplus with food alone? Then a gainer helps. If you can, skip the powder."
@@ -27,6 +30,9 @@ tips:
 
   - key: geen-spierbouwer
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Muscle in a tub"
       body: "Myth: a mass gainer builds muscle. It's dense calories. It makes eating more easier, that's all."
@@ -51,6 +57,8 @@ tips:
 
   - key: etiket
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "20 to 40 g"
       body: "Protein per serving is what to look for, with clear macros. Skip the ones loaded with sugar."
@@ -75,6 +83,8 @@ tips:
 
   - key: kleinere-shakes
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Smaller shakes"
       body: "Huge shakes can upset your stomach. Smaller servings over the day go down easier."
@@ -99,6 +109,8 @@ tips:
 
   - key: echte-maaltijden
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Real food"
       body: "Swap meals for a gainer and you miss vitamins, minerals and fibre. Use it next to meals, not instead."
@@ -123,6 +135,8 @@ tips:
 
   - key: calorieen-tellen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Overshooting"
       body: "A gainer makes it easy to overshoot your surplus, and the extra goes on as fat. Keep tracking calories."

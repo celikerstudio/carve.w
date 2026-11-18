@@ -3,6 +3,8 @@ emoji: "↕️"
 tips:
   - key: wat-is-het
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "4 days a week"
       body: "Upper body and lower body, alternating. That trains each muscle in 2 sessions a week."
@@ -27,6 +29,8 @@ tips:
 
   - key: weekindeling
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Upper, lower, rest"
       body: "Then upper, lower. Day one on horizontal press and row, the second upper day on vertical press and pull."
@@ -51,6 +55,8 @@ tips:
 
   - key: tussen-de-andere-in
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "In between"
       body: "Upper/lower gives more focus per session than full body, with less overlap than a bro split."
@@ -75,6 +81,8 @@ tips:
 
   - key: niet-te-veel-basisoefeningen
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "More compounds"
       body: "Myth: more compounds make a better session. Too many rush your form. Use 2 to 4 per day plus accessories."
@@ -99,6 +107,8 @@ tips:
 
   - key: zware-beendagen-spreiden
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Heavy leg days"
       body: "Don't put heavy squat or hinge days back to back. Space at least one rest day between them."
@@ -123,6 +133,8 @@ tips:
 
   - key: krap-herstel
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "75 to 90 minutes"
       body: "Is where to cap sessions when recovery is tight. Limit how much you train to failure too."

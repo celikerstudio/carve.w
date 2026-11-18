@@ -3,6 +3,8 @@ emoji: "🥬"
 tips:
   - key: inname-per-dag
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "350 mg"
       body: "Magnesium a day for men, 300 mg for women: the EU's adequate intake. That's your total, food included."
@@ -27,6 +29,8 @@ tips:
 
   - key: limiet-niet-voor-eten
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "250 mg"
       body: "Myth: 250 mg is your magnesium max. That limit is for supplements and added magnesium. Food doesn't count."
@@ -51,6 +55,8 @@ tips:
 
   - key: waarom-eten-niet-telt
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Food vs pills"
       body: "Magnesium in food is bound. Supplement salts dissolve, with a laxative effect that grows with the dose."
@@ -75,6 +81,8 @@ tips:
 
   - key: geen-dosis
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "300 mg"
       body: "Myth: 300 mg is the dose to take. That's what healthy people typically eat, not a dose shown to do something."
@@ -99,6 +107,8 @@ tips:
 
   - key: diarree
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "360 mg"
       body: "From supplements, on top of food, gave mild diarrhoea to a small share of adults. That's the first sign."
@@ -123,6 +133,8 @@ tips:
 
   - key: mineraalwater
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "33.5 mg"
       body: "Magnesium per litre, the median in German mineral waters. Water counts toward the 250 mg limit."
@@ -147,6 +159,8 @@ tips:
 
   - key: nieren
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Kidneys"
       body: "Badly impaired kidneys raise the risk of too much magnesium in your blood. Ask your doctor first."
@@ -171,6 +185,8 @@ tips:
 
   - key: medicijnen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Medication"
       body: "Magnesium may affect zinc absorption and drugs like tetracycline and digoxin. Ask your pharmacist."
@@ -195,6 +211,8 @@ tips:
 
   - key: training
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Performance"
       body: "Myth: magnesium boosts training. Not unless you're deficient. Most good research finds no effect in athletes."
@@ -219,6 +237,8 @@ tips:
 
   - key: zwanger
     kind: fact
+    score: 1
+    voor: vrouw
     en:
       title: "Pregnant"
       body: "Or breastfeeding? Same adequate intake as other women: 300 mg a day. EFSA found no sign you need more."

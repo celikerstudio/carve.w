@@ -3,6 +3,8 @@ emoji: "🥛"
 tips:
   - key: trage-eiwit
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Slow protein"
       body: "Casein, the main protein in milk, clumps in your stomach and digests more slowly than whey."
@@ -27,6 +29,8 @@ tips:
 
   - key: whey-sneller
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Twice as much"
       body: "Muscle building came from whey as from casein in the hours after a drink, in young men."
@@ -51,6 +55,8 @@ tips:
 
   - key: houdt-lang-aan
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "5 hours"
       body: "Amino acids from casein were still raised after that long, when whey was back to baseline. Handy before a long gap."
@@ -75,6 +81,9 @@ tips:
 
   - key: voor-het-slapen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "30 to 40 g"
       body: "Casein before bed raises muscle building that night. A short-term measure, not proof of more muscle."
@@ -99,6 +108,9 @@ tips:
 
   - key: timing-telt
     kind: myth
+    score: 2
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "At night"
       body: "Myth: casein at night builds more muscle. In a small trial with equal daily protein, day or night made no difference."
@@ -123,6 +135,8 @@ tips:
 
   - key: meer-eiwit-in-totaal
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "1.9 vs 1.3 g"
       body: "Protein per kg in the famous night-casein trial. The group that grew more also ate more, which may explain it."
@@ -147,6 +161,8 @@ tips:
 
   - key: dik-worden
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Fat gain"
       body: "Myth: casein before bed makes you fat. It didn't reduce how much fat your body broke down overnight."
@@ -171,6 +187,8 @@ tips:
 
   - key: geen-vetverbrander
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "11 studies"
       body: "Myth: casein at night burns fat. A review found little to no effect on energy use, fat breakdown or appetite."
@@ -195,6 +213,8 @@ tips:
 
   - key: telt-mee
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "120 to 160 kcal"
       body: "That's 30 to 40 g of casein. It counts toward your day like any other food."

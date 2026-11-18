@@ -3,6 +3,8 @@ emoji: "🪵"
 tips:
   - key: wat-het-is
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Foam roller"
       body: "Rolling a muscle over it eases stiffness and gives a bit more range of motion for a short while."
@@ -27,6 +29,8 @@ tips:
 
   - key: dertig-tot-negentig-seconden
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "30 to 90 seconds"
       body: "Per muscle before lifting is enough. 5 to 10 minutes covers quads, glutes and lats."
@@ -51,6 +55,8 @@ tips:
 
   - key: daarna-bewegen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Then move"
       body: "The extra range from rolling is temporary. Follow it with dynamic drills for that area, or you lose it."
@@ -75,6 +81,8 @@ tips:
 
   - key: waarom-het-losser-voelt
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Looser"
       body: "Pressure may calm muscle tone and raise your stretch tolerance. That briefly adds range and eases soreness."
@@ -99,6 +107,8 @@ tips:
 
   - key: harder-is-niet-beter
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Harder"
       body: "Myth: the harder you roll, the better. Too much pressure can bruise. Moderate is enough. Stay off bones and joints."
@@ -123,6 +133,8 @@ tips:
 
   - key: geen-vervanging-warming-up
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Warm-up"
       body: "Myth: rolling can replace your warm-up. It adds to a proper warm-up and full-range strength work, nothing more."
@@ -147,6 +159,8 @@ tips:
 
   - key: techniek-en-belasting
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Tight spot"
       body: "Myth: rolling fixes a nagging tight spot. Not on its own. Look at your technique and how much load you handle."

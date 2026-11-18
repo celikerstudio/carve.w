@@ -3,6 +3,9 @@ emoji: "🔰"
 tips:
   - key: klein-beginnen
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "Start small"
       body: "The WHO advises starting small, then slowly building up how often, how hard and how long you train."
@@ -27,6 +30,9 @@ tips:
 
   - key: drie-die-je-volhoudt
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "3 a week"
       body: "Kept up for a year, that beats six a week that you quit after a month."
@@ -51,6 +57,9 @@ tips:
 
   - key: opschrijven
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "Write it down"
       body: "Weight, sets and reps. You can only make it harder if you know what you lifted last time."
@@ -72,9 +81,30 @@ tips:
     tr:
       title: "Not al"
       body: "Ağırlık, set ve tekrar. Ancak geçen sefer ne kaldırdığını biliyorsan zorlaştırabilirsin."
+    film:
+      reviewed: "86daa5212d428dc8"
+      v: 2
+      nr: 34
+      vorm: kort
+      categorie: training
+      haak: { en: "What did you lift *last time?*", nl: "Wat tilde je *vorige keer?*", de: "Was hast du *letztes Mal* gehoben?", es: "¿Qué levantaste *la última vez?*", fr: "Qu'as-tu soulevé *la dernière fois ?*", pt: "O que levantaste *da última vez?*", tr: "*Geçen sefer* ne kaldırdın?" }
+      dacht: { en: "just remember it", nl: "het gewoon onthouden", de: "es dir merken", es: "acordarte de memoria", fr: "t'en souvenir", pt: "lembrar de cabeça", tr: "aklında tutmak" }
+      klopt: { en: "write down every set", nl: "elke set opschrijven", de: "jeden Satz aufschreiben", es: "anotar cada serie", fr: "noter chaque série", pt: "anotar cada série", tr: "her seti yazmak" }
+      zinnen:
+        aanloop: { en: "Growth *usually* needs more weight or reps.", nl: "Blijven groeien vraagt *vaak* meer gewicht of reps.", de: "Wer besser werden will, braucht *wohl* mehr.", es: "Para seguir mejorando, *probablemente* necesitas más.", fr: "Pour progresser, il faut *probablement* plus.", pt: "Para continuar a melhorar, precisas *provavelmente* de mais.", tr: "İlerlemeye devam etmek için *muhtemelen* daha fazlası gerekir." }
+        uitkomst: { en: "Making it harder takes *a logbook.*", nl: "Zwaarder maken vraagt *een logboek.*", de: "Steigern braucht *ein Trainingstagebuch.*", es: "Subir la carga pide *un registro.*", fr: "Progresser demande *un carnet.*", pt: "Aumentar a carga pede *um registo.*", tr: "Zorlaştırmak için *bir kayıt* gerekir." }
+      payoff: { en: "Write down *weight, sets and reps.*", nl: "Schrijf *gewicht, sets en reps* op.", de: "Schreib *Gewicht, Sätze und Wiederholungen* auf.", es: "Anota *peso, series y repeticiones.*", fr: "Note *poids, séries et répétitions.*", pt: "Anota *peso, séries e repetições.*", tr: "*Ağırlığı, setleri ve tekrarları* yaz." }
+      sub: { en: "On paper or in an app.", nl: "Op papier of in een app.", de: "Auf Papier oder in einer App.", es: "En papel o en una app.", fr: "Sur papier ou dans une appli.", pt: "Em papel ou numa app.", tr: "Kâğıda ya da uygulamaya." }
+      vakjes:
+        bewijs:
+          ref: 2
+          bron: "raising the demand, for example with more weight, sets or reps, is likely needed if you want to keep improving over the longer term … You can only raise the demand if you know what you lifted last time"
 
   - key: vijf-extra
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "5 more reps"
       body: "Could you easily do five more on your last set? Then the weight is too light for that rep range."
@@ -96,9 +126,29 @@ tips:
     tr:
       title: "5 tekrar daha"
       body: "Son sette rahatça beş tekrar daha yapabilir miydin? O zaman ağırlık o tekrar aralığı için hafif."
+    film:
+      reviewed: "ea61272a6fa05363"
+      v: 2
+      nr: 35
+      vorm: kort
+      categorie: training
+      haak: { en: "How hard should your *last set* be?", nl: "Hoe zwaar moet je *laatste set* zijn?", de: "Wie hart sollte dein *letzter Satz* sein?", es: "¿Qué tan dura debe ser tu *última serie?*", fr: "À quel point ta *dernière série* doit-elle être dure ?", pt: "Quão dura deve ser a tua *última série?*", tr: "*Son setin* ne kadar zor olmalı?" }
+      dacht: { en: "easy last reps", nl: "makkelijke laatste reps", de: "leichte letzte Wiederholungen", es: "últimas repeticiones fáciles", fr: "dernières reps faciles", pt: "últimas repetições fáceis", tr: "kolay son tekrarlar" }
+      klopt: { en: "slow, hard last reps", nl: "trage, zware laatste reps", de: "langsame, harte letzte Wiederholungen", es: "últimas repeticiones lentas y duras", fr: "dernières reps lentes et dures", pt: "últimas repetições lentas e duras", tr: "yavaş, zor son tekrarlar" }
+      zinnen:
+        uitkomst: { en: "Easily *five more?* Then it's too light.", nl: "Makkelijk *vijf* meer? Dan is het te licht.", de: "Locker *fünf* mehr? Dann ist es zu leicht.", es: "¿*Cinco* más con facilidad? Es demasiado ligero.", fr: "*Cinq* de plus sans effort ? C'est trop léger.", pt: "*Cinco* a mais com facilidade? É demasiado leve.", tr: "Kolayca *beş tekrar* daha? O zaman hafif." }
+      payoff: { en: "Make the weight *heavier.*", nl: "Maak het gewicht *zwaarder.*", de: "Nimm ein *schwereres* Gewicht.", es: "Sube el *peso.*", fr: "Alourdis la *charge.*", pt: "Aumenta o *peso.*", tr: "Ağırlığı *artır.*" }
+      sub: { en: "Until your last reps slow down.", nl: "Tot je laatste reps traag gaan.", de: "Bis deine letzten Wiederholungen langsam werden.", es: "Hasta que las últimas vayan lentas.", fr: "Jusqu'à ce que les dernières soient lentes.", pt: "Até as últimas irem lentas.", tr: "Son tekrarların yavaşlayana kadar." }
+      vakjes:
+        bewijs:
+          ref: 2
+          bron: "advises training with high effort, for example sets that end near failure or with 2 to 3 reps in reserve … the final reps should be slow and hard"
 
   - key: willekeurig-wisselen
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "New exercises"
       body: "Myth: new exercises keep you growing. Swapping often and at random may hold back gains. Planned variation can help."
@@ -120,9 +170,31 @@ tips:
     tr:
       title: "Yeni hareketler"
       body: "Efsane: yeni hareketler büyümeyi sürdürür. Sık ve rastgele değiştirmek frenleyebilir. Planlı çeşitlilik işe yarar."
+    film:
+      reviewed: "f2a0ac9fe75f9e59"
+      v: 2
+      nr: 7
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Constantly new exercises make you *grow more.*", nl: "Steeds nieuwe oefeningen laten je *meer groeien.*", de: "Ständig neue Übungen lassen dich *mehr wachsen.*", es: "Ejercicios nuevos todo el rato te hacen *crecer más.*", fr: "Changer sans cesse d'exercices te fait *plus progresser.*", pt: "Mudar sempre de exercícios faz-te *crescer mais.*", tr: "Sürekli yeni egzersizler seni *daha çok büyütür.*" }
+      dacht: { en: "swap often", nl: "vaak wisselen", de: "oft wechseln", es: "cambiar a menudo", fr: "changer souvent", pt: "mudar muitas vezes", tr: "sık değiştirmek" }
+      klopt: { en: "stick to a plan", nl: "een plan volhouden", de: "bei einem Plan bleiben", es: "seguir un plan", fr: "tenir un plan", pt: "manter um plano", tr: "plana bağlı kalmak" }
+      zinnen:
+        aanloop: { en: "A review of *eight studies* looked at this.", nl: "Een review van *acht studies* keek hiernaar.", de: "Ein Review von *acht Studien* prüfte das.", es: "Una revisión de *ocho estudios* lo miró.", fr: "Une revue de *huit études* a regardé ça.", pt: "Uma revisão de *oito estudos* analisou isto.", tr: "*Sekiz çalışmalık* bir derleme buna baktı." }
+        uitkomst: { en: "Random swapping *may hold back growth.*", nl: "Willekeurig wisselen *kan je groei remmen.*", de: "Zufälliges Wechseln *kann das Wachstum bremsen.*", es: "Cambiar al azar *puede frenar el crecimiento.*", fr: "Changer au hasard *peut freiner la croissance.*", pt: "Mudar ao acaso *pode travar o crescimento.*", tr: "Rastgele değiştirmek *büyümeyi yavaşlatabilir.*" }
+      payoff: { en: "Give a plan *a few months.*", nl: "Geef een plan *een paar maanden.*", de: "Gib einem Plan *ein paar Monate.*", es: "Dale a un plan *unos meses.*", fr: "Laisse à un plan *quelques mois.*", pt: "Dá a um plano *alguns meses.*", tr: "Bir plana *birkaç ay* ver." }
+      sub: { en: "Swap only for a reason, like pain.", nl: "Wissel alleen met reden, zoals pijn.", de: "Wechsle nur mit Grund, etwa bei Schmerz.", es: "Cambia solo con motivo, como dolor.", fr: "Change seulement pour une raison, comme une douleur.", pt: "Muda só com motivo, como dor.", tr: "Sadece nedenle değiştir, örneğin ağrıda." }
+      vakjes:
+        bewijs:
+          ref: 6
+          bron: "A review of eight studies in young men found that varying exercises in a planned way can help, but that swapping exercises too often and at random may actually hold back your progress"
 
   - key: plan-tijd-geven
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "A few months"
       body: "Give a plan that long before you judge it. Change one exercise only for a reason, like pain or no progress."

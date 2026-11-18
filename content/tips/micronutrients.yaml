@@ -3,6 +3,8 @@ emoji: "🍊"
 tips:
   - key: multivitamine-prestatie
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Multivitamin"
       body: "Myth: a multivitamin helps you perform. Vitamin pills only help performance when they fix a deficiency."
@@ -27,6 +29,8 @@ tips:
 
   - key: meer-is-beter
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "More vitamins"
       body: "Myth: more vitamins is better. Beyond your needs there's no extra benefit. The upper limit is a ceiling, not a target."
@@ -51,6 +55,8 @@ tips:
 
   - key: wegplassen
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "12 mg of B6"
       body: "Myth: extra B vitamins just leave in your pee. Too much B6 can damage nerves. 12 mg a day is the adult limit."
@@ -75,6 +81,8 @@ tips:
 
   - key: optellen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "It adds up"
       body: "Upper limits count everything. A multivitamin, a vitamin D tablet and fortified food add to one total."
@@ -99,6 +107,8 @@ tips:
 
   - key: vetoplosbaar
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "A, D, E and K"
       body: "These vitamins are stored in your body. Too much for a long time can build up to toxic levels."
@@ -123,6 +133,8 @@ tips:
 
   - key: antioxidanten-training
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Antioxidants"
       body: "High-dose pills for faster recovery aren't supported. They might even blunt how you adapt to training."
@@ -147,6 +159,8 @@ tips:
 
   - key: betacaroteen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "15 mg"
       body: "Beta-carotene a day or more was linked to lung cancer. If you smoke, avoid supplements that contain it."
@@ -171,6 +185,8 @@ tips:
 
   - key: lang-tekort
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Strict diets"
       body: "Long strict diets or cutting food groups can leave gaps. Get your levels checked instead of guessing."
@@ -195,6 +211,8 @@ tips:
 
   - key: vegan-b12
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "B12"
       body: "Vegan? In the Netherlands you're advised to take vitamin B12, at least enough to reach the daily recommendation."

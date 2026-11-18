@@ -3,6 +3,8 @@ emoji: "🍉"
 tips:
   - key: wat-het-doet
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Nitric oxide"
       body: "Your body turns citrulline into arginine, which makes nitric oxide. That's why it's sold for blood flow."
@@ -27,6 +29,8 @@ tips:
 
   - key: pomp
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Bigger pump"
       body: "Myth: citrulline gives you a bigger pump. No lifting study measured pumps, and muscle swelling didn't change."
@@ -51,6 +55,8 @@ tips:
 
   - key: drie-herhalingen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "3 more reps"
       body: "From 6 to 8 g of citrulline malate before lifting, in a meta-analysis. That's about 6%, a small effect."
@@ -75,6 +81,8 @@ tips:
 
   - key: wisselende-studies
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Hit or miss"
       body: "In three studies, 8 g of citrulline malate gave more reps. Others with the same dose found nothing."
@@ -99,6 +107,8 @@ tips:
 
   - key: malaat-verhouding
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "8 g"
       body: "Of citrulline malate isn't 8 g of citrulline. Products also differed from what makers claimed."
@@ -123,6 +133,8 @@ tips:
 
   - key: boven-en-onderlichaam
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Upper body"
       body: "In the meta-analysis, citrulline did nothing significant for upper-body reps. Lower body was borderline."
@@ -147,6 +159,8 @@ tips:
 
   - key: citrulline-of-malaat
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "The malate"
       body: "It's unclear whether the benefit comes from citrulline itself. What the malate does is largely unknown."
@@ -171,6 +185,8 @@ tips:
 
   - key: geen-maanden
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Months"
       body: "Citrulline studies measured reps on the day. Whether you build more muscle over months wasn't tested."
@@ -195,6 +211,8 @@ tips:
 
   - key: spierpijn
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "72 hours"
       body: "Myth: citrulline means less soreness. In the study that checked, soreness after 10 sets of 10 was higher with it."

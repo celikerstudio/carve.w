@@ -3,6 +3,9 @@ emoji: "🔢"
 tips:
   - key: niet-alleen-8-12
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "8 to 12 reps"
       body: "Myth: only 8 to 12 reps builds muscle. Growth was similar from 30% to 100% of your one-rep max."
@@ -24,9 +27,31 @@ tips:
     tr:
       title: "8-12 tekrar"
       body: "Efsane: sadece 8-12 tekrar kas yapar. Büyüme maksimumun %30'undan %100'üne kadar benzerdi."
+    film:
+      reviewed: "00a044d275dfdfef"
+      v: 2
+      nr: 28
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Only *8 to 12 reps* build muscle.", nl: "Alleen *8 tot 12 herhalingen* bouwt spier.", de: "Nur *8 bis 12 Wiederholungen* bauen Muskeln.", es: "Solo *8 a 12 repeticiones* construyen músculo.", fr: "Seules *8 à 12 reps* font du muscle.", pt: "Só *8 a 12 repetições* constroem músculo.", tr: "Sadece *8-12 tekrar* kas yapar." }
+      dacht: { en: "only 8 to 12 reps", nl: "alleen 8 tot 12 reps", de: "nur 8 bis 12 Wdh.", es: "solo 8 a 12 reps", fr: "seulement 8 à 12 reps", pt: "só 8 a 12 reps", tr: "yalnızca 8-12 tekrar" }
+      klopt: { en: "light and heavy both work", nl: "licht en zwaar werken allebei", de: "30 bis 100% vom Max", es: "30 a 100% del máx.", fr: "30 à 100% du max", pt: "30 a 100% do máx.", tr: "maksimumun %30-100'ü" }
+      zinnen:
+        aanloop: { en: "*137 reviews* compared light with heavy loads.", nl: "*137 reviews* vergeleken lichte met zware gewichten.", de: "*137 Reviews* verglichen leichte mit schweren Gewichten.", es: "*137 revisiones* compararon pesos ligeros y pesados.", fr: "*137 revues* ont comparé charges légères et lourdes.", pt: "*137 revisões* compararam cargas leves e pesadas.", tr: "*137 derleme* hafif ve ağır yükleri karşılaştırdı." }
+        uitkomst: { en: "Growth was *similar,* 30% to 100% of max.", nl: "Groei was *vergelijkbaar,* van 30 tot 100% max.", de: "Das Wachstum war *ähnlich,* 30 bis 100% Max.", es: "Crecimiento *similar* del 30 al 100% máx.", fr: "Croissance *similaire* de 30 à 100% du max.", pt: "Crescimento *semelhante* de 30 a 100% máx.", tr: "Büyüme *benzerdi,* maksimumun %30-100'ünde." }
+      payoff: { en: "Choose weight and reps *to fit your goal.*", nl: "Kies gewicht en reps *naar je doel.*", de: "Wähl Gewicht und Wiederholungen *nach deinem Ziel.*", es: "Elige peso y repeticiones *según tu meta.*", fr: "Choisis poids et reps *selon ton objectif.*", pt: "Escolhe peso e repetições *para o teu objetivo.*", tr: "Ağırlık ve tekrarı *hedefine göre* seç." }
+      sub: { en: "Heavy weights still win for maximum strength.", nl: "Zware gewichten winnen nog voor maximale kracht.", de: "Schwere Gewichte gewinnen weiter bei maximaler Kraft.", es: "Los pesos pesados siguen ganando en fuerza máxima.", fr: "Les charges lourdes gagnent encore pour la force max.", pt: "Cargas pesadas continuam a ganhar em força máxima.", tr: "Maksimum güç için ağır ağırlıklar hâlâ kazanır." }
+      vakjes:
+        bewijs:
+          ref: 1
+          bron: "The 2026 ACSM overview of 137 reviews found that muscle growth did not differ between low loads (30% of your one-rep max) and high loads (100%) … Believing only 8 to 12 builds muscle"
 
   - key: kracht-zwaar
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "80% or more"
       body: "Of your max is what the ACSM names for strength. Heavier loads gave a bigger one-rep max."
@@ -51,6 +76,9 @@ tips:
 
   - key: licht-werkt-ook
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Light weights"
       body: "Myth: light weights don't build muscle. Taken to failure, loads under 60% grew muscle like heavier ones."
@@ -72,9 +100,31 @@ tips:
     tr:
       title: "Hafif ağırlık"
       body: "Efsane: hafif ağırlık kas yapmaz. Tükenişe kadar %60'ın altındaki yükler ağırlar kadar büyüttü."
+    film:
+      reviewed: "8b83add1775a25b3"
+      v: 2
+      nr: 29
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Light weights *don't build muscle.*", nl: "Lichte gewichten *bouwen geen spier.*", de: "Leichte Gewichte *bauen keine Muskeln.*", es: "Los pesos ligeros *no dan músculo.*", fr: "Les charges légères *ne font pas de muscle.*", pt: "Pesos leves *não dão músculo.*", tr: "Hafif ağırlıklar *kas yapmaz.*" }
+      dacht: { en: "light gives less muscle", nl: "licht geeft minder spier", de: "leicht gibt weniger Muskeln", es: "ligero da menos músculo", fr: "léger donne moins de muscle", pt: "leve dá menos músculo", tr: "hafif daha az kas yapar" }
+      klopt: { en: "light to failure: same", nl: "licht tot falen: evenveel", de: "leicht bis Versagen: gleich viel", es: "ligero al fallo: igual", fr: "léger à l'échec : autant", pt: "leve até à falha: igual", tr: "hafif tükenişe: aynı" }
+      zinnen:
+        aanloop: { en: "*21 studies* took every set to failure.", nl: "*21 studies* gingen elke set tot falen.", de: "*21 Studien* trieben jeden Satz bis zum Versagen.", es: "*21 estudios* llevaron cada serie al fallo.", fr: "*21 études* ont poussé chaque série à l'échec.", pt: "*21 estudos* levaram cada série à falha.", tr: "*21 çalışma* her seti tükenişe götürdü." }
+        uitkomst: { en: "Light loads grew *about as much muscle.*", nl: "Lichte gewichten gaven *ongeveer evenveel groei.*", de: "Leichte Gewichte brachten *etwa gleich viel Wachstum.*", es: "Los pesos ligeros dieron *casi el mismo crecimiento.*", fr: "Les charges légères ont donné *à peu près autant.*", pt: "Cargas leves deram *quase o mesmo crescimento.*", tr: "Hafif yükler *neredeyse aynı büyümeyi* sağladı." }
+      payoff: { en: "Take light sets *until they get hard.*", nl: "Neem lichte sets *tot ze zwaar worden.*", de: "Mach leichte Sätze, *bis sie hart werden.*", es: "Haz series ligeras *hasta que cuesten.*", fr: "Fais des séries légères *jusqu'à ce que ça pèse.*", pt: "Faz séries leves *até custarem.*", tr: "Hafif setleri *zorlaşana kadar* sürdür." }
+      sub: { en: "Light here means up to 60% of your max.", nl: "Licht is hier tot 60% van je max.", de: "Leicht heißt hier bis 60 % deines Max.", es: "Ligero aquí es hasta el 60 % de tu máx.", fr: "Léger veut dire ici jusqu'à 60 % du max.", pt: "Leve aqui é até 60 % do teu máx.", tr: "Hafif burada maksimumunun %60'ına kadar." }
+      vakjes:
+        bewijs:
+          ref: 2
+          bron: "A 2017 meta-analysis of 21 studies compared lighter loads (60% of your one-rep max or less) with heavier ones. With every set taken to failure, muscle growth was similar"
 
   - key: licht-maar-zwaar
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "12 of 30"
       body: "Stopping at 12 with a weight you could lift 30 times leaves 18 in the tank. Light works if the last reps are hard."
@@ -99,6 +149,8 @@ tips:
 
   - key: reps-over-12-schatten
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Past 12 reps"
       body: "People got worse at guessing how many reps they had left. On long sets, count honestly."
@@ -123,6 +175,8 @@ tips:
 
   - key: hoge-reps-gewrichten
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "High reps"
       body: "Heavy weights hurt your joints on some lifts? High reps are a fine option there. Just make the set hard."
@@ -147,6 +201,9 @@ tips:
 
   - key: beginnen-8-12
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "Where to start"
       body: "A weight you can lift 8 to 12 times is one place to start. That was the 2009 ACSM advice. Other plans work too."
@@ -171,6 +228,9 @@ tips:
 
   - key: regel-2009
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "2 to 10%"
       body: "Add that after beating your target by 1 or 2 reps, two sessions running. The 2009 ACSM rule, not repeated in 2026."
@@ -195,6 +255,9 @@ tips:
 
   - key: uithouding-onduidelijk
     kind: myth
+    score: 2
+    voor: iedereen
+    doel: [duur]
     en:
       title: "Endurance"
       body: "Myth: light, high reps build endurance best. Training helps endurance, but the data can't show light sets do it better."
@@ -219,6 +282,8 @@ tips:
 
   - key: specificiteit
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Your goal"
       body: "Your body adapts to what you train. Pick weight and reps that fit what you want to get better at."

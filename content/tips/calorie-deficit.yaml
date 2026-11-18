@@ -3,6 +3,9 @@ emoji: "📉"
 tips:
   - key: tempo
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "0.5 to 1%"
       body: "Of your bodyweight a week is a common target to keep muscle. With a lot of fat to lose, you can start faster."
@@ -27,6 +30,9 @@ tips:
 
   - key: langzaam-wint
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "0.7% a week"
       body: "Lifters losing that slowly gained lean mass. Those aiming for 1.4% a week only held on to it."
@@ -51,6 +57,9 @@ tips:
 
   - key: eiwit-als-je-slank-bent
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "2.3 to 3.1 g"
       body: "Protein per kg of fat-free mass may be needed to keep muscle in a deficit, if you're lean and lift."
@@ -75,6 +84,9 @@ tips:
 
   - key: maandag-zwaarder
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Monday"
       body: "Myth: heavier on Monday means you gained. In a study, weight peaked Sunday and Monday and fell during the week."
@@ -96,9 +108,31 @@ tips:
     tr:
       title: "Pazartesi"
       body: "Efsane: pazartesi daha ağır olmak kilo aldın demek. Bir çalışmada kilo pazar ve pazartesi zirve yapıp hafta içi düştü."
+    film:
+      reviewed: "da83175258773739"
+      v: 2
+      nr: 9
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Heavier on Monday means you *gained weight.*", nl: "Zwaarder op maandag betekent *aangekomen.*", de: "Montags schwerer heißt *zugenommen.*", es: "Más pesado el lunes es que has *engordado.*", fr: "Plus lourd le lundi, c'est que tu as *pris du poids.*", pt: "Mais pesado à segunda é porque *engordaste.*", tr: "Pazartesi daha ağırsan *kilo almışsındır.*" }
+      dacht: { en: "really gained", nl: "echt aangekomen", de: "wirklich zugenommen", es: "engordado de verdad", fr: "vraiment pris du poids", pt: "mesmo engordado", tr: "gerçekten kilo almak" }
+      klopt: { en: "a normal weekly swing", nl: "normaal weekritme", de: "normaler Wochenverlauf", es: "oscilación semanal normal", fr: "variation normale de la semaine", pt: "oscilação semanal normal", tr: "normal haftalık dalgalanma" }
+      zinnen:
+        aanloop: { en: "A study tracked the weight of *80 adults.*", nl: "Onderzoek volgde het gewicht van *80 volwassenen.*", de: "Eine Studie verfolgte das Gewicht von *80 Erwachsenen.*", es: "Un estudio siguió el peso de *80 adultos.*", fr: "Une étude a suivi le poids de *80 adultes.*", pt: "Um estudo seguiu o peso de *80 adultos.*", tr: "Bir çalışma *80 yetişkinin* kilosunu izledi." }
+        uitkomst: { en: "Weight peaked Sunday and Monday, then *fell.*", nl: "Gewicht piekte zondag en maandag en *zakte daarna.*", de: "So und Mo am schwersten, *dann sank es.*", es: "El peso subió domingo y lunes y *luego bajó.*", fr: "Le poids culminait dimanche et lundi, puis *baissait.*", pt: "Pesava mais ao domingo e segunda, *depois descia.*", tr: "Kilo pazar-pazartesi zirvedeydi, sonra *düştü.*" }
+      payoff: { en: "Compare *weekly averages,* not single mornings.", nl: "Vergelijk *weekgemiddelden,* geen losse ochtenden.", de: "Vergleiche *Wochenschnitte,* keine einzelnen Morgen.", es: "Compara *medias semanales,* no mañanas sueltas.", fr: "Compare *les moyennes de la semaine,* pas un matin.", pt: "Compara *médias semanais,* não manhãs soltas.", tr: "*Haftalık ortalamalara* bak, tek sabaha değil." }
+      sub: { en: "The authors call that normal.", nl: "De auteurs noemen dat normaal.", de: "Die Autoren nennen das normal.", es: "Los autores lo ven normal.", fr: "Les auteurs trouvent ça normal.", pt: "Os autores dizem que é normal.", tr: "Yazarlar bunu normal buluyor." }
+      vakjes:
+        bewijs:
+          ref: 9
+          bron: "In a study of 80 adults, weight was highest on Sunday and Monday and fell during the week, and the authors call that normal"
 
   - key: stofwisseling-kapot
     kind: myth
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "92 kcal"
       body: "Myth: diets wreck metabolism. In obesity, after 8 weeks on 1,000 kcal, resting burn ended just 92 kcal below forecast."
@@ -123,6 +157,9 @@ tips:
 
   - key: dieetpauze
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "3 weeks on, 1 off"
       body: "Lifters who dieted like that lost about as much fat as nonstop dieters, and felt less hungry."
@@ -147,6 +184,9 @@ tips:
 
   - key: vasten
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "28 trials"
       body: "Myth: fasting burns more fat than a diet. In 28 trials it lost about the same weight and fat as eating less every day."
@@ -168,9 +208,31 @@ tips:
     tr:
       title: "28 çalışma"
       body: "Efsane: oruç diyetten çok yağ yakar. 28 çalışmada her gün az yemekle aşağı yukarı aynı kilo ve yağ kaybettirdi."
+    film:
+      reviewed: "eca4e403c1276565"
+      v: 2
+      nr: 10
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Fasting burns *more fat* than dieting.", nl: "Vasten verbrandt *meer vet* dan lijnen.", de: "Fasten verbrennt *mehr Fett* als eine Diät.", es: "Ayunar quema *más grasa* que hacer dieta.", fr: "Jeûner brûle *plus de gras* qu'un régime.", pt: "Jejuar queima *mais gordura* do que fazer dieta.", tr: "Oruç diyetten *daha çok yağ* yakar." }
+      dacht: { en: "more fat lost", nl: "meer vet kwijt", de: "mehr Fett verloren", es: "más grasa perdida", fr: "plus de gras perdu", pt: "mais gordura perdida", tr: "daha çok yağ kaybı" }
+      klopt: { en: "no more fat lost", nl: "niet meer vet kwijt", de: "nicht mehr Fett verloren", es: "no más grasa perdida", fr: "pas plus de gras perdu", pt: "não mais gordura perdida", tr: "daha fazla yağ kaybı yok" }
+      zinnen:
+        aanloop: { en: "*28 trials* compared fasting with eating less daily.", nl: "*28 studies* vergeleken vasten met dagelijks minder eten.", de: "*28 Studien* verglichen Fasten mit täglich weniger essen.", es: "*28 estudios* compararon ayunar con comer menos a diario.", fr: "*28 études* ont comparé jeûne et manger moins chaque jour.", pt: "*28 estudos* compararam jejum e comer menos.", tr: "*28 çalışma* orucu her gün az yemekle karşılaştırdı." }
+        uitkomst: { en: "Combined, fasting gave *no extra fat loss.*", nl: "Samengenomen gaf vasten *geen extra vetverlies.*", de: "Zusammen brachte Fasten *keinen zusätzlichen Fettverlust.*", es: "En conjunto, ayunar no dio *más pérdida de grasa.*", fr: "Au total, jeûner n'a *pas fait perdre plus de gras.*", pt: "No conjunto, jejuar não deu *mais perda de gordura.*", tr: "Toplamda oruç *ek yağ kaybı* sağlamadı." }
+      payoff: { en: "Pick the way *you can keep up.*", nl: "Kies de manier *die je volhoudt.*", de: "Wähle den Weg, *den du durchhältst.*", es: "Elige la forma *que puedas mantener.*", fr: "Choisis la façon *que tu tiens.*", pt: "Escolhe a forma *que consegues manter.*", tr: "*Sürdürebileceğin* yolu seç." }
+      sub: { en: "Slightly more lean mass did go, though.", nl: "Wel ging er iets meer magere massa af.", de: "Etwas mehr fettfreie Masse ging allerdings verloren.", es: "Eso sí, se perdió algo más de masa magra.", fr: "En revanche, un peu plus de masse maigre est partie.", pt: "Mas perdeu-se um pouco mais de massa magra.", tr: "Yine de biraz daha fazla yağsız kütle gitti." }
+      vakjes:
+        bewijs:
+          ref: 6
+          bron: "A review of 28 trials of time-restricted eating, alternate-day fasting and 5:2 found that, combined, they did not change weight or fat loss compared with continuous restriction"
 
   - key: eiwit-per-maaltijd
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Number of meals"
       body: "In a deficit, protein per meal may matter more than how many meals you eat. Pick a rhythm you can keep."
@@ -195,6 +257,9 @@ tips:
 
   - key: stilstand
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "100 to 200 kcal"
       body: "Cut that much, or add steps, when your weight is flat for 2 to 3 weeks. Then wait before changing more."

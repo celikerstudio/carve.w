@@ -3,6 +3,9 @@ emoji: "🍚"
 tips:
   - key: hoe-groot
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "10 to 20%"
       body: "Above maintenance is enough for a bulk. On 2,800 kcal that's 280 to 560 kcal extra."
@@ -27,6 +30,9 @@ tips:
 
   - key: tempo
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "0.2 to 0.4 kg"
       body: "A week is a good gain rate at 80 kg, for beginners and intermediates. That's 0.25 to 0.5% of bodyweight."
@@ -48,9 +54,30 @@ tips:
     tr:
       title: "0,2-0,4 kg"
       body: "80 kiloda yeni ve orta seviye için iyi haftalık artış. Vücut ağırlığının %0,25-0,5'i."
+    film:
+      reviewed: "565951e83524af83"
+      v: 2
+      nr: 36
+      vorm: kort
+      categorie: training
+      haak: { en: "How fast should you *gain weight?*", nl: "Hoe snel moet je *aankomen?*", de: "Wie schnell solltest du *zunehmen?*", es: "¿Qué tan rápido debes *subir de peso?*", fr: "À quelle vitesse *prendre du poids ?*", pt: "Quão depressa deves *ganhar peso?*", tr: "Ne kadar hızlı *kilo almalısın?*" }
+      dacht: { en: "the faster the better", nl: "hoe sneller, hoe beter", de: "je schneller, desto besser", es: "cuanto más rápido, mejor", fr: "plus vite, mieux c'est", pt: "quanto mais depressa, melhor", tr: "hızlı olan daha iyi" }
+      klopt: { en: "0.25 to 0.5% a week", nl: "0,25 tot 0,5% per week", de: "0,25 bis 0,5% pro Woche", es: "0,25 a 0,5% por semana", fr: "0,25 à 0,5% par semaine", pt: "0,25 a 0,5% por semana", tr: "haftada %0,25-0,5" }
+      zinnen:
+        aanloop: { en: "This is advice for *novice and intermediate lifters.*", nl: "Dit advies is voor *beginners en gevorderden.*", de: "Das ist ein Rat für *Anfänger und Fortgeschrittene.*", es: "Es un consejo para *principiantes e intermedios.*", fr: "C'est un conseil pour *débutants et intermédiaires.*", pt: "É um conselho para *iniciantes e intermédios.*", tr: "Tavsiye *yeni başlayan ve orta seviye* içindir." }
+        uitkomst: { en: "Experts advise *0.25 to 0.5%* bodyweight weekly.", nl: "Experts adviseren *0,25 tot 0,5%* lichaamsgewicht per week.", de: "Experten raten zu *0,25 bis 0,5%* Körpergewicht pro Woche.", es: "Expertos aconsejan *0,25 a 0,5%* del peso semanal.", fr: "Les experts conseillent *0,25 à 0,5%* du poids par semaine.", pt: "Especialistas aconselham *0,25 a 0,5%* do peso semanal.", tr: "Uzmanlar haftalık *%0,25-0,5* kilo artışı öneriyor." }
+      payoff: { en: "Compare your *weekly averages.*", nl: "Vergelijk je *weekgemiddelden.*", de: "Vergleiche deine *Wochendurchschnitte.*", es: "Compara tus *medias semanales.*", fr: "Compare tes *moyennes hebdomadaires.*", pt: "Compara as tuas *médias semanais.*", tr: "*Haftalık ortalamalarını* karşılaştır." }
+      sub: { en: "At 80 kg, that is 0.2 to 0.4 kg.", nl: "Bij 80 kilo is dat 0,2 tot 0,4 kilo.", de: "Bei 80 kg sind das 0,2 bis 0,4 kg.", es: "Con 80 kg son 0,2 a 0,4 kg.", fr: "À 80 kg, ça fait 0,2 à 0,4 kg.", pt: "Com 80 kg são 0,2 a 0,4 kg.", tr: "80 kg'da bu 0,2-0,4 kg eder." }
+      vakjes:
+        bewijs:
+          ref: 5
+          bron: "A narrative review for natural bodybuilders recommends about 0.25 to 0.5% of bodyweight a week for novice and intermediate lifters … For an 80 kg person that is 0.2 to 0.4 kg a week"
 
   - key: zoveel-mogelijk
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "All you can eat"
       body: "Myth: eat as much as you can. A big surplus raises the risk of extra fat, and that has to come off later."
@@ -75,6 +102,9 @@ tips:
 
   - key: groter-overschot
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Bigger surplus"
       body: "Myth: a bigger surplus builds more muscle. In trained lifters, muscle didn't clearly differ. Fat gain did."
@@ -99,6 +129,9 @@ tips:
 
   - key: beginners-meer
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "2.9 kg"
       body: "Lean mass gained by untrained people eating about 2,000 kcal extra a day for 8 weeks. Fat: only 0.2 kg."
@@ -123,6 +156,8 @@ tips:
 
   - key: weegschaal-staat-stil
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "432 kcal"
       body: "Stored out of 1,000 extra a day, in one study. Most of the rest went into moving more."
@@ -147,6 +182,8 @@ tips:
 
   - key: eiwit-in-overschot
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "4.0 kg"
       body: "Lean mass gained in a surplus on high protein. On very little protein, people lost 0.7 kg. Fat gain was equal."
@@ -171,6 +208,9 @@ tips:
 
   - key: zonder-overschot
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "No surplus"
       body: "Myth: no surplus, no muscle. People have gained muscle in a deficit, more often beginners and those with overweight."
@@ -195,6 +235,9 @@ tips:
 
   - key: wanneer-stoppen
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "When to stop"
       body: "When your weight rises faster than planned for weeks, or the fat bothers you. Then eat at maintenance or below."

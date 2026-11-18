@@ -3,6 +3,8 @@ emoji: "🕒"
 tips:
   - key: cafeine-voor-training
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "30 to 60 minutes"
       body: "Before you lift is when to take caffeine. Its effect depends on timing."
@@ -27,6 +29,8 @@ tips:
 
   - key: geen-late-stimulanten
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Morning or midday"
       body: "Keep caffeine and pre-workout then. Taken late, they cost you sleep."
@@ -51,6 +55,8 @@ tips:
 
   - key: creatine-elke-dag
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Any time"
       body: "Creatine fills up your stores, so the hour doesn't matter. Taking it every day does."
@@ -75,6 +81,8 @@ tips:
 
   - key: precisie
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Exact timing"
       body: "Myth: supplement timing must be exact. For most staples, taking them consistently matters more."
@@ -99,6 +107,8 @@ tips:
 
   - key: vitamine-d-met-vet
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "With a meal"
       body: "Take vitamin D with a meal that has some fat in it. That's an easy anchor to remember it."
@@ -123,6 +133,8 @@ tips:
 
   - key: melatonine-voor-bed
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Before bed"
       body: "Using melatonin? Take it about 30 to 60 minutes before you go to bed."
@@ -147,6 +159,8 @@ tips:
 
   - key: beta-alanine-verdelen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Split it"
       body: "Take beta-alanine in several doses, every day. Skipping days stops your muscles from filling up."
@@ -171,6 +185,8 @@ tips:
 
   - key: elektrolyten
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Long sessions"
       body: "Electrolytes belong with long sessions or training in the heat. That's when they're worth it."

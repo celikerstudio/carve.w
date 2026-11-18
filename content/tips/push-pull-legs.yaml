@@ -3,6 +3,8 @@ emoji: "🔄"
 tips:
   - key: wat-is-het
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "3 to 6 days"
       body: "Push is chest, shoulders, triceps. Pull is back and biceps. Then legs. Run it 3 to 6 days a week."
@@ -27,6 +29,8 @@ tips:
 
   - key: twee-rondes
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Twice through"
       body: "Run push, pull, legs twice in 8 to 10 days, or over 6 days, and each muscle gets trained about twice."
@@ -51,6 +55,8 @@ tips:
 
   - key: lichtere-dag
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "5 or 6 days"
       body: "A week? Run push, pull, legs twice over and make one of those days lighter."
@@ -75,6 +81,8 @@ tips:
 
   - key: niet-elke-sessie-falen
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "To failure"
       body: "Myth: every PPL session goes to failure. That wrecks your recovery by midweek. Leave 1 to 3 reps on most sets."
@@ -99,6 +107,8 @@ tips:
 
   - key: push-moeheid
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Push, then pull"
       body: "Hard pressing can drag down your pulling the next day, and vice versa. Set effort so one day doesn't spoil the next."
@@ -123,6 +133,8 @@ tips:
 
   - key: schouders-triceps
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Shoulders"
       body: "On PPL, count sets per muscle. Shoulders and triceps are the ones that easily get overloaded."
@@ -147,6 +159,8 @@ tips:
 
   - key: techniek-niet-na-zware-dag
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Technical lifts"
       body: "Keep them away from the day after a very hard session, and avoid back-to-back max efforts on the same joints."

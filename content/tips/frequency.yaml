@@ -3,6 +3,8 @@ emoji: "🔁"
 tips:
   - key: minimaal-twee-keer
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "2 times a week"
       body: "Train every major muscle group hard at least that often, the ACSM advises. Beginners and experienced alike."
@@ -27,6 +29,8 @@ tips:
 
   - key: zes-dagen
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "6 days"
       body: "Myth: you need to train six days a week. With equal weekly sets, 1 day or 5+ days made no difference to growth."
@@ -48,9 +52,30 @@ tips:
     tr:
       title: "6 gün"
       body: "Efsane: haftada altı gün çalışmalısın. Haftalık set aynıyken 1 ya da 5'ten fazla gün büyümede fark etmedi."
+    film:
+      reviewed: "bc762ddc1e55db1c"
+      v: 2
+      nr: 18
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "More days means *more muscle.*", nl: "Meer dagen betekent *meer spier.*", de: "Mehr Tage bedeuten *mehr Muskeln.*", es: "Más días significan *más músculo.*", fr: "Plus de jours donne *plus de muscle.*", pt: "Mais dias dão *mais músculo.*", tr: "Daha çok gün *daha çok kas* demektir." }
+      dacht: { en: "more days, more muscle", nl: "meer dagen, meer spier", de: "mehr Tage, mehr Muskeln", es: "más días, más músculo", fr: "plus de jours, plus de muscle", pt: "mais dias, mais músculo", tr: "çok gün, çok kas" }
+      klopt: { en: "same sets, same muscle", nl: "zelfde sets, zelfde spier", de: "gleiche Sätze, gleiche Muskeln", es: "mismas series, mismo músculo", fr: "mêmes séries, même muscle", pt: "mesmas séries, mesmo músculo", tr: "aynı set, aynı kas" }
+      zinnen:
+        aanloop: { en: "The ACSM compared *1 day* with 5+ days.", nl: "De ACSM vergeleek *1 dag* met 5+ dagen.", de: "Das ACSM verglich *1 Tag* mit 5+ Tagen.", es: "El ACSM comparó *1 día* con 5+ días.", fr: "L'ACSM a comparé *1 jour* et 5+ jours.", pt: "O ACSM comparou *1 dia* com 5+ dias.", tr: "ACSM *1 günü* 5+ günle karşılaştırdı." }
+        uitkomst: { en: "With the same sets, growth *didn't differ.*", nl: "Bij gelijke sets: *geen verschil* in groei.", de: "Bei gleichen Sätzen: *kein Unterschied* im Wachstum.", es: "Con las mismas series: *sin diferencia* en crecimiento.", fr: "À séries égales : *aucune différence* de croissance.", pt: "Com as mesmas séries: *sem diferença* no crescimento.", tr: "Aynı setlerle büyümede *fark yoktu.*" }
+      payoff: { en: "Count your *sets per week.*", nl: "Tel je *sets per week.*", de: "Zähl deine *Sätze pro Woche.*", es: "Cuenta tus *series por semana.*", fr: "Compte tes *séries par semaine.*", pt: "Conta as tuas *séries por semana.*", tr: "*Haftalık setlerini* say." }
+      sub: { en: "Minimum: twice a week, all major muscles.", nl: "Minimum: twee keer per week, alle grote spieren.", de: "Minimum: zweimal pro Woche, alle großen Muskeln.", es: "Mínimo: dos veces por semana, todos los músculos grandes.", fr: "Minimum : deux fois par semaine, tous les gros muscles.", pt: "Mínimo: duas vezes por semana, todos os músculos grandes.", tr: "En az: haftada iki kez, tüm büyük kaslar." }
+      vakjes:
+        bewijs:
+          ref: 1
+          bron: "For muscle growth, 1 day versus more than 5 days a week made no difference when total volume was equal"
 
   - key: twee-betekenissen
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "3 sessions"
       body: "Of full body train your legs three times a week. Three days of push, pull and legs train them once."
@@ -75,6 +100,8 @@ tips:
 
   - key: geen-niveaus-meer
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "2 to 3 days"
       body: "For beginners, 4 to 5 for advanced: the ACSM split from 2009. The 2026 position stand drops it."
@@ -99,6 +126,9 @@ tips:
 
   - key: twee-keer-per-spier
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Twice per muscle"
       body: "Myth: hit each muscle twice a week. It works, but at equal volume it doesn't beat once. Pick what fits."
@@ -123,6 +153,8 @@ tips:
 
   - key: kracht-en-volume
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "More days"
       body: "Strength rose with frequency in a 2018 meta-analysis, but not significantly at equal volume. Mostly untrained people."
@@ -147,6 +179,8 @@ tips:
 
   - key: kracht-op-een-lift
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Newer analysis"
       body: "Found strength still rose with frequency at equal volume, less per extra day. That goes against earlier findings."
@@ -171,6 +205,8 @@ tips:
 
   - key: split-wisselen
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "New split"
       body: "Myth: a new split fixes a plateau. At equal volume, frequency barely mattered. Check sets, effort and recovery."
@@ -195,6 +231,8 @@ tips:
 
   - key: dagen-die-je-volhoudt
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Fewer days"
       body: "That you actually train beat a plan you can't keep. Start from what you can do for months."
@@ -219,6 +257,8 @@ tips:
 
   - key: te-lange-training
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Long sessions"
       body: "Last exercises suffering because the session runs so long? Spread your sets over more days."

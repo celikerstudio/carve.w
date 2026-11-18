@@ -3,6 +3,8 @@ emoji: "🍺"
 tips:
   - key: per-week
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "2 drinks a week"
       body: "Or fewer counts as low risk in Canadian guidance. From 7 a week, the risk keeps rising."
@@ -27,6 +29,8 @@ tips:
 
   - key: per-avond
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "More than 2"
       body: "Standard drinks in one sitting raise your risk of harm, like injuries, says the Canadian guidance."
@@ -51,6 +55,9 @@ tips:
 
   - key: eiwit-redt-niet
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "24% less"
       body: "Myth: protein cancels out a binge. In a small study, heavy drinking after training still cut muscle building 24%."
@@ -75,6 +82,8 @@ tips:
 
   - key: een-of-twee
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "One or two drinks"
       body: "Studies on alcohol and muscle used heavy doses. None of them tested one or two drinks."
@@ -99,6 +108,8 @@ tips:
 
   - key: kracht-en-spierpijn
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Strength"
       body: "Myth: drinking after training saps your strength. In most small studies it didn't, even at heavy doses. Two did."
@@ -123,6 +134,8 @@ tips:
 
   - key: standaardglas-canada
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "13.45 g"
       body: "Pure alcohol in a Canadian standard drink. That's a 341 ml beer at 5% or a 142 ml glass of wine at 12%."
@@ -147,6 +160,8 @@ tips:
 
   - key: gram-per-land
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "8 to 20 g"
       body: "Pure alcohol in one standard drink, depending on the country. Check the grams before comparing with any limit."
@@ -171,6 +186,8 @@ tips:
 
   - key: glas-is-geen-glas
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "A big pour"
       body: "Myth: a glass of wine is one drink. A bigger pour or a stronger wine counts as more than one."
@@ -195,6 +212,8 @@ tips:
 
   - key: nul-is-veiligst
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Zero"
       body: "No alcohol is safest when you drive, use machinery or take medicine that interacts with it."

@@ -3,6 +3,8 @@ emoji: "🎚️"
 tips:
   - key: twee-betekenissen
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "How heavy"
       body: "Myth: intensity means how heavy the weight is. It can also mean how close to failure you end a set."
@@ -27,6 +29,9 @@ tips:
 
   - key: beginners-niet-tot-falen
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "Beginners"
       body: "Myth: beginners must train close to failure. Experts say novices grow well without it. The need grows with experience."
@@ -51,6 +56,8 @@ tips:
 
   - key: niet-te-makkelijk
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Too easy"
       body: "You don't need failure, but the ACSM still asks for high effort. Ending sets far from hard is a common mistake."
@@ -75,6 +82,8 @@ tips:
 
   - key: kracht-2009
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "60% of 1RM"
       body: "Gave novices the most strength in data the ACSM cited in 2009, 80% trained lifters. The 2026 stand replaced that."
@@ -99,6 +108,8 @@ tips:
 
   - key: gemiddeld-gewicht
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Moderate loads"
       body: "For most of your sets, they may be the more practical choice for muscle growth, experts on athletes say."

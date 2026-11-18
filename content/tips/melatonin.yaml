@@ -3,6 +3,8 @@ emoji: "🌙"
 tips:
   - key: een-mg
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "1 mg"
       body: "Of melatonin close to bedtime helps you fall asleep faster, EFSA found. That's the condition it set."
@@ -27,6 +29,8 @@ tips:
 
   - key: zeven-minuten
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "7 minutes"
       body: "Myth: melatonin knocks you out fast. People with sleep disorders fell asleep about that much faster than on placebo."
@@ -51,6 +55,8 @@ tips:
 
   - key: meer-is-niet-beter
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Above 5 mg"
       body: "Myth: more melatonin works better. For jet lag, higher doses work no better. EFSA says 0.5 to 5 mg."
@@ -75,6 +81,8 @@ tips:
 
   - key: jetlag
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Jet lag"
       body: "Melatonin at 0.5 to 5 mg near bedtime on travel day and the first days after reduces it, EFSA found."
@@ -99,6 +107,8 @@ tips:
 
   - key: vijf-tijdzones
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "5 time zones"
       body: "Or more? Melatonin at bedtime at your destination reduced jet lag in 9 of 10 trials."
@@ -123,6 +133,8 @@ tips:
 
   - key: verkeerd-moment
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Morning dose"
       body: "Taken early in the day, melatonin can make you sleepy and slow how fast you adjust to local time."
@@ -147,6 +159,8 @@ tips:
 
   - key: geen-oplossing-voor-routine
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Bad sleep"
       body: "Myth: melatonin fixes bad sleep. Not if your routine is the cause. Late caffeine and screens still cost you sleep."
@@ -171,6 +185,8 @@ tips:
 
   - key: epilepsie-warfarine
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Warfarin"
       body: "On it, or epileptic? Case reports suggest melatonin may harm you. Ask a doctor first, also if pregnant."
@@ -195,6 +211,8 @@ tips:
 
   - key: elke-nacht
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Every night"
       body: "Occasional short-term use seems safe. For weeks or months every night, ask a doctor."
@@ -219,6 +237,8 @@ tips:
 
   - key: autorijden
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Driving"
       body: "Don't drive or use machinery until you know how melatonin affects you."

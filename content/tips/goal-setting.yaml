@@ -3,6 +3,8 @@ emoji: "🎯"
 tips:
   - key: doelen-werken
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "45 studies"
       body: "Programs built around activity goals got people moving more than groups without goals."
@@ -27,6 +29,8 @@ tips:
 
   - key: doel-alleen
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Just a goal"
       body: "Myth: setting a goal is enough. On its own it had a small effect. Planning and tracking turn it into action."
@@ -51,6 +55,8 @@ tips:
 
   - key: moeilijk-doel
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "A hard goal"
       body: "Goal setting worked best when the goal was difficult, a broad meta-analysis found."
@@ -75,6 +81,8 @@ tips:
 
   - key: groot-doel-kleine-stap
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "A few months"
       body: "Set a goal that far out that really challenges you. Make this week's step one you expect to manage."
@@ -99,6 +107,8 @@ tips:
 
   - key: smart
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "SMART"
       body: "Myth: a goal has to be SMART. A review found the acronym isn't based on evidence. A clear, measurable goal still helps."
@@ -123,6 +133,8 @@ tips:
 
   - key: wanneer-waar-hoe
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "When, where, how"
       body: "Planning those helped people be active, in 35 trials. Adding a plan for setbacks did no better."
@@ -147,6 +159,8 @@ tips:
 
   - key: plannen-en-stappentellers
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Step counters"
       body: "In the few planning trials that used them, the effect was small and not significant. Most used questionnaires."
@@ -171,6 +185,8 @@ tips:
 
   - key: vooruitgang-bijhouden
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "138 studies"
       body: "Monitoring progress helped people reach goals. More so when they wrote it down or shared it."
@@ -195,6 +211,8 @@ tips:
 
   - key: een-of-twee
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "1 or 2 goals"
       body: "Too many at once is a common mistake. Pick the one or two that matter most and plan those well."

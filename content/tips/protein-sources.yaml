@@ -3,6 +3,8 @@ emoji: "🥚"
 tips:
   - key: leucine-schakelaar
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "1 to 3 g"
       body: "Leucine in a meal switches on muscle building. 20 to 40 g of protein from a good source gets you there."
@@ -27,6 +29,8 @@ tips:
 
   - key: geen-leucine-los
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Leucine pills"
       body: "Myth: a leucine supplement builds muscle. You need the other essential amino acids too. Get it from good protein."
@@ -51,6 +55,9 @@ tips:
 
   - key: soja-net-als-melk
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Soy"
       body: "Myth: you can't build muscle on plant protein. Vegans on soy gained as much as whey eaters in a 12-week study."
@@ -75,6 +82,8 @@ tips:
 
   - key: kracht-plantaardig
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "30 trials"
       body: "Myth: plant protein makes you weaker. Muscle gains were slightly lower with most plant protein, strength the same."
@@ -99,6 +108,8 @@ tips:
 
   - key: eieren
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "6 g"
       body: "Of protein in one large egg. Three eggs give you 18 g."
@@ -120,9 +131,106 @@ tips:
     tr:
       title: "6 g"
       body: "Büyük bir yumurtada bu kadar protein var. Üç yumurta 18 g eder."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "How much protein is in *an egg?*"
+            nl: "Hoeveel eiwit zit er in *een ei?*"
+            de: "Wie viel Eiweiß steckt in *einem Ei?*"
+            es: "¿Cuánta proteína tiene *un huevo?*"
+            fr: "Combien de protéines dans *un œuf ?*"
+            pt: "Quanta proteína tem *um ovo?*"
+            tr: "*Bir yumurtada* ne kadar protein var?"
+        - type: figure
+          lead:
+            en: "One large egg"
+            nl: "Eén groot ei"
+            de: "Ein großes Ei"
+            es: "Un huevo grande"
+            fr: "Un gros œuf"
+            pt: "Um ovo grande"
+            tr: "Büyük bir yumurta"
+          value: "6"
+          label:
+            en: "grams of protein"
+            nl: "gram eiwit"
+            de: "Gramm Eiweiß"
+            es: "gramos de proteína"
+            fr: "grammes de protéines"
+            pt: "gramas de proteína"
+            tr: "gram protein"
+          source: "One large egg has 6 g of protein."
+          ref: 1
+        - type: compare
+          lead:
+            en: "Make it three"
+            nl: "Maak er drie van"
+            de: "Nimm drei"
+            es: "Que sean tres"
+            fr: "Prends-en trois"
+            pt: "Faz três"
+            tr: "Üç yap"
+          unit: "g"
+          items:
+            - value: 6
+              label:
+                en: "1 egg"
+                nl: "1 ei"
+                de: "1 Ei"
+                es: "1 huevo"
+                fr: "1 œuf"
+                pt: "1 ovo"
+                tr: "1 yumurta"
+            - value: 18
+              highlight: true
+              label:
+                en: "3 eggs"
+                nl: "3 eieren"
+                de: "3 Eier"
+                es: "3 huevos"
+                fr: "3 œufs"
+                pt: "3 ovos"
+                tr: "3 yumurta"
+          caption:
+            en: "A good start for a meal, add more for a full one."
+            nl: "Een goed begin voor een maaltijd, vul aan voor een volle."
+            de: "Ein guter Start für eine Mahlzeit, ergänze für eine volle."
+            es: "Un buen comienzo para una comida, añade más para una completa."
+            fr: "Un bon début de repas, complète pour un repas entier."
+            pt: "Um bom começo de refeição, junta mais para uma completa."
+            tr: "Öğün için iyi bir başlangıç, tam öğün için ekle."
+          source: "One large egg has 6 g of protein. Three eggs give you 18 g"
+          ref: 1
+        - type: checklist
+          items:
+            - en: "Boiled as a snack"
+              nl: "Gekookt als snack"
+              de: "Gekocht als Snack"
+              es: "Cocido como tentempié"
+              fr: "Dur en collation"
+              pt: "Cozido como lanche"
+              tr: "Haşlanmış atıştırmalık"
+            - en: "Omelette at breakfast"
+              nl: "Omelet bij het ontbijt"
+              de: "Omelett zum Frühstück"
+              es: "Tortilla en el desayuno"
+              fr: "Omelette au petit-déj"
+              pt: "Omelete ao pequeno-almoço"
+              tr: "Kahvaltıda omlet"
+            - en: "Through your salad"
+              nl: "Door je salade"
+              de: "In den Salat"
+              es: "En tu ensalada"
+              fr: "Dans ta salade"
+              pt: "Na tua salada"
+              tr: "Salatana"
 
   - key: leucine-per-bron
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "11%"
       body: "Of whey protein is leucine, egg 8.6% and meat 8%. So 25 g of protein from meat gives about 2 g of leucine."
@@ -147,6 +255,8 @@ tips:
 
   - key: plantaardig-verschilt
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "21 vs 43%"
       body: "Essential amino acids in oat, lupin or wheat protein against whey. Plant blends can come close to animal protein."
@@ -171,6 +281,9 @@ tips:
 
   - key: grotere-portie-plantaardig
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [50plus]
     en:
       title: "60 g"
       body: "Of wheat protein raised muscle building in older men, where 35 g fell short of casein. Plant-based? Go bigger."
@@ -195,6 +308,8 @@ tips:
 
   - key: eten-of-shake
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Whole foods"
       body: "Build meals around them for vitamins and minerals, like iron and B12 from meat. Use a shake to close a gap."

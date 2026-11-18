@@ -3,6 +3,8 @@ emoji: "🍕"
 tips:
   - key: een-beste-dieet
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "One best diet"
       body: "Myth: there's one best diet. Low-fat, low-carb, keto and everything between work about equally. Pick one you can keep."
@@ -24,9 +26,30 @@ tips:
     tr:
       title: "En iyi diyet"
       body: "Efsane: tek bir en iyi diyet var. Az yağlı, düşük karbonhidratlı, keto aşağı yukarı aynı. Sürdürebildiğini seç."
+    film:
+      reviewed: "e361091aa88b3ded"
+      v: 2
+      nr: 17
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "There is *one best diet.*", nl: "Er is *één beste dieet.*", de: "Es gibt *die eine beste Diät.*", es: "Hay *una dieta mejor* que todas.", fr: "Il existe *un seul meilleur régime.*", pt: "Há *uma dieta melhor* que todas.", tr: "Tek bir *en iyi diyet* vardır." }
+      dacht: { en: "one best diet", nl: "één beste dieet", de: "eine beste Diät", es: "una dieta mejor", fr: "un seul meilleur régime", pt: "uma dieta melhor", tr: "tek en iyi diyet" }
+      klopt: { en: "many work equally well", nl: "veel werken even goed", de: "viele wirken gleich gut", es: "varias funcionan igual", fr: "plusieurs marchent pareil", pt: "várias funcionam igual", tr: "çoğu aynı işe yarar" }
+      zinnen:
+        aanloop: { en: "*609 adults* tried low-fat or low-carb.", nl: "*609 volwassenen* probeerden vetarm of koolhydraatarm.", de: "*609 Erwachsene* probierten Low Fat oder Low Carb.", es: "*609 adultos* probaron baja en grasa o en carbohidratos.", fr: "*609 adultes* ont testé low fat ou low carb.", pt: "*609 adultos* experimentaram pouca gordura ou poucos hidratos.", tr: "*609 yetişkin* az yağlı ile az karbonhidratlıyı denedi." }
+        uitkomst: { en: "After a year, both lost *about the same.*", nl: "Na een jaar verloren ze *ongeveer evenveel.*", de: "Nach einem Jahr verloren beide *etwa gleich viel.*", es: "Al año, ambos perdieron *casi lo mismo.*", fr: "Après un an, perte *à peu près égale.*", pt: "Após um ano, ambos perderam *quase o mesmo.*", tr: "Bir yıl sonra *neredeyse aynı kadar* kilo verdiler." }
+      payoff: { en: "Pick the one *you can keep.*", nl: "Kies het dieet dat *je volhoudt.*", de: "Wähl die Diät, die *du durchhältst.*", es: "Elige la que *puedas mantener.*", fr: "Prends celui que *tu tiens.*", pt: "Escolhe a que *aguentas.*", tr: "*Sürdürebildiğini* seç." }
+      sub: { en: "Long-term success depends on sticking with it.", nl: "Succes op lange termijn hangt af van volhouden.", de: "Langfristiger Erfolg hängt vom Durchhalten ab.", es: "El éxito a largo plazo depende de mantenerlo.", fr: "Le succès à long terme dépend de la constance.", pt: "O sucesso a longo prazo depende de manter.", tr: "Uzun vadeli başarı sürdürmeye bağlıdır." }
+      vakjes:
+        bewijs:
+          ref: 2
+          bron: "609 adults with overweight or obesity followed either a healthy low-fat or a healthy low-carbohydrate diet for 12 months. They lost 5.3 and 6.0 kg, a difference that was not significant"
 
   - key: flexibel-niet-beter
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "2.3 vs 3.2 kg"
       body: "Myth: flexible dieting beats a meal plan. Lifters lost 2.3 kg fat flexibly and 3.2 kg on a plan. No real difference."
@@ -51,6 +74,8 @@ tips:
 
   - key: alles-past
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Anything goes"
       body: "Myth: if it fits, anything goes. Calories decide fat loss, and what you eat changes how much you end up eating."
@@ -75,6 +100,9 @@ tips:
 
   - key: ultrabewerkt-500-kcal
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "500 kcal"
       body: "More a day on ultra-processed food, without feeling hungrier. People gained 0.9 kg in two weeks."
@@ -99,6 +127,8 @@ tips:
 
   - key: schema-en-uitval
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "A fixed plan"
       body: "May be easier because it takes the planning away. In one trial, slightly more people quit flexible dieting."
@@ -123,6 +153,8 @@ tips:
 
   - key: strenge-regels
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Strict rules"
       body: "Rigid food rules went with more binge eating and a higher BMI. A link, not proof that the rules cause it."
@@ -147,6 +179,8 @@ tips:
 
   - key: macro-obsessie
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Macros on the dot"
       body: "Chasing exact macro targets can itself turn into an unhealthy relationship with food, researchers warn."
@@ -171,6 +205,9 @@ tips:
 
   - key: bijhouden-helpt
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "22 studies"
       body: "People who logged food, exercise or weight lost more. Weak evidence, but the link kept showing up."
@@ -195,6 +232,9 @@ tips:
 
   - key: tellen-zonder-gedoe
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Tired of counting"
       body: "Track only protein and calories, or track for a few weeks until you can estimate portions."

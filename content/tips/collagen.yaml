@@ -3,6 +3,8 @@ emoji: "🦴"
 tips:
   - key: wat-is-collageen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "A third"
       body: "Of all the protein in your body is collagen. It's also most of the dry weight of your tendons."
@@ -27,6 +29,9 @@ tips:
 
   - key: geen-spiereiwit
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "30 g"
       body: "Myth: collagen builds muscle like whey. It lacks tryptophan, and 30 g built less muscle than 30 g of whey."
@@ -51,6 +56,8 @@ tips:
 
   - key: huid
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "2.5 g a day"
       body: "Of one collagen product for 8 weeks: EFSA found no better skin shown. That's one product, not all of them."
@@ -75,6 +82,8 @@ tips:
 
   - key: gewrichten
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "5 or 10 g"
       body: "A day for 3 to 6 months eased joint pain in five small trials. The European regulator wasn't convinced."
@@ -99,6 +108,8 @@ tips:
 
   - key: placebo-ook
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "24 weeks"
       body: "Of 10 g collagen a day: joint pain fell in student athletes, but on placebo too. No real difference."
@@ -123,6 +134,8 @@ tips:
 
   - key: pezen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "3 of 4 studies"
       body: "Saw thicker tendons with collagen than with placebo, alongside heavy training. So: maybe."
@@ -147,6 +160,8 @@ tips:
 
   - key: dosis-pezen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "15 to 30 g"
       body: "Collagen with at least 50 mg of vitamin C, reviewers suggest for tendons. A suggestion, not a tested plan."
@@ -171,6 +186,8 @@ tips:
 
   - key: kracht
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Stronger"
       body: "Myth: collagen makes you stronger. In six trials, training raised strength and collagen added nothing."
@@ -195,6 +212,8 @@ tips:
 
   - key: artrose
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Arthritis"
       body: "The joint review left out people with osteoarthritis. So it can't tell you whether collagen helps there."

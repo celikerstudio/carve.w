@@ -3,6 +3,8 @@ emoji: "🏠"
 tips:
   - key: geen-reistijd
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "No commute"
       body: "A home gym saves the trip. That means fewer skipped sessions, which helps you stay consistent."
@@ -27,6 +29,8 @@ tips:
 
   - key: de-basis
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "The basics"
       body: "Adjustable dumbbells or a barbell, a bench, a rack with safeties and bands. A pull-up bar and mats come next."
@@ -51,6 +55,8 @@ tips:
 
   - key: veiligheden
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Safeties"
       body: "Use your rack's safeties for heavy lifts. Skipping them is a common home gym mistake."
@@ -75,6 +81,8 @@ tips:
 
   - key: niet-te-veel-kopen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Buy it later"
       body: "Overbuying niche gear before you use the basics is a common mistake. Add items when you clearly need them."
@@ -99,6 +107,8 @@ tips:
 
   - key: trainen-met-wat-je-hebt
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "What you've got"
       body: "Build your plan around your tools: dumbbell presses and rows, goblet squats or front squats."
@@ -123,6 +133,8 @@ tips:
 
   - key: vanzelf-volhouden
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Consistency"
       body: "Myth: a home gym keeps you consistent by itself. The convenience helps, but set fixed training times anyway."
@@ -147,6 +159,8 @@ tips:
 
   - key: opgeruimd
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Keep it tidy"
       body: "A cluttered space makes starting harder. Keep your corner organised so it's ready when you are."

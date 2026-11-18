@@ -3,6 +3,8 @@ emoji: "🔬"
 tips:
   - key: negen-aminozuren
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "9 amino acids"
       body: "Your body can't make these, the EAAs. Even without a protein meal they can start muscle building."
@@ -27,6 +29,8 @@ tips:
 
   - key: dosis-als-nodplan
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "10 to 15 g"
       body: "Of EAAs can fill in when you can't get protein for a few hours around training."
@@ -51,6 +55,8 @@ tips:
 
   - key: beter-dan-eiwit
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Better than protein"
       body: "Myth: EAAs beat whole protein. Food or whey stays the first choice. EAAs are a backup."
@@ -75,6 +81,8 @@ tips:
 
   - key: al-genoeg-eiwit
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Paying twice"
       body: "Already eat enough protein? Then EAAs add little, and you're mostly paying twice."
@@ -99,6 +107,8 @@ tips:
 
   - key: verzadiging
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Not filling"
       body: "EAAs miss what a real protein meal gives you, like feeling full. One reason food stays the better base."
@@ -123,6 +133,8 @@ tips:
 
   - key: koolhydraten-eerst
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Carbs first"
       body: "For performance, carbs and electrolytes help more directly than EAAs. Don't skip them for a shake."

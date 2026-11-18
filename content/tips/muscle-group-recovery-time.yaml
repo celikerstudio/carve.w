@@ -3,6 +3,8 @@ emoji: "🌱"
 tips:
   - key: een-tot-drie-dagen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "24 to 72 hours"
       body: "Most muscles recover in that time between hard sessions. Volume, intensity and you decide where."
@@ -27,6 +29,9 @@ tips:
 
   - key: twee-tot-drie-keer
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "2 to 3 times"
       body: "A week per muscle, 10 to 20 sets in total. Adjust if soreness or performance lags."
@@ -51,6 +56,8 @@ tips:
 
   - key: wat-herstel-vertraagt
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Slower recovery"
       body: "More volume, heavy lowering work and exercises you're not used to all make a muscle need longer."
@@ -75,6 +82,8 @@ tips:
 
   - key: wat-herstel-versnelt
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "7 to 9 hours"
       body: "Of sleep, enough protein and better conditioning all shorten how long a muscle needs."
@@ -99,6 +108,8 @@ tips:
 
   - key: een-keer-per-week-alles
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Once a week"
       body: "Myth: one huge session per muscle is best. It leaves you fatigued for long. Spread it over 2 to 3 sessions."
@@ -123,6 +134,8 @@ tips:
 
   - key: nog-moe-of-al-fris
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Still sore"
       body: "And weaker lifts lingering? Cut sets per session or add rest. Fresh too soon? Do a bit more per session."
@@ -147,6 +160,8 @@ tips:
 
   - key: signalen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Bar speed"
       body: "Soreness, bar speed and how hard a set feels tell you whether to space a muscle's sessions further apart."
@@ -171,6 +186,8 @@ tips:
 
   - key: niet-meer-sets
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "More sets"
       body: "Myth: lagging behind? Just add sets. Not if recovery is the problem. Fix sleep and food first."

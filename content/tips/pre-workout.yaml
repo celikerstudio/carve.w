@@ -3,6 +3,8 @@ emoji: "🫙"
 tips:
   - key: cafeine-doet-het-werk
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Caffeine"
       body: "Does most of the work in a pre-workout. Products with it improve both strength and endurance performance."
@@ -27,6 +29,8 @@ tips:
 
   - key: een-schep-250-mg
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "250 mg"
       body: "Caffeine in the average scoop. That's more than the 200 mg single dose seen as safe for healthy adults."
@@ -51,6 +55,8 @@ tips:
 
   - key: dertien-uur-voor-bed
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "13 hours"
       body: "Between a standard serving and bedtime is what it takes to protect your sleep, a meta-analysis estimates."
@@ -75,6 +81,8 @@ tips:
 
   - key: blend-zonder-hoeveelheden
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "44%"
       body: "Of ingredients in top-selling pre-workouts sat in a blend without amounts. You can't tell if there's enough."
@@ -99,6 +107,8 @@ tips:
 
   - key: beta-alanine-vandaag
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "2 g"
       body: "Myth: beta-alanine works the day you take it. It builds up over weeks at 4 to 6 g a day. The average tub has 2 g."
@@ -123,6 +133,8 @@ tips:
 
   - key: etiket-en-pot
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "8 to 9 times"
       body: "The caffeine in pre-workouts has been measured to differ that much. The label isn't always what's inside."
@@ -147,6 +159,8 @@ tips:
 
   - key: tel-je-koffie-mee
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "400 mg"
       body: "A pre-workout plus two coffees can pass that, the daily amount seen as safe. Count your coffee too."
@@ -171,6 +185,8 @@ tips:
 
   - key: creatine-in-de-pot
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "2.1 g"
       body: "Myth: your pre-workout covers your creatine. That's the average, on training days only. You need 3 to 5 g daily."
@@ -192,9 +208,30 @@ tips:
     tr:
       title: "2,1 g"
       body: "Efsane: pre-workout kreatin ihtiyacını karşılar. Bu ortalama, sadece antrenman günlerinde. Günde 3-5 g gerekir."
+    film:
+      reviewed: "a0d1aa6ad06a428f"
+      v: 2
+      nr: 24
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Your pre-workout *covers your creatine.*", nl: "Je pre-workout *dekt je creatine.*", de: "Dein Pre-Workout *deckt dein Kreatin.*", es: "Tu pre-entreno *cubre tu creatina.*", fr: "Ton pre-workout *couvre ta créatine.*", pt: "O teu pré-treino *cobre a tua creatina.*", tr: "Pre-workout'un *kreatinini karşılar.*" }
+      dacht: { en: "2.1 g is enough", nl: "2,1 g is genoeg", de: "2,1 g reichen", es: "2,1 g bastan", fr: "2,1 g suffisent", pt: "2,1 g chegam", tr: "2,1 g yeter" }
+      klopt: { en: "3 to 5 g daily", nl: "dagelijks 3 tot 5 g", de: "3 bis 5 g täglich", es: "3 a 5 g al día", fr: "3 à 5 g par jour", pt: "3 a 5 g por dia", tr: "günde 3 ila 5 g" }
+      zinnen:
+        aanloop: { en: "Pre-workouts with creatine hold *2.1 g* on average.", nl: "Pre-workouts met creatine bevatten gemiddeld *2,1 g.*", de: "Pre-Workouts mit Kreatin enthalten im Schnitt *2,1 g.*", es: "Los pre-entrenos con creatina llevan *2,1 g* de media.", fr: "Les pre-workouts à la créatine contiennent *2,1 g* en moyenne.", pt: "Os pré-treinos com creatina têm *2,1 g* em média.", tr: "Kreatinli pre-workout'larda ortalama *2,1 g* var." }
+        uitkomst: { en: "That is *short of 3 to 5 g.*", nl: "Dat blijft *onder de 3 tot 5 g.*", de: "Das liegt *unter 3 bis 5 g* täglich.", es: "Eso queda *por debajo de 3 a 5 g.*", fr: "C'est *en dessous de 3 à 5 g* par jour.", pt: "Fica *abaixo dos 3 a 5 g* diários.", tr: "Bu, günlük *3-5 g'ın altında.*" }
+      payoff: { en: "Take creatine *separately, every day.*", nl: "Neem creatine *apart, elke dag.*", de: "Nimm Kreatin *separat, jeden Tag.*", es: "Toma creatina *aparte, cada día.*", fr: "Prends la créatine *à part, chaque jour.*", pt: "Toma creatina *à parte, todos os dias.*", tr: "Kreatini *ayrı ve her gün* al." }
+      sub: { en: "And a pre-workout is taken on training days only.", nl: "En een pre-workout neem je alleen op trainingsdagen.", de: "Und ein Pre-Workout nimmst du nur an Trainingstagen.", es: "Y el pre-entreno solo se toma los días de entreno.", fr: "Et un pre-workout se prend seulement les jours d'entraînement.", pt: "E o pré-treino só se toma nos dias de treino.", tr: "Üstelik pre-workout yalnızca antrenman günlerinde alınır." }
+      vakjes:
+        bewijs:
+          ref: 2
+          bron: "Creatine is in about half of all pre-workouts, at 2.1 g on average … which takes 3 to 5 g a day"
 
   - key: tieners
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Under 18"
       body: "EFSA uses 3 mg of caffeine per kg a day for teens. Under about 85 kg, one average scoop is already more."
@@ -219,6 +256,8 @@ tips:
 
   - key: citrulline-maximale-kracht
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Your max"
       body: "Myth: citrulline makes you stronger. Not your max, in trained lifters. It did add about 3 reps to sets to failure."

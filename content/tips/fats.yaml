@@ -3,6 +3,8 @@ emoji: "🥑"
 tips:
   - key: negen-kcal-per-gram
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "9 kcal"
       body: "Per gram of fat, against 4 for carbs and protein. That's why fat is so dense."
@@ -27,6 +29,8 @@ tips:
 
   - key: niet-onder-twintig
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Under 20%"
       body: "Of calories from fat for long risks too few essential fatty acids and too little vitamin A, D and E."
@@ -51,6 +55,8 @@ tips:
 
   - key: vet-in-grammen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "56 g"
       body: "Of fat is 20% of 2,500 kcal. At 40% it's about 111 g."
@@ -75,6 +81,8 @@ tips:
 
   - key: check-het-percentage
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "35 g"
       body: "That's 0.5 g of fat per kg at 70 kg, just 14% of 2,200 kcal. Check the percentage, not only the grams."
@@ -99,6 +107,8 @@ tips:
 
   - key: vet-maakt-dik
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Fattening"
       body: "Myth: eating fat makes you fat. Energy in versus out decides that. Lots of fat just makes overeating easy."
@@ -123,6 +133,8 @@ tips:
 
   - key: vet-en-testosteron
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Testosterone"
       body: "Myth: more fat means more muscle. Low fat lowers testosterone a little in men, but it's unclear that affects muscle."
@@ -147,6 +159,8 @@ tips:
 
   - key: vetrijk-en-prestatie
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "High-fat"
       body: "Myth: a high-fat diet boosts performance. Most evidence shows no benefit. Keto data is limited and mixed."
@@ -171,6 +185,8 @@ tips:
 
   - key: verzadigd-vet
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "10%"
       body: "Of your calories at most from saturated fat, says WHO. Swap butter and fatty meat for oil and nuts."
@@ -195,6 +211,8 @@ tips:
 
   - key: transvet
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "1%"
       body: "Of your calories is WHO's ceiling for trans fat. It raises LDL cholesterol about as much as saturated fat."

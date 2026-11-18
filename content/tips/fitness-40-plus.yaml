@@ -3,6 +3,9 @@ emoji: "🎂"
 tips:
   - key: geen-grens-bij-40
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [50plus]
     en:
       title: "After 40"
       body: "Myth: after 40 the rules change. WHO and Dutch health advice draw no line at 40. Adult advice still applies."
@@ -27,6 +30,9 @@ tips:
 
   - key: twee-keer-kracht
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [50plus]
     en:
       title: "2 days a week"
       body: "Of strength training is what WHO asks of adults. The Dutch Health Council says the same."
@@ -51,6 +57,9 @@ tips:
 
   - key: vanaf-65
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [50plus]
     en:
       title: "From 65"
       body: "WHO adds balance and strength work on 3 or more days a week. The aim: better functioning, fewer falls."
@@ -75,6 +84,9 @@ tips:
 
   - key: traplopen-en-stoel
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [50plus]
     en:
       title: "Stairs count"
       body: "So does getting up from a chair again and again, says the Dutch Health Council. Older adults add balance."
@@ -99,6 +111,9 @@ tips:
 
   - key: spier-en-ouder-worden
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [50plus]
     en:
       title: "Getting older"
       body: "Even without disease it can cost muscle, strength and function. Strength training is a strong counter."
@@ -123,6 +138,9 @@ tips:
 
   - key: niet-gevaarlijker
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [50plus]
     en:
       title: "38,000 people"
       body: "Myth: exercise gets risky with age. In that many people, 11,000 of them older, it didn't raise serious harm."
@@ -147,6 +165,9 @@ tips:
 
   - key: chronische-aandoening
     kind: fact
+    score: 1
+    voor: iedereen
+    doel: [50plus]
     en:
       title: "Chronic condition"
       body: "Ask a healthcare professional which kinds and amounts of activity suit you, the WHO suggests."
@@ -171,6 +192,9 @@ tips:
 
   - key: nieuwe-klachten
     kind: fact
+    score: 1
+    voor: iedereen
+    doel: [50plus]
     en:
       title: "New symptoms"
       body: "Notice new symptoms while you build up? The WHO says to see a healthcare provider."
@@ -195,6 +219,9 @@ tips:
 
   - key: licht-beginnen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [beginner, 50plus]
     en:
       title: "Start light"
       body: "New to lifting? Start with light loads and build up. Adding weight over time is what pays off."

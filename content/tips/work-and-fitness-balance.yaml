@@ -3,6 +3,8 @@ emoji: "💼"
 tips:
   - key: vaste-tijden
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Like a meeting"
       body: "Book training like one: fixed days and times, like lunch or straight after work, with a reminder."
@@ -27,6 +29,8 @@ tips:
 
   - key: kort-is-genoeg
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Long sessions"
       body: "Myth: progress needs long sessions. When time is tight, short focused sessions keep your overload going."
@@ -51,6 +55,8 @@ tips:
 
   - key: drukke-week
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Busy week"
       body: "Don't skip training entirely. Scale down to two compound lifts plus a few accessories."
@@ -75,6 +81,8 @@ tips:
 
   - key: vaste-maaltijden
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "2 or 3 meals"
       body: "Prep two or three go-to meals that cover your protein and calories. Fussy meals push you to takeout."
@@ -99,6 +107,8 @@ tips:
 
   - key: tas-ingepakt
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Packed bag"
       body: "Keep your gym bag ready by the door. Less to sort out means less friction on a busy day."
@@ -123,6 +133,8 @@ tips:
 
   - key: slaap-beschermen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "7 to 9 hours"
       body: "Of sleep with a steady wake time. Letting sleep slide drags down the quality of your training."

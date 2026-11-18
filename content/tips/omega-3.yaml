@@ -3,6 +3,8 @@ emoji: "🐟"
 tips:
   - key: een-keer-vis
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "200 mg"
       body: "Omega-3 from fish a day, says Dutch advice. One fish meal a week covers it, ideally herring or salmon."
@@ -27,6 +29,8 @@ tips:
 
   - key: capsule-of-vis
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Capsule"
       body: "Myth: a fish oil capsule equals a fish meal. There isn't enough research to say it gives the same health effects."
@@ -51,6 +55,8 @@ tips:
 
   - key: hartritme
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "4 g a day"
       body: "High-dose EPA and DHA supplements can raise the risk of heart rhythm problems. It's largest at that dose."
@@ -75,6 +81,8 @@ tips:
 
   - key: vijf-gram
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "5 g"
       body: "Myth: 5 g a day is a fine target. EFSA saw no safety issue there in 2012. Dutch advice warns about high doses."
@@ -99,6 +107,8 @@ tips:
 
   - key: bloedverdunners
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Blood thinners"
       body: "On them and taking over 1 g of EPA and DHA a day? Talk to your doctor. Blood may clot more slowly."
@@ -123,6 +133,8 @@ tips:
 
   - key: ldl
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "2 g of DHA"
       body: "A day raises LDL cholesterol by about 0.20 mmol/l, says the Dutch nutrition centre."
@@ -147,6 +159,8 @@ tips:
 
   - key: zwanger
     kind: fact
+    score: 1
+    voor: vrouw
     en:
       title: "Twice a week"
       body: "Fish when pregnant, once oily and once lean. Can't manage that? Take 250 to 450 mg DHA a day."
@@ -171,6 +185,8 @@ tips:
 
   - key: adhd-depressie
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Depression"
       body: "Myth: omega-3 pills help depression. There's not enough evidence, and the same goes for ADHD and dementia."
@@ -195,6 +211,8 @@ tips:
 
   - key: efsa-250
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "250 mg"
       body: "EPA and DHA a day is EFSA's adequate intake for heart health, a bit above the Dutch 200 mg."
@@ -219,6 +237,8 @@ tips:
 
   - key: hartpatienten
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "10%"
       body: "Lower risk of dying from heart disease with 1 g of EPA and DHA a day, in people with or at high risk of it."

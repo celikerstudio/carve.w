@@ -3,6 +3,8 @@ emoji: "📐"
 tips:
   - key: wat-is-tdee
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "TDEE"
       body: "Everything you burn in a day: your BMR, plus exercise, everyday movement and digesting food."
@@ -27,6 +29,9 @@ tips:
 
   - key: neat
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Hundreds of kcal"
       body: "Steps and fidgeting can swing what you burn that much a day. Keep your steps steady so the numbers stay readable."
@@ -51,6 +56,9 @@ tips:
 
   - key: onderhoud-vinden
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "2 to 3 weeks"
       body: "Log food, weight and steps that long. If your weight holds, you've found your maintenance calories."
@@ -75,6 +83,9 @@ tips:
 
   - key: calculator-weet-het-niet
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Calculator"
       body: "Myth: a calculator knows your TDEE. Activity multipliers are a guess. Check them against your weight trend."
@@ -99,6 +110,9 @@ tips:
 
   - key: kleine-stappen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "100 to 200 kcal"
       body: "At a time is how to adjust, based on your 2 to 3 week trend. Big jumps make you overshoot."
@@ -123,6 +137,9 @@ tips:
 
   - key: afvallen-of-aankomen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "300 to 600 kcal"
       body: "Below maintenance to cut. To gain, eat 150 to 300 kcal above it."
@@ -147,6 +164,9 @@ tips:
 
   - key: na-vijf-procent
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "5%"
       body: "Weight change is when to work out your maintenance again. It moves with your weight."

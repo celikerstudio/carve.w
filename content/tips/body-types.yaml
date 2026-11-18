@@ -3,6 +3,8 @@ emoji: "🧬"
 tips:
   - key: wat-het-zijn
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Ecto, meso, endo"
       body: "Loose labels for how easily you stay lean or gain size. Most people are a mix."
@@ -27,6 +29,8 @@ tips:
 
   - key: geen-grens
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Your limits"
       body: "Myth: your body type sets your limits. The labels are too simple. Don't let them decide how you train or eat."
@@ -51,6 +55,8 @@ tips:
 
   - key: genen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Genes"
       body: "They shape your limb lengths, your appetite and how easily you gain fat or muscle. That differs per person."
@@ -75,6 +81,8 @@ tips:
 
   - key: slank-blijven
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Stay lean easily"
       body: "Then calorie-dense foods help you reach a surplus. Keep your volume at a level you can recover from."
@@ -99,6 +107,8 @@ tips:
 
   - key: makkelijk-aankomen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Gain fat easily"
       body: "Watch portions, lean on protein and fibre to stay full, and keep your daily steps high."
@@ -123,6 +133,8 @@ tips:
 
   - key: dieet-per-type
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "Body type diet"
       body: "Myth: eat the plan for your body type. Copying one without tracking results is a common mistake."
@@ -147,6 +159,8 @@ tips:
 
   - key: helpt-iedereen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Every type"
       body: "Whatever label you'd give yourself, lifting, enough protein and good sleep help."

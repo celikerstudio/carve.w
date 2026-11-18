@@ -3,6 +3,8 @@ emoji: "💪"
 tips:
   - key: wat-is-het
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "1 muscle a day"
       body: "That's a bro split: chest day, back day and so on, usually 5 days a week."
@@ -27,6 +29,9 @@ tips:
 
   - key: werkt-wel
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Doesn't work"
       body: "Myth: bro splits don't build muscle. They can, if your sets get close to failure and your weekly sets are enough."
@@ -51,6 +56,9 @@ tips:
 
   - key: lichte-tweede-keer
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Once a week"
       body: "Myth: once a week is too little. With the same weekly sets, training frequency made no difference to growth."
@@ -75,6 +83,9 @@ tips:
 
   - key: een-dag-opbouw
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "4 to 6 exercises"
       body: "For the muscle of the day, 3 to 4 sets each. Compound lifts first, isolation after."
@@ -99,6 +110,9 @@ tips:
 
   - key: niet-kapot-trainen
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Wrecked"
       body: "Myth: chest day should leave you wrecked. Hammering one muscle to exhaustion makes your later sets poor."
@@ -123,6 +137,9 @@ tips:
 
   - key: weekvolume
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "10 to 20 sets"
       body: "Per muscle a week is still the target, even if it all happens on one or two days."
@@ -147,6 +164,8 @@ tips:
 
   - key: wanneer-terugschakelen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Lighter week"
       body: "Soreness that lingers plus lifts that stall is your cue. A fixed deload every few weeks is habit, not evidence."

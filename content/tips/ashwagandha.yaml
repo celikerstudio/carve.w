@@ -3,6 +3,8 @@ emoji: "🌿"
 tips:
   - key: advies-tegen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Advised against"
       body: "The Dutch RIVM and German BfR both advise against it. There are reports of liver damage, even liver failure."
@@ -27,6 +29,8 @@ tips:
 
   - key: natuurlijk-is-veilig
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Natural"
       body: "Myth: natural means safe. Liver injury showed up with products holding only ashwagandha, without harmful additives."
@@ -51,6 +55,8 @@ tips:
 
   - key: thee
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Tea"
       body: "Nobody has studied ashwagandha tea. The RIVM assumes the supplement advice applies, so it advises against it too."
@@ -75,6 +81,8 @@ tips:
 
   - key: geen-veilige-dosis
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Safe dose"
       body: "There isn't one. The BfR couldn't work one out, so a dose copied from a study is no guarantee."
@@ -99,6 +107,8 @@ tips:
 
   - key: gele-ogen-jeuk
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Yellow eyes"
       body: "Taking ashwagandha? Stop and see a doctor if your skin or eyes turn yellow, or you itch all over."
@@ -123,6 +133,8 @@ tips:
 
   - key: na-41-dagen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "41 days"
       body: "That's when liver trouble typically began, in a case series from India. It ranged from 14 to 540 days."
@@ -147,6 +159,8 @@ tips:
 
   - key: medicijnen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Medicine"
       body: "It can interact with medicine for blood sugar, blood pressure or your immune system. Talk to your doctor."
@@ -171,6 +185,8 @@ tips:
 
   - key: hormonen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Hormones"
       body: "The BfR says it may affect cortisol, blood sugar, thyroid and sex hormones. Lower cortisol isn't a clear win."
@@ -195,6 +211,8 @@ tips:
 
   - key: stress
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Less stress"
       body: "Myth: ashwagandha takes your stress away. One analysis saw lower cortisol, but people didn't feel less stressed."
@@ -219,6 +237,8 @@ tips:
 
   - key: niet-voor-mij
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "Not me"
       body: "Myth: you'd know if you were at risk. Nobody knows who is sensitive to it."

@@ -3,6 +3,8 @@ emoji: "⛰️"
 tips:
   - key: twee-soorten
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Two plateaus"
       body: "Lifts stop going up, or the scale stops going down. Same name, different causes, so different fixes."
@@ -27,6 +29,8 @@ tips:
 
   - key: een-klein-beetje
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Slightly more"
       body: "To keep progressing, the stimulus likely has to rise over time: a bit more weight, a rep or a set."
@@ -51,6 +55,8 @@ tips:
 
   - key: maand-vergelijken
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Last month"
       body: "Lift stuck? Compare weight, reps and sets with the month before. If none went up, start there."
@@ -75,6 +81,8 @@ tips:
 
   - key: een-ding-tegelijk
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "One change"
       body: "Change your programme, food and sleep in the same week and you won't know what worked."
@@ -99,6 +107,8 @@ tips:
 
   - key: variatie-is-gepland
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Programme hopping"
       body: "Myth: hopping programmes is variation. Variation is a planned change over time. Swapping often is something else."
@@ -123,6 +133,9 @@ tips:
 
   - key: zes-maanden
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "6 months"
       body: "That's when most weight is lost in lifestyle programmes. After that, a plateau and slow regain are common."
@@ -147,6 +160,9 @@ tips:
 
   - key: inname-sluipt-omhoog
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "6 to 8 months"
       body: "A plateau that early more likely means intake crept up, researchers think. Weight levels off only after years."
@@ -171,6 +187,8 @@ tips:
 
   - key: kapot-metabolisme
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Broken metabolism"
       body: "Myth: a plateau means a broken metabolism. Not proven. The research can't say what's behind yours."
@@ -195,6 +213,9 @@ tips:
 
   - key: plateau-als-rustpunt
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "A rest stop"
       body: "A plateau at a lower weight can be a good place to stay for a while. Pushing on means a bigger gap again."

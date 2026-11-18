@@ -3,6 +3,8 @@ emoji: "🙆"
 tips:
   - key: bewegingsbereik
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Range of motion"
       body: "That's what stretching does well, right away and over weeks. Experts add that there are alternatives."
@@ -27,6 +29,8 @@ tips:
 
   - key: direct-meer-ruimte
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "5 to 30 seconds"
       body: "At least 2 bouts that long give more range right away, an expert panel says."
@@ -51,6 +55,8 @@ tips:
 
   - key: op-lange-termijn
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "30 to 120 seconds"
       body: "Per muscle, 2 to 3 sets a day, is the dose for the most flexibility gain over weeks."
@@ -75,6 +81,8 @@ tips:
 
   - key: acsm-basis
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "60 seconds"
       body: "Per exercise for each major muscle group, on at least 2 days a week. That's the ACSM baseline."
@@ -99,6 +107,8 @@ tips:
 
   - key: techniek-maakt-niet-uit
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Best method"
       body: "Myth: one stretching method beats the rest. For a quick gain all work alike. Over weeks, static or PNF is preferred."
@@ -123,6 +133,8 @@ tips:
 
   - key: geen-spiergroei
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "15 minutes"
       body: "Myth: stretching builds muscle. Only over 15 minutes a day per muscle, for 6 weeks or more, gave small gains."
@@ -147,6 +159,8 @@ tips:
 
   - key: niet-verplicht-in-warming-up
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Warm-up"
       body: "Myth: you have to stretch in your warm-up. Experts call it not essential. It's fine if you want more range."
@@ -171,6 +185,8 @@ tips:
 
   - key: ruimte-zonder-rekken
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Full range"
       body: "Lifting through it improved range at least as much as stretching, especially with an emphasised lowering phase."

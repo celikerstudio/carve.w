@@ -3,6 +3,9 @@ emoji: "🏷️"
 tips:
   - key: portiegrootte
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Serving size"
       body: "Label numbers are per serving. Check how many servings you actually eat. That's where calories hide."
@@ -27,6 +30,9 @@ tips:
 
   - key: olie-en-sauzen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Oils and sauces"
       body: "Pack a lot of calories into a small portion, like snacks do. Measure them instead of guessing."
@@ -51,6 +57,8 @@ tips:
 
   - key: eiwit-per-calorie
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Protein per calorie"
       body: "Choosing between two similar products? Compare how much protein you get per calorie."
@@ -75,6 +83,8 @@ tips:
 
   - key: volgorde-ingredienten
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "First ingredient"
       body: "Ingredients are listed by amount. Whatever comes first, there's the most of."
@@ -99,6 +109,8 @@ tips:
 
   - key: lange-lijst
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Long lists"
       body: "Lots of ultra-processed ingredients may mean the food keeps you less full per calorie."
@@ -123,6 +135,8 @@ tips:
 
   - key: eiwit-en-vezels
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Protein and fibre"
       body: "Check both on the label, not just calories. Both affect how full a food keeps you."
@@ -147,6 +161,8 @@ tips:
 
   - key: gezond-op-de-verpakking
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Healthy on the pack"
       body: "Myth: a health claim on the pack means it's healthy. Branding tells you little. Check the numbers."

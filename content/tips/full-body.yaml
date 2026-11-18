@@ -3,6 +3,8 @@ emoji: "🧍"
 tips:
   - key: drie-keer-per-week
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "3 times a week"
       body: "Full body hits most major muscles every session. So each muscle gets three touches a week."
@@ -27,6 +29,8 @@ tips:
 
   - key: sessie-opbouw
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "3 to 4 lifts"
       body: "Compound ones form the base: a squat or hinge, a push and a pull. Then add 2 to 4 accessories."
@@ -51,6 +55,8 @@ tips:
 
   - key: zware-lift-rouleren
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Day 1 squat"
       body: "Day 2 press, day 3 hinge. A different heavy lift each day keeps fatigue in check."
@@ -75,6 +81,8 @@ tips:
 
   - key: niet-alles-zwaar
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Week 2 or 3"
       body: "Myth: go heavy on every lift, every session. That's a common way to burn out by week 2 or 3."
@@ -99,6 +107,8 @@ tips:
 
   - key: herhalingen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "6 to 12 reps"
       body: "On your compound lifts. Accessories can go higher, from 8 to 20."
@@ -123,6 +133,8 @@ tips:
 
   - key: niet-te-veel-accessoires
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "2 to 4"
       body: "Myth: more accessories make a better workout. Too many lead to rushed form. Keep it to 2 to 4 per session."
@@ -147,6 +159,8 @@ tips:
 
   - key: slaap-en-eten
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Sleep and food"
       body: "Training every muscle three times a week leans on both. They make that frequency sustainable."

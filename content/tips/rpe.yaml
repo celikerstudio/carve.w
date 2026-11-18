@@ -3,6 +3,8 @@ emoji: "📶"
 tips:
   - key: wat-is-rpe
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "1 to 10"
       body: "That's the RPE scale for how hard a set feels. It's often tied to how many reps you had left."
@@ -27,6 +29,9 @@ tips:
 
   - key: hoe-zwaar-genoeg
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "2 to 3 reps left"
       body: "Or near failure: that's high effort, the ACSM says. Make most of your sets that hard."
@@ -51,6 +56,8 @@ tips:
 
   - key: geen-exact-getal
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "The right RPE"
       body: "Myth: there's one right RPE. Evidence for an exact target is lacking, says the ACSM. Use it as a guide."
@@ -75,6 +82,9 @@ tips:
 
   - key: niet-elke-set-falen
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Every set"
       body: "Myth: push every set to failure. The ACSM found no extra strength, muscle or power. Unwise for some, like older adults."
@@ -99,6 +109,8 @@ tips:
 
   - key: voor-wie
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "18 and up"
       body: "Healthy adults are who the ACSM advice is for. Much of its evidence comes from people with little experience."

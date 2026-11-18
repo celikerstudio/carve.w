@@ -3,6 +3,8 @@ emoji: "🛋️"
 tips:
   - key: grootste-deel
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Biggest part"
       body: "BMR is what you burn at rest just to keep running. For most people it's the biggest part of daily calories."
@@ -27,6 +29,9 @@ tips:
 
   - key: niet-kapot
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Broken metabolism"
       body: "Myth: dieting breaks your metabolism. You burn less because you weigh less and move less."
@@ -51,6 +56,9 @@ tips:
 
   - key: calculator-is-begin
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "2 to 3 weeks"
       body: "Track what you eat and weigh for that long to see what you really burn. A calculator is only a start."
@@ -75,6 +83,9 @@ tips:
 
   - key: spiermassa-beschermen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "1.6 to 2.2 g"
       body: "Protein per kg while dieting, and keep lifting. Holding on to lean mass supports your BMR."
@@ -99,6 +110,9 @@ tips:
 
   - key: extreem-tekort
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Crash diets"
       body: "A very aggressive deficit drains your energy, so you move and train less. You end up burning less in total."
@@ -123,6 +137,9 @@ tips:
 
   - key: opnieuw-rekenen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Recalculate"
       body: "Your BMR changes with your weight. After a big weight change, work out your needs again."

@@ -3,6 +3,8 @@ emoji: "🧘"
 tips:
   - key: stress-en-vooruitgang
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Cortisol"
       body: "Chronic stress raises it and keeps you on alert. That can get in the way of recovery, muscle gain and fat loss."
@@ -27,6 +29,8 @@ tips:
 
   - key: zwaarder-voelen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Feels heavier"
       body: "Stress can make the same effort feel harder and sap your motivation."
@@ -51,6 +55,8 @@ tips:
 
   - key: niet-harder-trainen
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Train it off"
       body: "Myth: stressed? Train harder. More training on top of life stress piles on fatigue. Deload if stress spikes."
@@ -75,6 +81,8 @@ tips:
 
   - key: korte-pauzes
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "5 minutes"
       body: "Of breathing or a short walk. Fit one between your work blocks."
@@ -99,6 +107,8 @@ tips:
 
   - key: geen-extra-cafeine
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "More caffeine"
       body: "Myth: more caffeine gets you through. Fix sleep and workload instead. Keep caffeine earlier in the day."
@@ -123,6 +133,8 @@ tips:
 
   - key: drukke-dag-toch-eten
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Busy day"
       body: "Skipping meals makes your stress response worse. Regular meals with protein and carbs keep your energy steady."
@@ -147,6 +159,8 @@ tips:
 
   - key: afschakelen-voor-bed
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Wind down"
       body: "A routine before bed protects your sleep. Simple mindfulness or journaling can help you shift down."

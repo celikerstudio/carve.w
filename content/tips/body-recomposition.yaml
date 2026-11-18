@@ -3,6 +3,9 @@ emoji: "⚖️"
 tips:
   - key: vier-weken
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "4 weeks"
       body: "Overweight young men ate 40% under their needs and trained 6 days a week. They gained 1.2 kg lean, lost 4.8 kg fat."
@@ -27,6 +30,9 @@ tips:
 
   - key: eiwit-verschil
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "2.4 g"
       body: "Protein per kg in a deficit gained men 1.2 kg lean mass. On 1.2 g they only kept what they had."
@@ -51,6 +57,8 @@ tips:
 
   - key: vetvrij-is-geen-spier
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Lean mass"
       body: "Is everything that isn't fat. Over a few weeks, a gain can be glycogen and water rather than new muscle."
@@ -75,6 +83,9 @@ tips:
 
   - key: grens-500
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "500 kcal"
       body: "A deficit of about that much a day stopped lean mass gains in lifters. Stay under it to keep yours."
@@ -99,6 +110,9 @@ tips:
 
   - key: kracht-in-tekort
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Stronger in a deficit"
       body: "Myth: you can't get stronger in a deficit. In trials, strength rose about as much as without one."
@@ -120,9 +134,31 @@ tips:
     tr:
       title: "Açıkta güçlenmek"
       body: "Efsane: kalori açığında güçlenemezsin. Çalışmalarda güç, açık olmadan neredeyse aynı arttı."
+    film:
+      reviewed: "a4acf8858b80e895"
+      v: 2
+      nr: 8
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "In a deficit, you *can't get stronger.*", nl: "In een tekort word je *niet sterker.*", de: "Im Defizit wirst du *nicht stärker.*", es: "En déficit no *te haces más fuerte.*", fr: "En déficit, tu ne *deviens pas plus fort.*", pt: "Em défice não *ficas mais forte.*", tr: "Kalori açığında *güçlenemezsin.*" }
+      dacht: { en: "no strength gain", nl: "geen krachtwinst", de: "kein Kraftzuwachs", es: "sin ganar fuerza", fr: "pas de gain de force", pt: "sem ganho de força", tr: "güç artışı yok" }
+      klopt: { en: "similar strength gain", nl: "vergelijkbare krachtwinst", de: "ähnlicher Kraftzuwachs", es: "ganancia de fuerza similar", fr: "gain de force similaire", pt: "ganho de força semelhante", tr: "benzer güç artışı" }
+      zinnen:
+        aanloop: { en: "Trials compared *lifting with and without a deficit.*", nl: "Studies vergeleken *tillen met en zonder tekort.*", de: "Studien verglichen *Training mit und ohne Defizit.*", es: "Estudios compararon *entrenar con y sin déficit.*", fr: "Des essais ont comparé *la muscu avec et sans déficit.*", pt: "Estudos compararam *treinar com e sem défice.*", tr: "Çalışmalar antrenmanı *kalori açığıyla ve açıksız* karşılaştırdı." }
+        uitkomst: { en: "Strength gains were *comparable,* deficit or not.", nl: "Krachtwinst was *vergelijkbaar,* ook in een tekort.", de: "Der Kraftzuwachs war *vergleichbar,* mit oder ohne Defizit.", es: "Ganar fuerza fue *comparable,* con o sin déficit.", fr: "Le gain de force était *comparable,* avec ou sans déficit.", pt: "Ganhar força foi *comparável,* com ou sem défice.", tr: "Güç artışı *benzerdi,* açık olsa da olmasa da." }
+      payoff: { en: "Keep lifting and add *weight or reps.*", nl: "Blijf tillen en voeg *gewicht of herhalingen* toe.", de: "Trainiere weiter und steigere *Gewicht oder Wiederholungen.*", es: "Sigue entrenando y suma *peso o repeticiones.*", fr: "Continue de soulever et ajoute *du poids ou des reps.*", pt: "Continua a treinar e aumenta *peso ou repetições.*", tr: "Kaldırmaya devam et, *ağırlık ya da tekrar* ekle." }
+      sub: { en: "Lean mass did grow less, though.", nl: "Wel groeide de magere massa minder.", de: "Die fettfreie Masse wuchs allerdings weniger.", es: "Eso sí, la masa magra creció menos.", fr: "La masse maigre, elle, a moins progressé.", pt: "A massa magra, sim, cresceu menos.", tr: "Yağsız kütle ise daha az arttı." }
+      vakjes:
+        bewijs:
+          ref: 7
+          bron: "found that lean mass gains were impaired compared with lifting without a deficit, while strength gains were comparable"
 
   - key: wie-het-lukt
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "New to lifting"
       body: "Or carrying a lot of extra weight? Then building muscle in a deficit may be more likely for you."
@@ -147,6 +183,8 @@ tips:
 
   - key: na-een-pauze
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "After a break"
       body: "Top athletes back from an off-season or injury have lost fat and gained fat-free mass at once."
@@ -171,6 +209,8 @@ tips:
 
   - key: alleen-beginners
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Only beginners"
       body: "Myth: recomp only works for beginners. Research shows it in trained lifters too. It gets harder the leaner you are."
@@ -195,6 +235,8 @@ tips:
 
   - key: beste-route
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Best route"
       body: "Myth: recomp is the best way to build muscle. If muscle is your main goal, a surplus is probably better."

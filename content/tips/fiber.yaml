@@ -3,6 +3,8 @@ emoji: "🥦"
 tips:
   - key: hoeveel-vezels
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "25 g"
       body: "Fibre a day for adults, say WHO and EFSA. The Netherlands advises at least 30 g for men, 24 g for women."
@@ -27,6 +29,8 @@ tips:
 
   - key: per-duizend-kcal
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "12.6 to 14.6 g"
       body: "Fibre per 1,000 kcal. At 2,000 kcal that's about 25 to 29 g a day."
@@ -51,6 +55,8 @@ tips:
 
   - key: actief-meer-vezels
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "40 to 47 g"
       body: "Fibre a day for an active Dutch man aged 18 to 29. Lightly active: 31 to 37 g."
@@ -75,6 +81,8 @@ tips:
 
   - key: wat-vezels-doen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Lower blood pressure"
       body: "More fibre went with lower weight, blood pressure and cholesterol, in trials with healthy adults."
@@ -99,6 +107,8 @@ tips:
 
   - key: vezels-laten-afvallen
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Weight loss"
       body: "Myth: fibre makes you lose weight. In trials the effect on bodyweight was small. It helps, it's no fix."
@@ -123,6 +133,8 @@ tips:
 
   - key: stroperige-vezels
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "59%"
       body: "Of tests showed thick fibres like pectin and beta-glucans curbing appetite. Thinner fibres: 14%."
@@ -147,6 +159,8 @@ tips:
 
   - key: vezelsupplement
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Fibre supplement"
       body: "Myth: a fibre supplement works just as well. Most research is on foods like whole grains, pulses and veg."
@@ -171,6 +185,8 @@ tips:
 
   - key: rustig-opbouwen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Build up slowly"
       body: "A lot of fibre at once can bring wind, cramps or constipation. Swap one thing at a time."
@@ -195,6 +211,8 @@ tips:
 
   - key: vezels-en-drinken
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Drink up"
       body: "Fibre binds fluid. When you eat more of it, drink enough too."

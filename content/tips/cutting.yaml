@@ -3,6 +3,9 @@ emoji: "🥗"
 tips:
   - key: tekort-grootte
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "300 to 600 kcal"
       body: "Below maintenance is enough for a cut. You'll lose about 0.5 to 1% of your bodyweight a week."
@@ -27,6 +30,9 @@ tips:
 
   - key: spier-houden
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen, spieropbouw]
     en:
       title: "1.6 to 2.2 g"
       body: "Protein per kg, plus lifting 2 to 4 times a week. That protects your muscle while you lose fat."
@@ -51,6 +57,9 @@ tips:
 
   - key: harder-is-niet-beter
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Harder"
       body: "Myth: the harder the cut, the better. A moderate deficit keeps your sleep, training and willpower in better shape."
@@ -75,6 +84,9 @@ tips:
 
   - key: koolhydraten-niet-schrappen
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "No carbs"
       body: "Myth: cutting means dropping carbs. Too few and your training suffers. After protein and fat, the rest goes to carbs."
@@ -99,6 +111,9 @@ tips:
 
   - key: weekgemiddelde
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Weekly average"
       body: "One weigh-in tells you little. Go by your weekly average so daily noise doesn't make you overreact."
@@ -123,6 +138,9 @@ tips:
 
   - key: vastgelopen
     kind: fact
+    score: 1
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "2 weeks flat"
       body: "Weekly average stuck that long? Adjust by 100 to 200 kcal. No need for a big jump."
@@ -147,6 +165,9 @@ tips:
 
   - key: vezels-tegen-honger
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "10 to 15 g"
       body: "Fibre per 1,000 kcal on a cut. With enough water, it helps keep hunger in check."
@@ -171,6 +192,9 @@ tips:
 
   - key: stappen-gelijk
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Steps"
       body: "Keep your daily steps steady while dieting. Otherwise activity quietly drops and hides part of your deficit."

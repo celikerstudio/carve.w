@@ -3,6 +3,8 @@ emoji: "🍳"
 tips:
   - key: anabool-venster
     kind: myth
+    score: 5
+    voor: iedereen
     en:
       title: "24 hours"
       body: "Myth: eat protein within an hour of training. Muscles stay more responsive for up to 24 hours, fading over time."
@@ -24,9 +26,30 @@ tips:
     tr:
       title: "24 saat"
       body: "Efsane: antrenmandan sonraki bir saatte protein ye. Kaslar 24 saate kadar daha duyarlı kalır, giderek azalarak."
+    film:
+      reviewed: "4a7bd9433d2e875b"
+      v: 2
+      nr: 4
+      vorm: kort
+      categorie: eiwit
+      mythe: true
+      haak: { en: "Protein must go in *within an hour* of training.", nl: "Eiwit moet *binnen een uur* na je training.", de: "Protein muss *innerhalb einer Stunde* nach dem Training rein.", es: "La proteína debe entrar *en la hora* tras entrenar.", fr: "Les protéines doivent passer *dans l'heure* après la séance.", pt: "A proteína tem de entrar *na hora* a seguir ao treino.", tr: "Protein antrenmandan sonra *bir saat içinde* alınmalı." }
+      dacht: { en: "within an hour", nl: "binnen een uur", de: "innerhalb einer Stunde", es: "en la primera hora", fr: "dans l'heure", pt: "na primeira hora", tr: "bir saat içinde" }
+      klopt: { en: "up to 24 hours", nl: "tot 24 uur", de: "bis zu 24 Stunden", es: "hasta 24 horas", fr: "jusqu'à 24 heures", pt: "até 24 horas", tr: "24 saate kadar" }
+      zinnen:
+        aanloop: { en: "*65 trials* found no benefit from timing.", nl: "*65 studies* zagen geen voordeel van timing.", de: "*65 Studien* sahen keinen Vorteil durch Timing.", es: "*65 estudios* no vieron ventaja por el momento.", fr: "*65 études* n'ont vu aucun avantage du timing.", pt: "*65 estudos* não viram vantagem no momento.", tr: "*65 çalışma* zamanlamadan fayda görmedi." }
+        uitkomst: { en: "Muscles stay responsive *for up to 24 hours.*", nl: "Spieren blijven *tot 24 uur* gevoelig voor eiwit.", de: "Muskeln bleiben *bis zu 24 Stunden* empfänglich.", es: "El músculo sigue receptivo *hasta 24 horas.*", fr: "Le muscle reste réceptif *jusqu'à 24 heures.*", pt: "O músculo fica recetivo *até 24 horas.*", tr: "Kaslar *24 saate kadar* duyarlı kalır." }
+      payoff: { en: "Eat *20 to 40 g* of protein after.", nl: "Eet erna *20 tot 40 g* eiwit.", de: "Iss danach *20 bis 40 g* Protein.", es: "Come después *20 a 40 g* de proteína.", fr: "Mange ensuite *20 à 40 g* de protéines.", pt: "Come depois *20 a 40 g* de proteína.", tr: "Sonra *20-40 g* protein ye." }
+      sub: { en: "Waiting an hour or two for dinner is fine.", nl: "Een uur of twee wachten op avondeten kan prima.", de: "Ein, zwei Stunden bis zum Abendessen sind okay.", es: "Esperar una o dos horas a la cena está bien.", fr: "Attendre une ou deux heures pour dîner, c'est bon.", pt: "Esperar uma ou duas horas pelo jantar é ok.", tr: "Akşam yemeği için bir iki saat beklemek olur." }
+      vakjes:
+        bewijs:
+          ref: 2
+          bron: "muscle is sensitized to protein for up to 24 hours after resistance exercise … A later review of 65 trials found that extra protein increased lean mass in adults, with no benefit from any particular timing … The ISSN advises 20 to 40 g of a high-quality protein"
 
   - key: hoeveel-eiwit
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "20 to 40 g"
       body: "Protein in the meal after training does the job. At 80 kg that's 20 to 32 g."
@@ -51,6 +74,9 @@ tips:
 
   - key: full-body-40g
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "40 g"
       body: "Of whey after a full-body session built more muscle protein than 20 g in young lifters. Aim high."
@@ -75,6 +101,8 @@ tips:
 
   - key: koolhydraten-niet-nodig
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "50 g of carbs"
       body: "Myth: you need carbs after lifting to grow. Adding them to 25 g of whey didn't raise muscle building."
@@ -96,9 +124,30 @@ tips:
     tr:
       title: "50 g karbonhidrat"
       body: "Efsane: büyümek için antrenman sonrası karbonhidrat şart. 25 g whey'e eklemek kas yapımını artırmadı."
+    film:
+      reviewed: "c9da1cd47015235d"
+      v: 2
+      nr: 22
+      vorm: kort
+      categorie: eiwit
+      mythe: true
+      haak: { en: "After lifting you need *carbs* to grow.", nl: "Na het tillen heb je *koolhydraten* nodig om te groeien.", de: "Nach dem Training brauchst du *Kohlenhydrate* zum Wachsen.", es: "Tras las pesas necesitas *hidratos* para crecer.", fr: "Après la muscu, il faut des *glucides* pour grossir.", pt: "Depois do treino precisas de *hidratos* para crescer.", tr: "Büyümek için antrenmandan sonra *karbonhidrat* şart." }
+      dacht: { en: "protein and carbs", nl: "eiwit én koolhydraten", de: "Protein und Kohlenhydrate", es: "proteína e hidratos", fr: "protéines et glucides", pt: "proteína e hidratos", tr: "protein ve karbonhidrat" }
+      klopt: { en: "protein alone is enough", nl: "alleen eiwit is genoeg", de: "Protein allein reicht", es: "la proteína sola basta", fr: "les protéines suffisent seules", pt: "só a proteína chega", tr: "tek başına protein yeter" }
+      zinnen:
+        aanloop: { en: "They added *50 g of carbs* to whey.", nl: "Ze voegden *50 g koolhydraten* toe aan whey.", de: "Zu Whey kamen *50 g Kohlenhydrate* dazu.", es: "Añadieron *50 g de hidratos* al whey.", fr: "On a ajouté *50 g de glucides* au whey.", pt: "Juntaram *50 g de hidratos* ao whey.", tr: "Whey'e *50 g karbonhidrat* eklediler." }
+        uitkomst: { en: "Extra carbs *didn't raise muscle building.*", nl: "Koolhydraten erbij *verhoogden de spieropbouw niet.*", de: "Extra-Kohlenhydrate *steigerten den Muskelaufbau nicht.*", es: "Los hidratos extra *no subieron la síntesis muscular.*", fr: "Les glucides en plus *n'ont pas augmenté la synthèse musculaire.*", pt: "Os hidratos extra *não aumentaram a síntese muscular.*", tr: "Ek karbonhidrat *kas yapımını artırmadı.*" }
+      payoff: { en: "After lifting, eat mostly *protein.*", nl: "Eet na het tillen vooral *eiwit.*", de: "Iss nach dem Training vor allem *Protein.*", es: "Tras entrenar, come sobre todo *proteína.*", fr: "Après la séance, mange surtout des *protéines.*", pt: "Depois do treino, come sobretudo *proteína.*", tr: "Antrenmandan sonra çoğunlukla *protein* ye." }
+      sub: { en: "Training again soon? Then carbs do count.", nl: "Train je zo weer? Dan tellen ze wel.", de: "Trainierst du bald wieder? Dann zählen sie.", es: "¿Entrenas pronto otra vez? Entonces cuentan.", fr: "Tu t'entraînes bientôt ? Alors ils comptent.", pt: "Voltas a treinar já? Então contam.", tr: "Yakında yine çalışıyorsan karbonhidrat sayılır." }
+      vakjes:
+        bewijs:
+          ref: 7
+          bron: "In a study of nine young men, adding 50 g of carbohydrate to 25 g of whey after leg training did not raise muscle protein building any further"
 
   - key: wanneer-koolhydraten
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Within 4 hours"
       body: "Training again that soon, or low on carbs overall? Then post-workout carbs matter. Otherwise the daily total does."
@@ -123,6 +172,8 @@ tips:
 
   - key: voor-of-na
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Before or after"
       body: "25 g of protein right before or right after training gave similar strength and muscle over 10 weeks."
@@ -147,6 +198,8 @@ tips:
 
   - key: glycogeen-tillen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "39%"
       body: "Less glycogen in the muscle after six sets of leg extensions. Lifting rarely empties your stores, but it uses them."
@@ -171,6 +224,8 @@ tips:
 
   - key: wachten-op-avondeten
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Dinner soon"
       body: "In an hour or two? Waiting for it is fine. Just make sure the meal has a good portion of protein."

@@ -3,6 +3,8 @@ emoji: "⚙️"
 tips:
   - key: kosten-van-verteren
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "20 to 30%"
       body: "Of protein's calories go into digesting it. For carbs it's 5 to 10%, for fat only 0 to 3%."
@@ -27,6 +29,8 @@ tips:
 
   - key: vaker-eten
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "1 to 7 meals"
       body: "Myth: eating often speeds up your metabolism. The same calories over 1 to 7 meals gave no higher burn."
@@ -51,6 +55,8 @@ tips:
 
   - key: leeftijd
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "20 to 60"
       body: "Myth: your metabolism slows in your 30s. Adjusted for lean mass, your daily burn is stable from 20 to 60."
@@ -72,9 +78,31 @@ tips:
     tr:
       title: "20-60"
       body: "Efsane: metabolizma 30'larda yavaşlar. Yağsız kütleye göre düzeltilince 20-60 yaş arası sabit kalır."
+    film:
+      reviewed: "deafae78d058ea23"
+      v: 2
+      nr: 21
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Your metabolism slows *as you age.*", nl: "Je stofwisseling vertraagt *met de jaren.*", de: "Dein Stoffwechsel wird *mit dem Alter langsamer.*", es: "Tu metabolismo se frena *con los años.*", fr: "Ton métabolisme ralentit *avec l'âge.*", pt: "O teu metabolismo abranda *com a idade.*", tr: "Metabolizman *yaşla yavaşlar.*" }
+      dacht: { en: "slower every year", nl: "elk jaar trager", de: "jedes Jahr langsamer", es: "cada año más lento", fr: "plus lent chaque année", pt: "mais lento a cada ano", tr: "her yıl daha yavaş" }
+      klopt: { en: "stable from 20 to 60", nl: "stabiel van 20 tot 60", de: "stabil von 20 bis 60", es: "estable de 20 a 60", fr: "stable de 20 à 60 ans", pt: "estável dos 20 aos 60", tr: "20'den 60'a sabit" }
+      zinnen:
+        aanloop: { en: "Burn was measured from *newborns to 95-year-olds.*", nl: "Verbruik gemeten van *pasgeborenen tot 95-jarigen.*", de: "Verbrauch gemessen von *Neugeborenen bis 95-Jährigen.*", es: "Gasto medido de *recién nacidos a 95 años.*", fr: "Dépense mesurée de *nouveau-nés à 95 ans.*", pt: "Gasto medido de *recém-nascidos a 95 anos.*", tr: "Harcama *yeni doğandan 95 yaşına* ölçüldü." }
+        uitkomst: { en: "Adjusted for lean mass, burn holds *until 60.*", nl: "Gecorrigeerd voor spiermassa blijft verbruik *stabiel tot 60.*", de: "Bereinigt um Muskelmasse bleibt der Verbrauch *stabil bis 60.*", es: "Ajustado por masa magra: *estable hasta los 60.*", fr: "À masse maigre égale, dépense *stable jusqu'à 60 ans.*", pt: "Ajustado à massa magra, gasto *estável até aos 60.*", tr: "Yağsız kütleye göre harcama *60'a kadar sabit.*" }
+      payoff: { en: "Before blaming age, *check your counting.*", nl: "Check eerst *of je goed telt.*", de: "Prüf zuerst, *ob du richtig zählst.*", es: "Primero comprueba *que cuentas bien.*", fr: "Vérifie d'abord *que tu comptes bien.*", pt: "Primeiro confirma *se contas bem.*", tr: "Önce *doğru sayıp saymadığına* bak." }
+      sub: { en: "After 60, burn does decline.", nl: "Na je 60e daalt het verbruik wél.", de: "Nach 60 sinkt der Verbrauch tatsächlich.", es: "Después de los 60, el gasto sí baja.", fr: "Après 60 ans, la dépense baisse bien.", pt: "Depois dos 60, o gasto desce mesmo.", tr: "60'tan sonra harcama gerçekten düşer." }
+      vakjes:
+        bewijs:
+          ref: 3
+          bron: "people aged 8 days to 95 years … energy expenditure adjusted for fat-free mass stays stable from 20 to 60 years and then declines in older adults"
 
   - key: kapotte-stofwisseling
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Broken"
       body: "Myth: dieting breaks your metabolism. You burn less after, but the extra slowdown was small or gone at a stable weight."
@@ -99,6 +127,9 @@ tips:
 
   - key: kleiner-lichaam
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Lighter body"
       body: "It costs less energy to run, the main reason you burn less after a diet. Recalculate your needs."
@@ -123,6 +154,9 @@ tips:
 
   - key: eerst-tellen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "1,200 kcal"
       body: "Dieters who said they ate under that had a normal metabolism. They underreported their food by 47%."
@@ -147,6 +181,8 @@ tips:
 
   - key: neat
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Fidgeting"
       body: "Everyday movement differs a lot between people. In an overfeeding study, it was closely linked to fat gain."
@@ -171,6 +207,8 @@ tips:
 
   - key: biggest-loser
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "500 kcal"
       body: "Less a day at rest than predicted, for 14 Biggest Loser contestants six years on. Extreme loss, not typical."
@@ -195,6 +233,9 @@ tips:
 
   - key: tillen-tijdens-dieet
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Lift on a cut"
       body: "Dieting women who lifted kept their fat-free mass and resting burn. Cardio or no exercise lost both."

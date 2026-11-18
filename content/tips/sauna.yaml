@@ -3,6 +3,8 @@ emoji: "🧖"
 tips:
   - key: hoeveel
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "5 to 20 minutes"
       body: "Per session, 1 to 4 times a week, depending on how well you handle the heat."
@@ -27,6 +29,9 @@ tips:
 
   - key: rustig-opbouwen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "5 to 10 minutes"
       body: "Is where to start if you're new. Build up to 15 to 20 as you get used to it."
@@ -51,6 +56,8 @@ tips:
 
   - key: niet-voor-het-tillen
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "Before lifting"
       body: "Myth: a sauna before lifting gets you ready. It hurts your performance. Go after training or on a rest day."
@@ -75,6 +82,8 @@ tips:
 
   - key: drinken
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Drink up"
       body: "Replace what you sweat out, with electrolytes if you sweat a lot. Skip the alcohol."
@@ -99,6 +108,8 @@ tips:
 
   - key: wat-warmte-doet
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Heart rate"
       body: "Heat raises it and your circulation. A light load for heart and lungs, plus a relaxation response."
@@ -123,6 +134,8 @@ tips:
 
   - key: te-laat-op-de-avond
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Before bed"
       body: "Too much heat without enough fluid can hurt performance, and sleep if you go too close to bedtime."
@@ -147,6 +160,8 @@ tips:
 
   - key: langer-is-niet-beter
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Longer"
       body: "Myth: the longer you sit, the better. Too long can leave you dehydrated. Cool down gradually afterwards."
@@ -171,6 +186,8 @@ tips:
 
   - key: voorzichtig
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Dizzy"
       body: "Get out. With a heart condition, or medication that affects heat tolerance, ask a doctor first."

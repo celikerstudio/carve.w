@@ -3,6 +3,8 @@ emoji: "📅"
 tips:
   - key: geen-21-dagen
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "21 days"
       body: "Myth: a habit takes 21 days. A review of 20 studies found typical times of 59 to 66 days."
@@ -24,9 +26,30 @@ tips:
     tr:
       title: "21 gün"
       body: "Efsane: alışkanlık 21 günde oluşur. 20 çalışmalık bir derleme genelde 59-66 gün buldu."
+    film:
+      reviewed: "0a2e68d0f608f669"
+      v: 2
+      nr: 30
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "A habit takes *21 days.*", nl: "Een gewoonte duurt *21 dagen.*", de: "Eine Gewohnheit dauert *21 Tage.*", es: "Un hábito tarda *21 días.*", fr: "Une habitude prend *21 jours.*", pt: "Um hábito demora *21 dias.*", tr: "Bir alışkanlık *21 gün* sürer." }
+      dacht: { en: "21 days", nl: "21 dagen", de: "21 Tage", es: "21 días", fr: "21 jours", pt: "21 dias", tr: "21 gün" }
+      klopt: { en: "59 to 66 days", nl: "59 tot 66 dagen", de: "59 bis 66 Tage", es: "59 a 66 días", fr: "59 à 66 jours", pt: "59 a 66 dias", tr: "59-66 gün" }
+      zinnen:
+        aanloop: { en: "*20 studies* looked at how long it takes.", nl: "*20 studies* keken hoe lang het duurt.", de: "*20 Studien* untersuchten, wie lange es dauert.", es: "*20 estudios* miraron cuánto tarda.", fr: "*20 études* ont regardé combien de temps ça prend.", pt: "*20 estudos* analisaram quanto tempo demora.", tr: "*20 çalışma* ne kadar sürdüğüne baktı." }
+        uitkomst: { en: "A habit takes *about two months.*", nl: "Een gewoonte kost *zo'n twee maanden.*", de: "Eine Gewohnheit braucht *etwa zwei Monate.*", es: "Un hábito cuesta *unos dos meses.*", fr: "Une habitude demande *environ deux mois.*", pt: "Um hábito leva *cerca de dois meses.*", tr: "Bir alışkanlık *yaklaşık iki ay* sürer." }
+      payoff: { en: "Plan *two to five months,* not three weeks.", nl: "Plan *twee tot vijf maanden,* geen drie weken.", de: "Plane *zwei bis fünf Monate,* nicht drei Wochen.", es: "Planea *dos a cinco meses,* no tres semanas.", fr: "Prévois *deux à cinq mois,* pas trois semaines.", pt: "Planeia *dois a cinco meses,* não três semanas.", tr: "*İki ila beş ay* planla, üç hafta değil." }
+      sub: { en: "It differs a lot from person to person.", nl: "Het verschilt sterk van mens tot mens.", de: "Es unterscheidet sich stark von Mensch zu Mensch.", es: "Varía mucho de una persona a otra.", fr: "Ça varie beaucoup d'une personne à l'autre.", pt: "Varia muito de pessoa para pessoa.", tr: "Kişiden kişiye çok değişir." }
+      vakjes:
+        bewijs:
+          ref: 1
+          bron: "A 2024 systematic review and meta-analysis of 20 studies … refute the idea that habits form in about 21 days … Medians were 59 to 66 days"
 
   - key: twee-tot-vijf-maanden
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "2 to 5 months"
       body: "Plan on that before a habit feels automatic. The studies are few, so it's a range, not a deadline."
@@ -51,6 +74,8 @@ tips:
 
   - key: eigen-tempo
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "4 to 335 days"
       body: "Estimates for one eating habit ranged that wide in a trial, partly projected. People differ a lot."
@@ -75,6 +100,8 @@ tips:
 
   - key: dag-gemist
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "One missed day"
       body: "Myth: one missed day breaks a habit. In a 12-week study it barely mattered. Just carry on the next day."
@@ -96,9 +123,30 @@ tips:
     tr:
       title: "Bir gün kaçırmak"
       body: "Efsane: bir gün kaçırmak alışkanlığı bozar. 12 haftalık bir çalışmada pek fark etmedi. Ertesi gün devam et."
+    film:
+      reviewed: "8cb9c29c74b9ba11"
+      v: 2
+      nr: 12
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "One missed day *breaks your habit.*", nl: "Eén gemiste dag *breekt je gewoonte.*", de: "Ein verpasster Tag *zerstört die Gewohnheit.*", es: "Un día perdido *rompe el hábito.*", fr: "Un jour manqué *casse l'habitude.*", pt: "Um dia falhado *quebra o hábito.*", tr: "Kaçırılan bir gün *alışkanlığı bozar.*" }
+      dacht: { en: "habit broken", nl: "gewoonte kapot", de: "Gewohnheit kaputt", es: "hábito roto", fr: "habitude cassée", pt: "hábito quebrado", tr: "alışkanlık bozulur" }
+      klopt: { en: "no noticeable effect", nl: "geen merkbaar effect", de: "kein spürbarer Effekt", es: "sin efecto notable", fr: "aucun effet notable", pt: "sem efeito notável", tr: "belirgin etki yok" }
+      zinnen:
+        aanloop: { en: "*96 people* repeated one behaviour for 12 weeks.", nl: "*96 mensen* herhaalden 12 weken dagelijks een gedrag.", de: "*96 Personen* wiederholten 12 Wochen täglich ein Verhalten.", es: "*96 personas* repitieron un hábito a diario 12 semanas.", fr: "*96 personnes* ont répété un comportement 12 semaines.", pt: "*96 pessoas* repetiram um comportamento 12 semanas.", tr: "*96 kişi* 12 hafta bir davranışı tekrarladı." }
+        uitkomst: { en: "One missed day had *no noticeable effect.*", nl: "Eén gemiste dag had *geen merkbaar effect.*", de: "Ein verpasster Tag hatte *keinen spürbaren Effekt.*", es: "Un día perdido no tuvo *efecto notable.*", fr: "Un jour manqué n'a eu *aucun effet notable.*", pt: "Um dia falhado não teve *efeito notável.*", tr: "Kaçırılan bir gün *belirgin etki* yapmadı." }
+      payoff: { en: "Next day, *just carry on.*", nl: "Ga de volgende dag *gewoon door.*", de: "Mach am nächsten Tag *einfach weiter.*", es: "Al día siguiente, *sigue como siempre.*", fr: "Le lendemain, *continue simplement.*", pt: "No dia seguinte, *continua como sempre.*", tr: "Ertesi gün *aynen devam et.*" }
+      sub: { en: "No need to make up for it by doing double.", nl: "Dubbel doen om het goed te maken hoeft niet.", de: "Doppelt nachholen ist nicht nötig.", es: "No hace falta compensar haciendo el doble.", fr: "Pas besoin de rattraper en faisant double.", pt: "Não precisas de compensar a dobrar.", tr: "Telafi için iki katı yapmana gerek yok." }
+      vakjes:
+        bewijs:
+          ref: 2
+          bron: "In a study of 96 volunteers who repeated a chosen behaviour daily for 12 weeks, missing one opportunity did not materially affect the habit formation process"
 
   - key: niet-inhalen
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Missed a day"
       body: "Just go back to your normal plan. No need to train double or eat much less the next day."
@@ -123,6 +171,8 @@ tips:
 
   - key: zelfde-plek
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Same time, same place"
       body: "A stable setting built stronger habits. Train at a set time and place, bag packed the night before."
@@ -147,6 +197,8 @@ tips:
 
   - key: vast-signaal
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "After breakfast"
       body: "Tying a habit to a routine like this worked about as well as a set time, in a trial of 192 adults."
@@ -168,9 +220,29 @@ tips:
     tr:
       title: "Kahvaltıdan sonra"
       body: "Alışkanlığı böyle bir rutine bağlamak, 192 yetişkinde sabit saat kadar işe yaradı."
+    film:
+      reviewed: "362b21bf11caed56"
+      v: 2
+      nr: 41
+      vorm: kort
+      categorie: training
+      haak: { en: "What helps a habit *stick?*", nl: "Wat helpt een gewoonte te *blijven?*", de: "Was hilft einer Gewohnheit, *zu bleiben?*", es: "¿Qué ayuda a que un hábito *se quede?*", fr: "Qu'est-ce qui fait *tenir* une habitude ?", pt: "O que ajuda um hábito a *ficar?*", tr: "Bir alışkanlığın *kalıcı* olmasına ne yardım eder?" }
+      dacht: { en: "only a fixed time", nl: "alleen een vaste tijd", de: "nur eine feste Uhrzeit", es: "solo una hora fija", fr: "seulement une heure fixe", pt: "só uma hora fixa", tr: "sadece sabit saat" }
+      klopt: { en: "a routine works too", nl: "een routine werkt ook", de: "eine Routine geht auch", es: "una rutina también vale", fr: "une routine marche aussi", pt: "uma rotina também serve", tr: "rutin de işe yarar" }
+      zinnen:
+        aanloop: { en: "A trial compared two cues in *192 adults.*", nl: "Een studie vergeleek twee signalen bij *192 volwassenen.*", de: "Eine Studie verglich zwei Auslöser bei *192 Erwachsenen.*", es: "Un estudio comparó dos señales en *192 adultos.*", fr: "Une étude a comparé deux signaux chez *192 adultes.*", pt: "Um estudo comparou dois sinais em *192 adultos.*", tr: "Bir çalışma *192 yetişkinde* iki ipucunu karşılaştırdı." }
+        uitkomst: { en: "Routine or set time worked *about equally well.*", nl: "Routine of vaste tijd werkte *ongeveer even goed.*", de: "Routine oder feste Zeit wirkten *etwa gleich gut.*", es: "Rutina u hora fija funcionaron *casi igual de bien.*", fr: "Routine ou heure fixe : *à peu près pareil.*", pt: "Rotina ou hora fixa funcionaram *quase igual.*", tr: "Rutin ya da sabit saat *yaklaşık aynı* çalıştı." }
+      payoff: { en: "Pick a cue, like *after breakfast.*", nl: "Kies een signaal, bijvoorbeeld *na het ontbijt.*", de: "Wähle einen Auslöser, etwa *nach dem Frühstück.*", es: "Elige una señal, como *después del desayuno.*", fr: "Choisis un signal, comme *après le petit-déj.*", pt: "Escolhe um sinal, como *depois do pequeno-almoço.*", tr: "Bir ipucu seç, mesela *kahvaltıdan sonra.*" }
+      sub: { en: "Choose what fits your day, then repeat it.", nl: "Kies wat bij je dag past, en herhaal het.", de: "Wähl, was zu deinem Tag passt, und wiederhol es.", es: "Elige lo que encaje en tu día y repítelo.", fr: "Prends ce qui s'intègre à ta journée et répète.", pt: "Escolhe o que cabe no teu dia e repete.", tr: "Gününe uyanı seç ve tekrarla." }
+      vakjes:
+        bewijs:
+          ref: 5
+          bron: "In a trial with 192 adults, linking a nutrition habit to an existing routine (\"after breakfast\") and linking it to a set time (\"at 9:00\") worked about equally well"
 
   - key: zelf-kiezen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Your own choice"
       body: "Habits people picked themselves ended up stronger than ones handed to them, in one study."
@@ -195,6 +267,8 @@ tips:
 
   - key: eerste-herhalingen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Early days"
       body: "A habit grows fastest in the first repetitions. Later ones add less."
@@ -219,6 +293,9 @@ tips:
 
   - key: welk-dieet
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "The right diet"
       body: "Myth: picking the right diet is key. In a year-long trial of four diets, sticking to one mattered. Which hardly did."

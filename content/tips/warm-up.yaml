@@ -3,6 +3,8 @@ emoji: "🌡️"
 tips:
   - key: blessures
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Injuries"
       body: "Myth: a warm-up prevents injuries. Experts found no short-term support. It may lower risk, but proof is lacking."
@@ -27,6 +29,8 @@ tips:
 
   - key: rekken-als-opwarming
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Stretching"
       body: "Myth: stretching is the best warm-up. For lifting, a dynamic warm-up works better for most people, says the ACSM."
@@ -51,6 +55,8 @@ tips:
 
   - key: lang-rekken
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "60 seconds"
       body: "Is the most to hold a stretch per muscle right before a max or explosive effort, stretching experts advise."
@@ -75,6 +81,8 @@ tips:
 
   - key: kort-rekken
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Short stretches"
       body: "Inside a dynamic warm-up, they don't have the drawback of long holds, stretching experts say."
@@ -99,6 +107,8 @@ tips:
 
   - key: opbouwen
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Build up"
       body: "A few minutes of easy movement, then lighter sets of your first lift. So your first heavy set isn't your first set."
@@ -123,6 +133,8 @@ tips:
 
   - key: opwarmsets-als-meetlat
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Feels heavy"
       body: "Lighter warm-up sets feeling unusually heavy? That tells you something about the day."
@@ -147,6 +159,8 @@ tips:
 
   - key: licht-houden
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Keep it light"
       body: "Don't turn your warm-up into a workout. Save your effort for the work sets."
@@ -171,6 +185,8 @@ tips:
 
   - key: compleet
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Complete"
       body: "A complete warm-up works best, a 2026 panel of sport experts agreed. They had athletes in mind, not the gym."
@@ -195,6 +211,8 @@ tips:
 
   - key: een-routine
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "One routine"
       body: "Myth: there's one right warm-up. Experts say it depends on context and sport. There's none to copy."
@@ -219,6 +237,8 @@ tips:
 
   - key: richtlijnen-zwijgen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Not mentioned"
       body: "The ACSM's stands on strength training, from 2009 and 2026, don't mention warming up at all."

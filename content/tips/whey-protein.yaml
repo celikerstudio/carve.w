@@ -3,6 +3,8 @@ emoji: "🫗"
 tips:
   - key: niet-nodig
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Need whey"
       body: "Myth: you need whey to build muscle. You need enough protein, and food can cover it. Whey just makes it easy."
@@ -27,6 +29,9 @@ tips:
 
   - key: plafond-1-6-gram
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "1.6 g"
       body: "Of protein per kg a day in total: above that, extra protein added no more fat-free mass in trials."
@@ -51,6 +56,9 @@ tips:
 
   - key: wat-het-oplevert
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "0.3 kg"
       body: "Of fat-free mass is what protein supplements added on average to training, in trials of 6 weeks or more."
@@ -75,6 +83,9 @@ tips:
 
   - key: een-portie
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "20 to 40 g"
       body: "Protein in a normal scoop, or about 0.25 g per kg of bodyweight. At 80 kg that's 20 g."
@@ -96,9 +107,124 @@ tips:
     tr:
       title: "20-40 g"
       body: "Normal bir ölçekteki protein, ya da kilo başına yaklaşık 0,25 g. 80 kiloda 20 g."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "Why do lifters swear by *whey?*"
+            nl: "Waarom zweren lifters bij *whey?*"
+            de: "Warum schwören Lifter auf *Whey?*"
+            es: "¿Por qué los levantadores juran por el *whey?*"
+            fr: "Pourquoi les pratiquants jurent par la *whey ?*"
+            pt: "Porque é que quem treina jura pelo *whey?*"
+            tr: "Sporcular neden *whey'e* güveniyor?"
+        - type: figure
+          lead:
+            en: "Whey is"
+            nl: "Whey is voor"
+            de: "Whey besteht zu"
+            es: "El whey es"
+            fr: "La whey contient"
+            pt: "O whey tem"
+            tr: "Whey'in"
+          value: "11%"
+          label:
+            en: "leucine"
+            nl: "leucine"
+            de: "Leucin"
+            es: "leucina"
+            fr: "leucine"
+            pt: "leucina"
+            tr: "lösin"
+          caption:
+            en: "More than any other common protein source."
+            nl: "Meer dan elke andere gewone eiwitbron."
+            de: "Mehr als jede andere übliche Eiweißquelle."
+            es: "Más que cualquier otra fuente de proteína común."
+            fr: "Plus que toute autre source de protéines courante."
+            pt: "Mais do que qualquer outra fonte de proteína comum."
+            tr: "Diğer yaygın protein kaynaklarından daha fazla."
+          source: "Whey has more of it than any other common protein source, at about 11%"
+          ref: 1
+        - type: threshold
+          lead:
+            en: "One 25 g scoop"
+            nl: "Eén scoop van 25 g"
+            de: "Ein Messlöffel mit 25 g"
+            es: "Un cacito de 25 g"
+            fr: "Une dose de 25 g"
+            pt: "Uma dose de 25 g"
+            tr: "25 g'lık bir ölçek"
+          value: 2.75
+          unit: "g"
+          items: ["🥄"]
+          caption:
+            en: "Leucine is the signal for your muscles to build."
+            nl: "Leucine is het signaal voor je spieren om te bouwen."
+            de: "Leucin ist das Signal für deine Muskeln zu wachsen."
+            es: "La leucina es la señal para que tus músculos crezcan."
+            fr: "La leucine est le signal pour que tes muscles se construisent."
+            pt: "A leucina é o sinal para os teus músculos crescerem."
+            tr: "Lösin, kaslarına büyüme sinyalini verir."
+          source: "A 25 g serving of whey protein contains about 2.75 g."
+          ref: 1
+        - type: figure
+          lead:
+            en: "On average"
+            nl: "Gemiddeld"
+            de: "Im Schnitt"
+            es: "De media"
+            fr: "En moyenne"
+            pt: "Em média"
+            tr: "Ortalama"
+          value: "+0.3"
+          label:
+            en: "kg lean mass"
+            nl: "kg vetvrije massa"
+            de: "kg fettfreie Masse"
+            es: "kg de masa magra"
+            fr: "kg de masse maigre"
+            pt: "kg de massa magra"
+            tr: "kg yağsız kütle"
+          caption:
+            en: "On top of training, in trials of 6 weeks or more."
+            nl: "Bovenop je training, in proeven van 6 weken of meer."
+            de: "Zusätzlich zum Training, in Studien ab 6 Wochen."
+            es: "Además del entrenamiento, en estudios de 6 semanas o más."
+            fr: "En plus de l'entraînement, sur des essais de 6 semaines ou plus."
+            pt: "Além do treino, em estudos de 6 semanas ou mais."
+            tr: "Antrenmana ek olarak, 6 hafta veya daha uzun çalışmalarda."
+          source: "protein supplements added on average 0.3 kg of extra fat-free mass in trials of 6 weeks or more"
+          ref: 2
+        - type: checklist
+          items:
+            - en: "After training"
+              nl: "Na de training"
+              de: "Nach dem Training"
+              es: "Después de entrenar"
+              fr: "Après l'entraînement"
+              pt: "Depois do treino"
+              tr: "Antrenmandan sonra"
+            - en: "With breakfast"
+              nl: "Bij het ontbijt"
+              de: "Zum Frühstück"
+              es: "En el desayuno"
+              fr: "Au petit-déjeuner"
+              pt: "Ao pequeno-almoço"
+              tr: "Kahvaltıda"
+            - en: "Between meals"
+              nl: "Tussen maaltijden"
+              de: "Zwischen den Mahlzeiten"
+              es: "Entre comidas"
+              fr: "Entre les repas"
+              pt: "Entre refeições"
+              tr: "Öğün aralarında"
 
   - key: leucine
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "2.75 g"
       body: "Of leucine in 25 g of whey. Whey is about 11% leucine, more than any other common protein."
@@ -123,6 +249,8 @@ tips:
 
   - key: concentraat-of-isolaat
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "70 to 80%"
       body: "Protein in concentrate, over 90% in isolate. Isolate gives more per scoop, concentrate costs less."
@@ -147,6 +275,9 @@ tips:
 
   - key: na-de-training
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Right after"
       body: "Myth: the shake must come right after training. Your total protein for the day matters more."
@@ -171,6 +302,8 @@ tips:
 
   - key: nieren
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Kidneys"
       body: "Myth: whey is bad for your kidneys. Not in healthy people. With kidney disease, talk to your doctor first."
@@ -195,6 +328,9 @@ tips:
 
   - key: verdeel-over-de-dag
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Every 3 to 4 hours"
       body: "Spread protein evenly over the day, the ISSN advises. A shake can fill one of those moments."

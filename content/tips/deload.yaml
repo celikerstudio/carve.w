@@ -3,6 +3,8 @@ emoji: "🪫"
 tips:
   - key: wat-het-is
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Deload"
       body: "A stretch where you train less on purpose, to lower fatigue and get ready for your next block."
@@ -27,6 +29,8 @@ tips:
 
   - key: elke-4-tot-8-weken
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "Every 4 to 8 weeks"
       body: "Myth: you should deload every 4 to 8 weeks. That's a coaching habit built on an assumption, not evidence."
@@ -48,9 +52,30 @@ tips:
     tr:
       title: "Her 4-8 haftada"
       body: "Efsane: her 4-8 haftada deload yapmalısın. Bu kanıta değil, bir varsayıma dayanan antrenör alışkanlığı."
+    film:
+      reviewed: "37f5bdfb814f6630"
+      v: 2
+      nr: 13
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Every 4 to 8 weeks, you must *deload.*", nl: "Elke 4 tot 8 weken moet je *deloaden.*", de: "Alle 4 bis 8 Wochen musst du *deloaden.*", es: "Cada 4 a 8 semanas debes hacer *deload.*", fr: "Toutes les 4 à 8 semaines, il faut *deloader.*", pt: "A cada 4 a 8 semanas tens de fazer *deload.*", tr: "Her 4-8 haftada bir *deload* yapmalısın." }
+      dacht: { en: "every 4 to 8 weeks", nl: "elke 4 tot 8 weken", de: "alle 4 bis 8 Wochen", es: "cada 4 a 8 semanas", fr: "toutes les 4 à 8 semaines", pt: "a cada 4 a 8 semanas", tr: "her 4-8 haftada" }
+      klopt: { en: "not shown to be needed", nl: "niet bewezen nodig", de: "nicht als nötig belegt", es: "no se ha probado", fr: "pas prouvé nécessaire", pt: "não provado necessário", tr: "gerekli olduğu kanıtlı değil" }
+      zinnen:
+        aanloop: { en: "A *habit among coaches,* not a finding.", nl: "Dit is een *gewoonte van coaches,* geen bevinding.", de: "Das ist eine *Gewohnheit von Trainern,* kein Befund.", es: "Es una *costumbre de entrenadores,* no un hallazgo.", fr: "C'est une *habitude de coachs,* pas une découverte.", pt: "É um *hábito de treinadores,* não uma descoberta.", tr: "Bu *antrenörlerin alışkanlığı,* bir bulgu değil." }
+        uitkomst: { en: "Whether you need it is *not shown.*", nl: "Of je het nodig hebt, is *niet bewezen.*", de: "Ob du es brauchst, ist *nicht belegt.*", es: "Que lo necesites *no está demostrado.*", fr: "Qu'il soit nécessaire n'est *pas démontré.*", pt: "Que precises dele *não está provado.*", tr: "Gerekli olup olmadığı *kanıtlanmış değil.*" }
+      payoff: { en: "Worn out or stalled? *Try a deload.*", nl: "Moe of vastgelopen? *Probeer een deload.*", de: "Erschöpft oder festgefahren? *Probier einen Deload.*", es: "¿Agotado o estancado? *Prueba un deload.*", fr: "Épuisé ou bloqué ? *Essaie un deload.*", pt: "Cansado ou estagnado? *Experimenta um deload.*", tr: "Yorgun ya da tıkandın mı? *Deload dene.*" }
+      sub: { en: "Do fewer sets; the weight can stay.", nl: "Doe minder sets; het gewicht mag blijven.", de: "Weniger Sätze; das Gewicht darf bleiben.", es: "Haz menos series; el peso puede quedarse.", fr: "Fais moins de séries ; le poids peut rester.", pt: "Faz menos séries; o peso pode ficar.", tr: "Daha az set yap; ağırlık aynı kalabilir." }
+      vakjes:
+        bewijs:
+          ref: 1
+          bron: "describe regular planned deloading every 4 to 8 weeks as common"
 
   - key: minder-volume
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Fewer sets"
       body: "That's the core of a deload: fewer sets, reps or sessions. You can keep your usual exercises."
@@ -75,6 +100,8 @@ tips:
 
   - key: zelfde-gewicht
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Lighter weights"
       body: "Myth: a deload means lighter weights. The same weight is fine, as long as you do clearly less work."
@@ -99,6 +126,8 @@ tips:
 
   - key: geen-taper
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Taper"
       body: "A taper peaks you for a competition. A deload can come anywhere in your plan and is there for recovery."
@@ -123,6 +152,8 @@ tips:
 
   - key: week-vrij
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "A week off"
       body: "Halfway through 9 weeks, it kept leg size similar in trained people. Strength rose less than training through."
@@ -147,6 +178,8 @@ tips:
 
   - key: wat-wedstrijdsporters-doen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Every 5.6 weeks"
       body: "Competitive lifters deloaded about that often, for around 6 days. That shows a habit, not what works."
@@ -171,6 +204,8 @@ tips:
 
   - key: zonder-deload
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "65%"
       body: "Of competitors who do deload still thought they could keep progressing without one."
@@ -195,6 +230,8 @@ tips:
 
   - key: lange-dip
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Long slump"
       body: "Myth: a deload fixes any slump. An easier week is for normal fatigue. Flat for weeks? The problem may be bigger."

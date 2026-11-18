@@ -3,6 +3,8 @@ emoji: "📓"
 tips:
   - key: eten-bewegen-gewicht
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Three things"
       body: "Weight loss programmes usually have you track your food, your activity and your weight."
@@ -27,6 +29,9 @@ tips:
 
   - key: wekelijks-wegen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Weekly"
       body: "Weighing yourself weekly or more often helps keep lost weight off, a US guideline adds."
@@ -51,6 +56,8 @@ tips:
 
   - key: verband-geen-oorzaak
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Weighing often"
       body: "Myth: weighing often keeps weight off. It's a link, not proof. Frequent weighers may be more committed overall."
@@ -75,6 +82,8 @@ tips:
 
   - key: weekschommeling
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "Early week"
       body: "Myth: a high weigh-in means you gained. Weight runs higher early in the week and falls during it. That's normal."
@@ -96,9 +105,30 @@ tips:
     tr:
       title: "Hafta başı"
       body: "Efsane: yüksek tartı kilo aldın demek. Kilo hafta başında yüksek, sonra düşer. Bu normal."
+    film:
+      reviewed: "534177fd7ef91870"
+      v: 2
+      nr: 25
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "A high weigh-in means *you gained.*", nl: "Een hoge weging betekent *aangekomen.*", de: "Ein hoher Wert heißt: *zugenommen.*", es: "Un peso alto significa *que engordaste.*", fr: "Un chiffre haut veut dire *grossi.*", pt: "Um peso alto significa *que engordaste.*", tr: "Yüksek tartı *kilo aldığın* demek." }
+      dacht: { en: "weight gained", nl: "aangekomen", de: "hoher Wert, zugenommen", es: "peso alto, engordado", fr: "chiffre haut, grossi", pt: "peso alto, engordaste", tr: "yüksek sayı, kilo aldın" }
+      klopt: { en: "a normal weekly swing", nl: "normale weekschommeling", de: "hoher Wert, normale Schwankung", es: "peso alto, variación normal", fr: "chiffre haut, variation normale", pt: "peso alto, variação normal", tr: "yüksek sayı, normal dalgalanma" }
+      zinnen:
+        aanloop: { en: "*80 adults* were weighed across the week.", nl: "*80 volwassenen* werden de hele week gewogen.", de: "*80 Erwachsene* wurden die ganze Woche gewogen.", es: "*80 adultos* se pesaron durante la semana.", fr: "*80 adultes* ont été pesés toute la semaine.", pt: "*80 adultos* foram pesados durante a semana.", tr: "*80 yetişkin* hafta boyunca tartıldı." }
+        uitkomst: { en: "Higher early in the week, lower later: *normal.*", nl: "Begin van de week hoger, later lager: *normaal.*", de: "Wochenanfang höher, später niedriger: *normal.*", es: "Más al inicio de semana, menos después: *normal.*", fr: "Plus haut en début de semaine : *normal.*", pt: "Mais alto no início da semana, depois desce: *normal.*", tr: "Hafta başında yüksek, sonra düşer: *normal.*" }
+      payoff: { en: "Weigh on set days, compare *weekly averages.*", nl: "Weeg op vaste dagen, vergelijk *weekgemiddelden.*", de: "Wiege an festen Tagen, vergleiche *Wochenschnitte.*", es: "Pésate fijo, compara *medias semanales.*", fr: "Pèse-toi les mêmes jours, compare *les moyennes.*", pt: "Pesa-te nos mesmos dias, compara *médias semanais.*", tr: "Aynı günler tart, *haftalık ortalamaları* karşılaştır." }
+      sub: { en: "One weigh-in says little.", nl: "Eén weging zegt weinig.", de: "Eine Wägung sagt wenig.", es: "Un solo pesaje dice poco.", fr: "Une seule pesée dit peu.", pt: "Uma só pesagem diz pouco.", tr: "Tek bir tartı pek bir şey söylemez." }
+      vakjes:
+        bewijs:
+          ref: 3
+          bron: "In a study of 80 adults, weight was higher early in the week and fell during the week, and the authors say such weekly swings should be seen as normal and not as weight gain"
 
   - key: zelfde-moment
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Same time"
       body: "Weigh at the same time of day. Daily? Compare one week's average with the week before."
@@ -123,6 +153,8 @@ tips:
 
   - key: vinkje-per-training
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "A tick"
       body: "One for each workout shows how consistent you were, even in a week when the scale did nothing."
@@ -147,6 +179,8 @@ tips:
 
   - key: klein-houden
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Keep it small"
       body: "Track only what you'll still track in a month. A log you keep up beats a detailed one you drop."
@@ -171,6 +205,8 @@ tips:
 
   - key: als-het-je-onrustig-maakt
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Anxious"
       body: "Does weighing or logging food make you anxious, or have you had an eating disorder? Talk to your doctor first."

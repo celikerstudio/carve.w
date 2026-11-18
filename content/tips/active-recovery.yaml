@@ -3,6 +3,8 @@ emoji: "🚶"
 tips:
   - key: wat-het-is
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Active recovery"
       body: "Easy movement that gets blood flowing and eases stiffness, without adding much fatigue."
@@ -27,6 +29,8 @@ tips:
 
   - key: tien-tot-dertig-minuten
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "10 to 30 minutes"
       body: "Of easy movement is enough, on a rest day or after training."
@@ -51,6 +55,8 @@ tips:
 
   - key: neusademhaling
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Nose breathing"
       body: "That's how easy active recovery should feel: you breathe through your nose and can still talk."
@@ -75,6 +81,8 @@ tips:
 
   - key: wat-telt
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "A walk"
       body: "Counts as active recovery. So do light cycling and an easy swim. Pair it with good sleep."
@@ -99,6 +107,8 @@ tips:
 
   - key: minder-pijn-voelen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Less sore"
       body: "Light activity can make you feel less sore, and keeps you moving well for your next session."
@@ -123,6 +133,8 @@ tips:
 
   - key: rustdag-stilzitten
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Sitting still"
       body: "Myth: rest days mean not moving at all. That tends to leave you stiff and sluggish. Some easy movement helps."
@@ -147,6 +159,8 @@ tips:
 
   - key: geen-extra-training
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Extra sets"
       body: "Myth: recovery days are for extra volume. Going hard adds hidden fatigue. Keep it easy so it stays recovery."

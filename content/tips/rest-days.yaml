@@ -3,6 +3,8 @@ emoji: "🏖️"
 tips:
   - key: deel-van-het-schema
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Part of the plan"
       body: "A rest day is a planned day without hard training. It's there for recovery, adaptation and staying injury-free."
@@ -27,6 +29,8 @@ tips:
 
   - key: een-tot-drie-per-week
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "1 to 3 a week"
       body: "Rest days, depending on how much you train and how well you recover."
@@ -51,6 +55,8 @@ tips:
 
   - key: na-zware-dagen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "After heavy days"
       body: "Plan your rest days after your heavy or high-volume sessions."
@@ -75,6 +81,8 @@ tips:
 
   - key: niet-minder-eten
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "Eat less"
       body: "Myth: eat less on a rest day. Under-eating slows recovery. Eat to your goal and keep your protein up."
@@ -99,6 +107,8 @@ tips:
 
   - key: sport-voor-de-lol
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Sport for fun"
       body: "Myth: hard sport for fun counts as rest. It adds fatigue. Keep rest days to walks and light mobility."
@@ -123,6 +133,8 @@ tips:
 
   - key: dag-goed-gebruiken
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Use the day"
       body: "A rest day is a good moment to prep meals, sleep a bit more and look back at your technique."
@@ -147,6 +159,8 @@ tips:
 
   - key: rust-overslaan
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Skipping rest"
       body: "Ignoring the signals and skipping rest days can lead to overuse problems."
@@ -171,6 +185,8 @@ tips:
 
   - key: heel-moe
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Worn out"
       body: "Extremely fatigued? Consider an extra rest day or a deload."

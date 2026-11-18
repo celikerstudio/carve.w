@@ -3,6 +3,8 @@ emoji: "✈️"
 tips:
   - key: geen-volledige-pauze
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "20 to 40 minutes"
       body: "Myth: travel means a training break. Short sessions keep skill and strength better than stopping."
@@ -27,6 +29,8 @@ tips:
 
   - key: elastieken-mee
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Bands"
       body: "Pack them with a simple plan: push, pull and legs with bodyweight plus bands. Or book a hotel with a gym."
@@ -51,6 +55,8 @@ tips:
 
   - key: eiwit-bij-elke-maaltijd
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Eggs and yoghurt"
       body: "Build each meal around protein like that, or lean meat. Add fruit and veg, and go easy on rich extras."
@@ -75,6 +81,8 @@ tips:
 
   - key: vroeg-trainen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Train early"
       body: "On a work trip, train early in the day, before meetings and dinners take over."
@@ -99,6 +107,8 @@ tips:
 
   - key: vliegen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "After a flight"
       body: "Drink enough on the flight and take a walk once you land. It helps with travel fatigue."
@@ -123,6 +133,8 @@ tips:
 
   - key: jetlag
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Local time"
       body: "Line up your light and sleep with it, with steady bed and wake times. Ignoring jet lag drags the fatigue out."

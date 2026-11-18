@@ -3,6 +3,9 @@ emoji: "⏸️"
 tips:
   - key: hoe-het-werkt
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "10 to 30 seconds"
       body: "Rest that long after stopping 1 to 2 reps short of failure, then add 2 to 5 reps. Repeat once if form holds."
@@ -27,6 +30,8 @@ tips:
 
   - key: waarom-korte-rust
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Phosphocreatine"
       body: "A short rest partly refills this fast fuel in your muscle. That's how you squeeze out extra reps."
@@ -51,6 +56,8 @@ tips:
 
   - key: welke-oefeningen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Machines"
       body: "Use rest-pause on machines or lifts with safeties. Skip it on technical free-weight lifts."
@@ -75,6 +82,8 @@ tips:
 
   - key: hoe-vaak
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "1 or 2 exercises"
       body: "Per session is enough rest-pause. Performance drops the next day? Use it less often."
@@ -99,6 +108,8 @@ tips:
 
   - key: stop-bij-slechte-vorm
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Junk reps"
       body: "Stop when your form goes. Reps you grind out with poor form under fatigue are junk."

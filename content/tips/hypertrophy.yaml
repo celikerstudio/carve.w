@@ -3,6 +3,9 @@ emoji: "📈"
 tips:
   - key: falen-geen-voordeel
     kind: myth
+    score: 5
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "To failure"
       body: "Myth: training to failure builds more muscle. 15 studies found no edge over stopping just short of it."
@@ -24,9 +27,30 @@ tips:
     tr:
       title: "Tükenişe kadar"
       body: "Efsane: tükenişe kadar çalışmak daha çok kas yapar. 15 çalışma hemen önce durmaya göre fayda bulmadı."
+    film:
+      reviewed: "06b26ee8396d90b0"
+      v: 2
+      nr: 2
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Training to failure builds *more muscle.*", nl: "Tot falen trainen bouwt *meer spier.*", de: "Bis zum Versagen trainieren baut *mehr Muskeln.*", es: "Entrenar hasta el fallo da *más músculo.*", fr: "Aller à l'échec fait *plus de muscle.*", pt: "Treinar até à falha dá *mais músculo.*", tr: "Tükenişe kadar çalışmak *daha çok kas* yapar." }
+      dacht: { en: "more muscle", nl: "meer spier", de: "mehr Muskeln", es: "más músculo", fr: "plus de muscle", pt: "mais músculo", tr: "daha çok kas" }
+      klopt: { en: "just as much muscle", nl: "net zo veel spier", de: "gleich viel Muskeln", es: "el mismo músculo", fr: "autant de muscle", pt: "o mesmo músculo", tr: "aynı kadar kas" }
+      zinnen:
+        aanloop: { en: "*15 studies* compared failure with stopping just short.", nl: "*15 studies* vergeleken falen met net ervoor.", de: "*15 Studien* verglichen Versagen mit knapp davor.", es: "*15 estudios* compararon el fallo con parar antes.", fr: "*15 études* ont comparé l'échec et l'arrêt juste avant.", pt: "*15 estudos* compararam a falha com parar antes.", tr: "*15 çalışma* tükenişi, hemen öncesinde durmakla kıyasladı." }
+        uitkomst: { en: "Stopping just short works *just as well.*", nl: "Net ervoor stoppen werkt *net zo goed.*", de: "Knapp davor aufhören wirkt *genauso gut.*", es: "Parar justo antes funciona *igual de bien.*", fr: "S'arrêter juste avant marche *aussi bien.*", pt: "Parar mesmo antes funciona *igualmente bem.*", tr: "Hemen öncesinde durmak *aynı kadar iyi* çalışır." }
+      payoff: { en: "Stop *2 or 3 reps* short of failure.", nl: "Stop *2 à 3 herhalingen* voor falen.", de: "Hör *2 bis 3 Wiederholungen* vor dem Versagen auf.", es: "Para *2 o 3 repeticiones* antes del fallo.", fr: "Arrête-toi *2 ou 3 reps* avant l'échec.", pt: "Para *2 ou 3 repetições* antes da falha.", tr: "Tükenişten *2-3 tekrar* önce dur." }
+      sub: { en: "Still hard: the last reps are slow.", nl: "Wel zwaar: de laatste gaan traag.", de: "Trotzdem hart: die letzten Wiederholungen sind langsam.", es: "Sigue siendo duro: las últimas van lentas.", fr: "Ça reste dur : les dernières sont lentes.", pt: "Continua a ser duro: as últimas vão lentas.", tr: "Yine de zor: son tekrarlar yavaş." }
+      vakjes:
+        bewijs:
+          ref: 8
+          bron: "A 2023 meta-analysis of 15 studies in healthy adults, one of the reviews behind that ACSM finding, found no evidence that training to momentary failure beats stopping short of it … ending sets near failure or with 2 to 3 reps in reserve"
 
   - key: dichter-bij-falen
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Close to failure"
       body: "Muscles grew more when sets ended closer to it, in one exploratory analysis. Skip the easy sets."
@@ -51,6 +75,9 @@ tips:
 
   - key: excentrisch
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "The lowering"
       body: "The ACSM found more growth with eccentric overload: extra weight or time while you lower the weight."
@@ -75,6 +102,9 @@ tips:
 
   - key: rust-60-90
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "60 to 90 seconds"
       body: "Resting over 60 seconds helped growth a little in nine studies. Past 90, no difference showed up."
@@ -99,6 +129,8 @@ tips:
 
   - key: rust-acsm-2026
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "No fixed rest"
       body: "The 2026 ACSM stand gives no rest time. Too little data to say whether rest affects growth."
@@ -123,6 +155,8 @@ tips:
 
   - key: kort-rusten
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Short on time"
       body: "Shorter rests work, but expect fewer reps later on. Ideally, rest until you can do the next set well."
@@ -147,6 +181,8 @@ tips:
 
   - key: progressie-niet-meteen
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "More weight"
       body: "Myth: no results without adding weight. The first gains come without it. You need more later to keep going."
@@ -171,6 +207,8 @@ tips:
 
   - key: zelfde-sets
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "One extra set"
       body: "Doing the same few sets for months? Add one set per muscle as a simple next step."
@@ -195,6 +233,8 @@ tips:
 
   - key: hoe-snel
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Months"
       body: "That's the scale to judge growth on, with photos, measurements and your lifts. There's no set rate."

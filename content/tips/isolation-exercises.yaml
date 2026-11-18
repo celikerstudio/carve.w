@@ -3,6 +3,8 @@ emoji: "🦾"
 tips:
   - key: minder-techniek
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Less skill"
       body: "Exercises like knee extensions and curls target one muscle and ask for less skill, the ACSM notes."
@@ -27,6 +29,9 @@ tips:
 
   - key: niet-verplicht
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Must-do"
       body: "Myth: you must do isolation exercises. You don't. They're handy for muscles your compound lifts barely reach."
@@ -51,6 +56,9 @@ tips:
 
   - key: meer-spier
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "More muscle"
       body: "Myth: isolation builds more muscle. In the studies that compared them, neither side clearly built more."
@@ -75,6 +83,8 @@ tips:
 
   - key: rust-isolatie
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "60 to 90 seconds"
       body: "Of rest can be enough for single-joint and some machine exercises, an expert stand for athletes says."
@@ -99,6 +109,8 @@ tips:
 
   - key: rust-acsm
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "1 to 2 minutes"
       body: "Of rest between sets for growth, the ACSM advised beginners and intermediates back in 2009."
@@ -123,6 +135,8 @@ tips:
 
   - key: hoeken
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Many angles"
       body: "Mix compound and isolation work from different angles to train the whole muscle, experts advise."
@@ -147,6 +161,8 @@ tips:
 
   - key: acsm-nu
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "2026 update"
       body: "The ACSM found too few data to prefer isolation or compound lifts for growth. In 2009 it advised both."

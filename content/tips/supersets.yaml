@@ -3,6 +3,8 @@ emoji: "🔗"
 tips:
   - key: wat-het-is
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Back to back"
       body: "Two exercises with minimal rest, for opposing muscles or the same one. Supersets can save you time."
@@ -27,6 +29,8 @@ tips:
 
   - key: tegenoverliggend
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Row and press"
       body: "Pair opposing muscles like that, or curls with triceps. One recovers while the other works."
@@ -51,6 +55,8 @@ tips:
 
   - key: niet-op-zware-oefeningen
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Heavy lifts"
       body: "Myth: supersets work for every lift. On heavy compounds they hurt performance and technique. Keep them for accessories."
@@ -75,6 +81,8 @@ tips:
 
   - key: rust-na-paar
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "60 to 120 seconds"
       body: "Rest that long after each pair, then start the next round."
@@ -99,6 +107,9 @@ tips:
 
   - key: zelfde-spier
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "1 to 2 reps"
       body: "From failure is where to stay on same-muscle supersets. They tire the muscle more, so go a bit lighter."
@@ -123,6 +134,8 @@ tips:
 
   - key: inspanning-volgen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Short rest"
       body: "Can push your sets closer to failure than you notice. Track how hard each exercise feels."
@@ -147,6 +160,8 @@ tips:
 
   - key: stabilisatoren
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Stabilisers"
       body: "Don't pair moves that tire the same stabilising muscles. That's where your form breaks down."

@@ -3,6 +3,8 @@ emoji: "🧪"
 tips:
   - key: drie-van-negen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "3 of 9"
       body: "Essential amino acids are BCAAs: leucine, isoleucine and valine. Leucine is the main switch for muscle building."
@@ -27,6 +29,8 @@ tips:
 
   - key: half-van-whey
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "22%"
       body: "More muscle building from 5.6 g of BCAAs after lifting, in one study. About half of what whey usually does."
@@ -51,6 +55,8 @@ tips:
 
   - key: vervangt-eiwit
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Instead of protein"
       body: "Myth: BCAAs can replace protein. Leucine starts muscle building, but the other amino acids are the bricks."
@@ -75,6 +81,9 @@ tips:
 
   - key: spiergroei
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "8 weeks"
       body: "Myth: BCAAs give you more muscle. In 8 weeks of lifting, 9 g a day made no difference to body composition."
@@ -99,6 +108,8 @@ tips:
 
   - key: spierpijn
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Less sore"
       body: "Several studies found less soreness and strength loss after tough training. For endurance it's mixed."
@@ -123,6 +134,8 @@ tips:
 
   - key: alleen-leucine
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "Leucine alone"
       body: "Myth: leucine alone is enough. All essential amino acids together keep muscle building going best."
@@ -147,6 +160,9 @@ tips:
 
   - key: leucine-per-maaltijd
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "1 to 3 g"
       body: "Leucine per meal, the ISSN advises. Good protein sources give you that, with the other amino acids included."
@@ -171,6 +187,8 @@ tips:
 
   - key: losse-eaa
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "6 to 12 g"
       body: "Of essential amino acids raises muscle building for a few hours. Proof that it adds muscle over time is limited."
@@ -195,6 +213,9 @@ tips:
 
   - key: ouderen-whey
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [50plus]
     en:
       title: "15 g of whey"
       body: "Raised muscle building in older adults' legs, in a small study. A matched amino acid mix did not."

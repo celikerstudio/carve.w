@@ -3,6 +3,9 @@ emoji: "🥜"
 tips:
   - key: klein-overschot
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "150 to 300 kcal"
       body: "Extra a day is enough. That gains you roughly 0.25 to 0.5% of your bodyweight a week."
@@ -27,6 +30,9 @@ tips:
 
   - key: meer-is-niet-sneller
     kind: myth
+    score: 2
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Faster growth"
       body: "Myth: eat more, grow faster. A big surplus mostly adds fat. Your muscles don't grow meaningfully faster."
@@ -51,6 +57,9 @@ tips:
 
   - key: bijsturen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "100 to 200 kcal"
       body: "Gaining faster than planned? Drop that much. Weight stuck for 2 weeks? Add 100 to 150 kcal."
@@ -75,6 +84,9 @@ tips:
 
   - key: calorierijk-eten
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Can't eat enough"
       body: "Rice, oats and nut butters help you hit your target without overloading your stomach."
@@ -99,6 +111,9 @@ tips:
 
   - key: kracht-moet-meegroeien
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Stronger too"
       body: "Gaining weight should come with more weight or reps in the gym. If not, adjust your training or surplus."
@@ -123,6 +138,9 @@ tips:
 
   - key: onderhoudspauze
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "1 to 2 weeks"
       body: "At maintenance caps fat gain when your weight climbs faster than your strength."
@@ -147,6 +165,8 @@ tips:
 
   - key: mini-cut
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "2 to 4 weeks"
       body: "A mini-cut that short can tidy things up after a long surplus, without losing momentum."

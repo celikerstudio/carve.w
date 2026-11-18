@@ -3,6 +3,8 @@ emoji: "🍌"
 tips:
   - key: wanneer-koolhydraten-helpen
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "45 minutes"
       body: "Carbs before lifting seem to help most in sessions longer than that, or after 8 hours or more without food."
@@ -27,6 +29,8 @@ tips:
 
   - key: na-de-lunch
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "After lunch"
       body: "Training later? You're probably covered. Carbs beforehand likely won't help at up to 10 sets per muscle."
@@ -51,6 +55,8 @@ tips:
 
   - key: geen-preworkout-product
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Pre-workout product"
       body: "Myth: you need one. For most lifters, a normal meal with protein and carbs a few hours before covers it."
@@ -75,6 +81,8 @@ tips:
 
   - key: meer-koolhydraten
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "More carbs"
       body: "Myth: more carbs before training means more power. A bigger dose didn't help more in a meta-analysis."
@@ -99,6 +107,8 @@ tips:
 
   - key: nuchter-cardio
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "Fasted cardio"
       body: "Myth: fasted cardio burns more fat. In five small studies, the difference in body fat was trivial."
@@ -120,9 +130,30 @@ tips:
     tr:
       title: "Aç karnına kardiyo"
       body: "Efsane: aç karnına kardiyo daha çok yağ yakar. Beş küçük çalışmada fark önemsizdi."
+    film:
+      reviewed: "818570d546b21be5"
+      v: 2
+      nr: 23
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Fasted cardio burns *more fat.*", nl: "Nuchter cardio verbrandt *meer vet.*", de: "Nüchternes Cardio verbrennt *mehr Fett.*", es: "El cardio en ayunas quema *más grasa.*", fr: "Le cardio à jeun brûle *plus de gras.*", pt: "O cardio em jejum queima *mais gordura.*", tr: "Aç karnına kardiyo *daha çok yağ* yakar." }
+      dacht: { en: "more fat loss", nl: "meer vetverlies", de: "mehr Fettverlust", es: "más pérdida de grasa", fr: "plus de perte de gras", pt: "mais perda de gordura", tr: "daha çok yağ kaybı" }
+      klopt: { en: "almost the same fat loss", nl: "vrijwel hetzelfde vetverlies", de: "fast gleicher Fettverlust", es: "casi la misma pérdida", fr: "presque la même perte", pt: "quase a mesma perda", tr: "neredeyse aynı yağ kaybı" }
+      zinnen:
+        aanloop: { en: "*96 adults* did cardio fasted or fed.", nl: "*96 volwassenen* deden cardio nuchter of gegeten.", de: "*96 Erwachsene* machten Cardio nüchtern oder satt.", es: "*96 adultos* hicieron cardio en ayunas o comidos.", fr: "*96 adultes* ont fait du cardio à jeun ou nourris.", pt: "*96 adultos* fizeram cardio em jejum ou alimentados.", tr: "*96 yetişkin* aç ya da tok kardiyo yaptı." }
+        uitkomst: { en: "Fasted or fed, fat loss was *nearly equal.*", nl: "Nuchter of gegeten: *vrijwel hetzelfde* vetverlies.", de: "Nüchtern oder satt: *fast gleicher* Fettverlust.", es: "En ayunas o no, *casi igual* pérdida de grasa.", fr: "À jeun ou non, perte de gras *presque identique.*", pt: "Em jejum ou não, perda de gordura *quase igual.*", tr: "Aç ya da tok, yağ kaybı *neredeyse aynıydı.*" }
+      payoff: { en: "Feel flat? *Eat something first.*", nl: "Futloos? *Eet eerst iets.*", de: "Schlapp? *Iss vorher eine Kleinigkeit.*", es: "¿Flojo? *Come algo antes.*", fr: "Sans énergie ? *Mange un peu avant.*", pt: "Sem energia? *Come algo antes.*", tr: "Halsizsen *önce bir şey ye.*" }
+      sub: { en: "The authors call the data insufficient.", nl: "De auteurs noemen de gegevens onvoldoende.", de: "Die Autoren nennen die Daten unzureichend.", es: "Los autores consideran los datos insuficientes.", fr: "Les auteurs jugent les données insuffisantes.", pt: "Os autores consideram os dados insuficientes.", tr: "Yazarlar verileri yetersiz buluyor." }
+      vakjes:
+        bewijs:
+          ref: 11
+          bron: "A meta-analysis of five studies with 96 healthy adults found only trivial differences in body weight and body fat between cardio after an overnight fast and cardio after a meal; the authors call the data insufficient"
 
   - key: nuchter-tillen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Empty stomach"
       body: "Lifting fasted is probably fine if you eat enough over the day. Gains matched in four studies. Eat protein after."
@@ -147,6 +178,8 @@ tips:
 
   - key: maaltijd-voor-en-eiwit-na
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "2 to 3 hours"
       body: "After a proper meal, train and then just wait for your next normal meal for protein. No rush."
@@ -171,6 +204,8 @@ tips:
 
   - key: cafeine-dosis
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "200 mg"
       body: "Is the max for one caffeine dose. Above about 67 kg, even a low performance dose is more than that."
@@ -195,6 +230,9 @@ tips:
 
   - key: lange-duur
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [duur]
     en:
       title: "90 minutes"
       body: "Going hard for longer than that? Eat carb-rich meals or snacks in the hours before, and don't overeat just before."

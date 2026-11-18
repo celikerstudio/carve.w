@@ -3,6 +3,8 @@ emoji: "🏋️"
 tips:
   - key: kracht-en-spier
     kind: fact
+    score: 2
+    voor: vrouw
     en:
       title: "24 studies"
       body: "In women, lifting gave large strength gains and a medium gain in muscle size, in a meta-analysis."
@@ -27,6 +29,8 @@ tips:
 
   - key: frequentie-en-volume
     kind: fact
+    score: 1
+    voor: vrouw
     en:
       title: "How often"
       body: "And how much women trained seemed to matter for strength. Nothing tested clearly mattered for size."
@@ -51,6 +55,8 @@ tips:
 
   - key: trainen-op-cyclus
     kind: myth
+    score: 3
+    voor: vrouw
     en:
       title: "Cycle phase"
       body: "Myth: train by your cycle phase. Results vary a lot and methods are poor. Too early to say it changes gains."
@@ -75,6 +81,8 @@ tips:
 
   - key: cyclus-bijhouden
     kind: fact
+    score: 2
+    voor: vrouw
     en:
       title: "Track your cycle"
       body: "It helps you spot irregular periods and handle symptoms. Periods stopped or irregular? See your GP."
@@ -99,6 +107,8 @@ tips:
 
   - key: zwanger-kracht
     kind: myth
+    score: 3
+    voor: vrouw
     en:
       title: "Pregnant"
       body: "Myth: stop lifting when pregnant. Without complications, WHO backs regular strength training. Ask your midwife."
@@ -123,6 +133,8 @@ tips:
 
   - key: actief-voor-zwangerschap
     kind: fact
+    score: 2
+    voor: vrouw
     en:
       title: "Already active"
       body: "Before pregnancy, even with hard cardio? You can keep going during and after, if nothing rules it out."
@@ -147,6 +159,8 @@ tips:
 
   - key: niet-op-je-rug
     kind: fact
+    score: 3
+    voor: vrouw
     en:
       title: "Off your back"
       body: "After the first trimester, WHO advises skipping exercises on your back, and high heat. Stay hydrated."
@@ -171,6 +185,8 @@ tips:
 
   - key: na-de-bevalling
     kind: fact
+    score: 2
+    voor: vrouw
     en:
       title: "After the birth"
       body: "Build back up gradually. After a caesarean, do that with a healthcare provider, the WHO says."
@@ -195,6 +211,8 @@ tips:
 
   - key: bekkenbodem
     kind: fact
+    score: 3
+    voor: vrouw
     en:
       title: "Pelvic floor"
       body: "Training it daily during and after pregnancy lowers the risk of urinary incontinence."
@@ -219,6 +237,8 @@ tips:
 
   - key: te-weinig-eten
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Too little food"
       body: "For how much you train, it can hurt health and performance, in women and men. The IOC wrote this for athletes."

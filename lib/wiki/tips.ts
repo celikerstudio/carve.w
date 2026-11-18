@@ -1,4 +1,5 @@
 import matter from 'gray-matter';
+import { parseFilm, type Film } from './film';
 
 /**
  * De tip van de dag: korte tips per artikel in `content/tips/<slug>.yaml`, die de app elke dag om
@@ -11,6 +12,7 @@ import matter from 'gray-matter';
  *   Engels zijn onder een Nederlandse app.
  * @ai-sync: scripts/wiki/sync.ts (schrijft deze tips naar wiki_tips)
  * @ai-sync: ../Carve-AI/Carve AI/App/Models/Wiki/WikiTip.swift (leest texts per taal, kind)
+ * @ai-sync: lib/wiki/film.ts (de film onder een tip)
  */
 
 /** De talen van de app (`*.lproj` in Carve-AI). Engels is de terugval. */
@@ -20,6 +22,23 @@ export type TipLanguage = (typeof TIP_LANGUAGES)[number];
 /** `fact`: iets wat klopt. `myth`: een wijsheid die niet klopt; de tekst begint dan met "Mythe:". */
 export const TIP_KINDS = ['fact', 'myth'] as const;
 export type TipKind = (typeof TIP_KINDS)[number];
+
+/**
+ * Voor wie een tip is en welke doelen erbij horen (Carve-AI ADR-131 §1).
+ *
+ * @ai-sync: ../Carve-AI/supabase/migrations/20261109120000_wiki_tips_score_voor_doel.sql (CHECK op voor, de doelen)
+ */
+export const TIP_VOOR = ['iedereen', 'vrouw', 'man'] as const;
+export type TipVoor = (typeof TIP_VOOR)[number];
+export const TIP_DOELEN = ['beginner', 'afvallen', 'spieropbouw', 'kracht', 'duur', '50plus'] as const;
+export const TIP_SCORE_MIN = 1;
+export const TIP_SCORE_MAX = 5;
+
+/**
+ * @ai-todo: Zet op `true` zodra alle tips een score hebben (ADR-131 §1). Tot dan is een ontbrekende
+ *   score een waarschuwing, zodat de sync blijft werken terwijl de scores binnenkomen.
+ */
+export const SCORE_REQUIRED = false;
 
 export interface TipText {
   /** De kop na de datum: `🍗 27 okt · <title>`. Een getal uit de tip, of een kort onderwerp. */
@@ -33,7 +52,13 @@ export interface Tip {
   kind: TipKind;
   /** Alleen als deze tip een ander onderwerp heeft dan de rest van het artikel. */
   emoji?: string;
+  /** Redactioneel oordeel 1-5; de planner pakt alleen 4 en 5 (ADR-131 §2). */
+  score?: number;
+  voor?: TipVoor;
+  doel?: string[];
   texts: Record<TipLanguage, TipText>;
+  /** De film bij deze tip (Carve-AI ADR-121). Wordt gecontroleerd door `lintFilm`, niet hier. */
+  film?: Film;
 }
 
 export interface TipFile {
@@ -72,6 +97,11 @@ export function parseTipFile(text: string): TipFile {
       key: String(raw?.key ?? ''),
       kind: String(raw?.kind ?? '') as TipKind,
       ...(raw?.emoji ? { emoji: String(raw.emoji).trim() } : {}),
+      // Onbekende waarden blijven staan zoals ze zijn, zodat lintTipFile ze kan afkeuren.
+      ...(raw?.score !== undefined && raw.score !== null ? { score: raw.score as number } : {}),
+      ...(raw?.voor !== undefined && raw.voor !== null ? { voor: String(raw.voor) as TipVoor } : {}),
+      ...(raw?.doel !== undefined && raw.doel !== null ? { doel: (Array.isArray(raw.doel) ? raw.doel : [raw.doel]).map(String) } : {}),
+      ...(raw?.film ? { film: parseFilm(raw.film) } : {}),
       texts: Object.fromEntries(
         TIP_LANGUAGES.map((lang) => {
           const t = (raw?.[lang] ?? {}) as Record<string, unknown>;
@@ -92,7 +122,13 @@ const KEY = /^[a-z0-9]+(-[a-z0-9]+)*$/;
  *   melding waar `**` gewoon als sterretjes verschijnt.
  */
 export function lintTipFile(file: TipFile, fileSlug: string, articleSlugs: Set<string>): string[] {
+  return lintTipFileFull(file, fileSlug, articleSlugs).errors;
+}
+
+/** Zoals `lintTipFile`, met de waarschuwingen (nu: een ontbrekende score) apart. */
+export function lintTipFileFull(file: TipFile, fileSlug: string, articleSlugs: Set<string>): { errors: string[]; warnings: string[] } {
   const errors: string[] = [];
+  const warnings: string[] = [];
   if (file.article !== fileSlug) errors.push(`article "${file.article}" is niet de bestandsnaam "${fileSlug}"`);
   if (!articleSlugs.has(file.article)) errors.push(`geen artikel "${file.article}" in content/wiki/`);
   if (file.tips.length === 0) errors.push('geen tips');
@@ -106,6 +142,18 @@ export function lintTipFile(file: TipFile, fileSlug: string, articleSlugs: Set<s
     if (keys.has(tip.key)) errors.push(`${at}: key komt twee keer voor`);
     keys.add(tip.key);
     if (!TIP_KINDS.includes(tip.kind)) errors.push(`${at}: kind moet ${TIP_KINDS.join(' of ')} zijn`);
+    if (tip.score === undefined) {
+      (SCORE_REQUIRED ? errors : warnings).push(`${at}: score ontbreekt`);
+    } else if (!Number.isInteger(tip.score) || tip.score < TIP_SCORE_MIN || tip.score > TIP_SCORE_MAX) {
+      errors.push(`${at}: score moet een geheel getal ${TIP_SCORE_MIN}-${TIP_SCORE_MAX} zijn, niet "${tip.score}"`);
+    }
+    if (tip.voor !== undefined && !TIP_VOOR.includes(tip.voor)) errors.push(`${at}: voor moet ${TIP_VOOR.join(', ')} zijn, niet "${tip.voor}"`);
+    const seenDoelen = new Set<string>();
+    for (const d of tip.doel ?? []) {
+      if (!(TIP_DOELEN as readonly string[]).includes(d)) errors.push(`${at}: onbekend doel "${d}" (${TIP_DOELEN.join(', ')})`);
+      if (seenDoelen.has(d)) errors.push(`${at}: doel "${d}" staat er twee keer in`);
+      seenDoelen.add(d);
+    }
     if (tip.emoji !== undefined && !SINGLE_EMOJI.test(tip.emoji)) errors.push(`${at}: emoji moet één emoji zijn, niet "${tip.emoji}"`);
 
     for (const lang of TIP_LANGUAGES) {
@@ -131,5 +179,5 @@ export function lintTipFile(file: TipFile, fileSlug: string, articleSlugs: Set<s
       bodies.add(`${lang}:${body}`);
     }
   }
-  return errors;
+  return { errors, warnings };
 }

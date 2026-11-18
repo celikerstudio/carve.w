@@ -3,6 +3,8 @@ emoji: "🤸"
 tips:
   - key: wat-het-is
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Usable range"
       body: "Mobility is range of motion you can actually use and control. It supports your technique and joints."
@@ -27,6 +29,8 @@ tips:
 
   - key: alleen-rekken
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Only stretching"
       body: "Myth: stretching alone makes you mobile. It helps keep range, but you also need to load the new range."
@@ -51,6 +55,8 @@ tips:
 
   - key: kracht-in-het-bereik
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "2 to 3 drills"
       body: "Pair that many mobility drills with strength work in the same range. Split squats work hips and ankles."
@@ -75,6 +81,8 @@ tips:
 
   - key: elke-dag-een-beetje
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "A bit daily"
       body: "Small daily doses of mobility work beat long marathon sessions."
@@ -99,6 +107,8 @@ tips:
 
   - key: pauzes-en-langzaam-zakken
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Pause and lower"
       body: "Pauses and a slow lowering phase in your main lifts build stability in a new range."
@@ -123,6 +133,8 @@ tips:
 
   - key: waar-te-kijken
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Ankles and hips"
       body: "And the upper back are common limits. Find yours, then tie your drills to the lifts that need the range."
@@ -147,6 +159,8 @@ tips:
 
   - key: niet-door-pijn
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Through pain"
       body: "Myth: push through pain to gain range. That's a common mistake. If pain persists, lower the load and fix technique."

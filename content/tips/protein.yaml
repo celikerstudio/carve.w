@@ -3,6 +3,9 @@ emoji: "🍗"
 tips:
   - key: hoeveel
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "1.6 to 2.2 g"
       body: "Protein per kg a day to build muscle. At 80 kg that's 128 to 176 g."
@@ -24,9 +27,115 @@ tips:
     tr:
       title: "1,6-2,2 g"
       body: "Kas yapmak için günde kilo başına protein. 80 kiloda 128-176 g."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "How much protein do you *really* need?"
+            nl: "Hoeveel eiwit heb je *echt* nodig?"
+            de: "Wie viel Eiweiß brauchst du *wirklich*?"
+            es: "¿Cuánta proteína necesitas *de verdad*?"
+            fr: "De combien de protéines as-tu *vraiment* besoin ?"
+            pt: "De quanta proteína precisas *mesmo*?"
+            tr: "*Gerçekten* ne kadar protein lazım?"
+        - type: figure
+          lead:
+            en: "To build muscle"
+            nl: "Om spier op te bouwen"
+            de: "Für Muskelaufbau"
+            es: "Para ganar músculo"
+            fr: "Pour prendre du muscle"
+            pt: "Para ganhar músculo"
+            tr: "Kas yapmak için"
+          value: "1.6–2.2"
+          label:
+            en: "grams per kg a day"
+            nl: "gram per kilo per dag"
+            de: "Gramm pro Kilo am Tag"
+            es: "gramos por kilo al día"
+            fr: "grammes par kilo par jour"
+            pt: "gramas por quilo por dia"
+            tr: "günde kilo başına gram"
+          caption:
+            en: "Above that, extra protein stopped adding muscle in the trials."
+            nl: "Daarboven leverde extra eiwit in de proeven geen spier meer op."
+            de: "Darüber brachte mehr Eiweiß in den Studien keinen Muskel mehr."
+            es: "Por encima, más proteína ya no sumó músculo en los estudios."
+            fr: "Au-delà, plus de protéines n'ajoutait plus de muscle dans les essais."
+            pt: "Acima disso, mais proteína já não deu músculo nos estudos."
+            tr: "Bunun üstünde ekstra protein çalışmalarda kas eklemedi."
+          source: "1.6 to 2.2 g of protein per kg of bodyweight a day"
+          ref: 2
+        - type: compare
+          lead:
+            en: "At 80 kg a day"
+            nl: "Bij 80 kilo per dag"
+            de: "Bei 80 Kilo am Tag"
+            es: "Con 80 kilos al día"
+            fr: "À 80 kilos par jour"
+            pt: "Com 80 quilos por dia"
+            tr: "80 kiloda günde"
+          unit: "g"
+          items:
+            - value: 128
+              label:
+                en: "low end"
+                nl: "ondergrens"
+                de: "unten"
+                es: "mínimo"
+                fr: "bas"
+                pt: "mínimo"
+                tr: "alt sınır"
+            - value: 176
+              highlight: true
+              label:
+                en: "high end"
+                nl: "bovengrens"
+                de: "oben"
+                es: "máximo"
+                fr: "haut"
+                pt: "máximo"
+                tr: "üst sınır"
+          caption:
+            en: "Spread it over three or four meals."
+            nl: "Verdeel het over drie of vier maaltijden."
+            de: "Verteile es auf drei oder vier Mahlzeiten."
+            es: "Repártelo en tres o cuatro comidas."
+            fr: "Répartis-le sur trois ou quatre repas."
+            pt: "Distribui por três ou quatro refeições."
+            tr: "Üç ya da dört öğüne böl."
+          source: "For an 80 kg person that is 128 to 176 g."
+          ref: 2
+        - type: checklist
+          items:
+            - en: "Protein at every meal"
+              nl: "Eiwit bij elke maaltijd"
+              de: "Eiweiß zu jeder Mahlzeit"
+              es: "Proteína en cada comida"
+              fr: "Des protéines à chaque repas"
+              pt: "Proteína em cada refeição"
+              tr: "Her öğünde protein"
+            - en: "Spread over the day"
+              nl: "Verspreid over de dag"
+              de: "Über den Tag verteilt"
+              es: "Repartida en el día"
+              fr: "Réparties sur la journée"
+              pt: "Distribuída pelo dia"
+              tr: "Güne yayarak"
+            - en: "A shake fills gaps"
+              nl: "Een shake vult gaten"
+              de: "Ein Shake füllt Lücken"
+              es: "Un batido cubre huecos"
+              fr: "Un shake comble les trous"
+              pt: "Um batido tapa falhas"
+              tr: "Shake açığı kapatır"
 
   - key: aanbevolen-te-laag
     kind: myth
+    score: 5
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "64 g"
       body: "Myth: 0.8 g per kg is enough. At 80 kg that's half of what you need if you train."
@@ -48,9 +157,30 @@ tips:
     tr:
       title: "64 g"
       body: "Efsane: kilo başına 0,8 g yeter. 80 kiloda bu, antrenman yapıyorsan ihtiyacının yarısı."
+    film:
+      reviewed: "05d11f2b3345df1e"
+      v: 2
+      nr: 5
+      vorm: kort
+      categorie: eiwit
+      mythe: true
+      haak: { en: "If you train, 0.8 g per kg is *enough.*", nl: "Als je traint is 0,8 g per kilo *genoeg.*", de: "Wer trainiert, kommt mit 0,8 g pro kg *aus.*", es: "Si entrenas, 0,8 g por kg es *suficiente.*", fr: "Si tu t'entraînes, 0,8 g par kg *suffit.*", pt: "Se treinas, 0,8 g por kg é *suficiente.*", tr: "Antrenman yapıyorsan kilo başına 0,8 g *yeter.*" }
+      dacht: { en: "0.8 g per kg", nl: "0,8 g per kilo", de: "0,8 g pro kg", es: "0,8 g por kg", fr: "0,8 g par kg", pt: "0,8 g por kg", tr: "kilo başına 0,8 g" }
+      klopt: { en: "1.6–2.2 g per kg", nl: "1,6–2,2 g per kilo", de: "1,6–2,2 g pro kg", es: "1,6–2,2 g por kg", fr: "1,6–2,2 g par kg", pt: "1,6–2,2 g por kg", tr: "kilo başına 1,6–2,2 g" }
+      zinnen:
+        aanloop: { en: "*49 trials* paired protein with lifting.", nl: "*49 studies* combineerden eiwit met krachttraining.", de: "*49 Studien* kombinierten Protein mit Krafttraining.", es: "*49 estudios* unieron proteína y pesas.", fr: "*49 études* ont associé protéines et musculation.", pt: "*49 estudos* juntaram proteína e treino de força.", tr: "*49 çalışma* proteini kuvvet antrenmanıyla birleştirdi." }
+        uitkomst: { en: "Gains levelled off around *1.6 g per kg.*", nl: "Spiergroei vlakte af rond *1,6 g per kilo.*", de: "Bei etwa *1,6 g pro kg* flachte es ab.", es: "La ganancia se estancó hacia *1,6 g por kg.*", fr: "Le gain plafonnait vers *1,6 g par kg.*", pt: "O ganho estabilizou perto de *1,6 g por kg.*", tr: "Kazanç *kilo başına 1,6 g* civarında düzleşti." }
+      payoff: { en: "Aim for *1.6 to 2.2 g* per kg.", nl: "Mik op *1,6 tot 2,2 g* per kilo.", de: "Peile *1,6 bis 2,2 g* pro kg an.", es: "Apunta a *1,6 a 2,2 g* por kg.", fr: "Vise *1,6 à 2,2 g* par kg.", pt: "Aponta a *1,6 a 2,2 g* por kg.", tr: "Kilo başına *1,6-2,2 g* hedefle." }
+      sub: { en: "At 80 kg that is 128 to 176 g.", nl: "Bij 80 kilo is dat 128 tot 176 gram.", de: "Bei 80 kg sind das 128 bis 176 g.", es: "Con 80 kg son 128 a 176 g.", fr: "À 80 kg, ça fait 128 à 176 g.", pt: "Com 80 kg são 128 a 176 g.", tr: "80 kiloda bu 128-176 g eder." }
+      vakjes:
+        bewijs:
+          ref: 2
+          bron: "A large meta-analysis of 49 trials found that muscle gains from lifting stopped rising above about 1.6 g per kg a day … To build muscle, eat about 1.6 to 2.2 g of protein per kg of bodyweight a day … For an 80 kg person that is 128 to 176 g … The official recommended daily allowance (RDA) is 0.8 g per kg a day"
 
   - key: afvlakking
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "1.6 g"
       body: "Per kg is where muscle gains stopped rising, across 49 trials. Going toward 2.2 makes sure you're covered."
@@ -75,6 +205,9 @@ tips:
 
   - key: tijdens-een-cut
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "2.3 to 3.1 g"
       body: "Per kg may be needed to keep muscle on a diet if you're trained, says the ISSN. At 80 kg: 184 to 248 g."
@@ -99,6 +232,8 @@ tips:
 
   - key: per-maaltijd
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "32 g"
       body: "Protein per meal at 80 kg, over at least four meals. That's 0.4 g per kg each time."
@@ -123,6 +258,8 @@ tips:
 
   - key: grote-maaltijd
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Big meal"
       body: "Myth: a big protein meal is wasted. More of it is burned for energy, but some of the extra still builds tissue."
@@ -147,6 +284,8 @@ tips:
 
   - key: niet-direct-na-training
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "After training"
       body: "Myth: protein must come right after training. With the same daily total, it gave no extra muscle."
@@ -171,6 +310,8 @@ tips:
 
   - key: spreiden
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Every 3 to 4 hours"
       body: "Spread your protein. At 80 kg that's four meals of 30 to 40 g, not one huge dinner."
@@ -192,9 +333,103 @@ tips:
     tr:
       title: "3-4 saatte bir"
       body: "Proteinini yay. 80 kiloda dört öğünde 30-40 g, tek dev akşam yemeği değil."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "One big dinner or *spread out?*"
+            nl: "Eén groot diner of *verspreid?*"
+            de: "Ein großes Abendessen oder *verteilt?*"
+            es: "¿Una gran cena o *repartido?*"
+            fr: "Un gros dîner ou *réparti ?*"
+            pt: "Um grande jantar ou *distribuído?*"
+            tr: "Tek büyük akşam yemeği mi, *bölmek* mi?"
+        - type: figure
+          lead:
+            en: "Protein every"
+            nl: "Eiwit om de"
+            de: "Eiweiß alle"
+            es: "Proteína cada"
+            fr: "Des protéines toutes les"
+            pt: "Proteína a cada"
+            tr: "Her"
+          value: "3–4"
+          label:
+            en: "hours between meals"
+            nl: "uur tussen maaltijden"
+            de: "Stunden zwischen den Mahlzeiten"
+            es: "horas entre comidas"
+            fr: "heures entre les repas"
+            pt: "horas entre refeições"
+            tr: "öğünler arası saat"
+          caption:
+            en: "Three or four protein-rich meals are a sensible pattern."
+            nl: "Drie of vier eiwitrijke maaltijden is een verstandig ritme."
+            de: "Drei oder vier eiweißreiche Mahlzeiten sind ein guter Rhythmus."
+            es: "Tres o cuatro comidas ricas en proteína es un buen ritmo."
+            fr: "Trois ou quatre repas riches en protéines, c'est un bon rythme."
+            pt: "Três ou quatro refeições ricas em proteína é um bom ritmo."
+            tr: "Üç ya da dört proteinli öğün mantıklı bir düzen."
+          source: "roughly every 3 to 4 hours"
+          ref: 1
+        - type: threshold
+          lead:
+            en: "Per meal at 80 kg"
+            nl: "Per maaltijd bij 80 kilo"
+            de: "Pro Mahlzeit bei 80 Kilo"
+            es: "Por comida con 80 kilos"
+            fr: "Par repas à 80 kilos"
+            pt: "Por refeição com 80 quilos"
+            tr: "80 kiloda öğün başına"
+          value: 40
+          unit: "g"
+          items: ["🥚", "🍗", "🐟", "🥛"]
+          caption:
+            en: "Four meals instead of one huge dinner."
+            nl: "Vier maaltijden in plaats van één enorm diner."
+            de: "Vier Mahlzeiten statt eines riesigen Abendessens."
+            es: "Cuatro comidas en vez de una cena enorme."
+            fr: "Quatre repas au lieu d'un énorme dîner."
+            pt: "Quatro refeições em vez de um jantar enorme."
+            tr: "Tek dev akşam yemeği yerine dört öğün."
+          source: "For 80 kg, that means four meals of 30 to 40 g rather than one huge dinner."
+          ref: 1
+        - type: checklist
+          items:
+            - en: "Breakfast"
+              nl: "Ontbijt"
+              de: "Frühstück"
+              es: "Desayuno"
+              fr: "Petit-déjeuner"
+              pt: "Pequeno-almoço"
+              tr: "Kahvaltı"
+            - en: "Lunch"
+              nl: "Lunch"
+              de: "Mittagessen"
+              es: "Almuerzo"
+              fr: "Déjeuner"
+              pt: "Almoço"
+              tr: "Öğle yemeği"
+            - en: "Dinner"
+              nl: "Avondeten"
+              de: "Abendessen"
+              es: "Cena"
+              fr: "Dîner"
+              pt: "Jantar"
+              tr: "Akşam yemeği"
+            - en: "Snack"
+              nl: "Tussendoortje"
+              de: "Snack"
+              es: "Merienda"
+              fr: "Collation"
+              pt: "Lanche"
+              tr: "Ara öğün"
 
   - key: nieren
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Kidneys"
       body: "Myth: a lot of protein harms your kidneys. Up to 3.3 g per kg for a year showed no harm in healthy people."
@@ -219,6 +454,8 @@ tips:
 
   - key: nierziekte
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Kidney disease"
       body: "Eating less protein is advice for people who already have it. Kidney problems? Talk to your doctor first."

@@ -22,7 +22,9 @@ import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { AUTHOR } from '../../lib/wiki/seo';
 import { hasOpenNotes, lintArticle, stripChecks, toSearchText, type ArticleFile } from '../../lib/wiki/source-file';
 import { sourceUrl } from '../../lib/wiki/sources';
+import { lintFilm, publishedFilm, draftFilm, type ArticleSourceLike } from '../../lib/wiki/film';
 import { lintTipFile, tipId, type TipFile } from '../../lib/wiki/tips';
+import { filmHash, stableJson } from './film-hash';
 import { readArticleFiles, readManualSourceUrls, readTipFiles } from './files';
 
 config({ path: '.env.local' });
@@ -192,7 +194,8 @@ async function main() {
   }
   console.log(`\n${changes} ${changes === 1 ? 'artikel' : 'artikelen'} ${write ? 'geschreven' : 'zouden veranderen (proefrun; --write om te schrijven)'}.`);
 
-  await syncTips(sb, write, tipFiles.map((t) => t.file), new Map(all.map((f) => [f.slug, f.category])));
+  await syncTips(sb, write, tipFiles.map((t) => t.file), new Map(all.map((f) => [f.slug, f.category])),
+    new Map(all.map((f) => [f.slug, `${f.summary}\n${f.body}`])), new Map(all.map((f) => [f.slug, f.sources])));
 }
 
 /**
@@ -207,7 +210,11 @@ function sameTexts(a: unknown, b: unknown): boolean {
   return [...langs].every((l) => x[l]?.title === y[l]?.title && x[l]?.body === y[l]?.body);
 }
 
-type TipRow = { id: string; article_slug: string; category: string; kind: string; emoji: string | null; texts: unknown; is_published: boolean };
+type TipRow = {
+  id: string; article_slug: string; category: string; kind: string; emoji: string | null; texts: unknown; is_published: boolean;
+  score: number | null; voor: string; doel: string[] | null;
+  film: unknown; film_draft?: unknown;
+};
 
 /**
  * Van `content/tips/` naar `wiki_tips` (Carve-AI ADR-105).
@@ -215,6 +222,8 @@ type TipRow = { id: string; article_slug: string; category: string; kind: string
  * @ai-why: Een tip die niet meer in de bestanden staat, gaat op `is_published = false` en wordt niet
  *   verwijderd. De app vervangt een ingeplande tip die niet meer gepubliceerd is bij de volgende
  *   planning; een verwijderde rij zou hetzelfde doen, maar dan is hij niet terug te zetten.
+ * @ai-gotcha: Faalt zolang migratie `20261109120000_wiki_tips_score_voor_doel` niet live staat: de
+ *   select en de upsert noemen `score`, `voor` en `doel`, en die kolommen bestaan dan nog niet.
  * @ai-gotcha: De proefrun leest met de anon-sleutel en ziet dus geen ongepubliceerde tips. Een "+"
  *   kan met --write een bestaande verborgen tip weer publiceren; dat is precies wat het moet doen.
  */
@@ -224,6 +233,8 @@ async function syncTips(
   write: boolean,
   files: TipFile[],
   categoryOf: Map<string, string>,
+  articleTextOf: Map<string, string>,
+  articleSourcesOf: Map<string, ArticleSourceLike[]> = new Map(),
 ) {
   // @ai-gotcha: PostgREST geeft zonder fout hooguit 1000 rijen terug. Zonder pagina's zou alles
   //   daarna bij elke sync als nieuw gelden en nooit teruggetrokken kunnen worden.
@@ -231,11 +242,13 @@ async function syncTips(
   for (let from = 0; ; from += 1000) {
     const { data, error } = await sb
       .from('wiki_tips')
-      .select('id, article_slug, category, kind, emoji, texts, is_published')
+      // @ai-gotcha: `film_draft` mag de anon-sleutel van de proefrun niet lezen (ADR-121 §7). De
+      //   proefrun vergelijkt hem daarom niet; --write leest hem met de service-sleutel wel.
+      .select(write ? 'id, article_slug, category, kind, emoji, texts, is_published, score, voor, doel, film, film_draft' : 'id, article_slug, category, kind, emoji, texts, is_published, score, voor, doel, film')
       .order('id')
       .range(from, from + 999);
     if (error) throw error;
-    existing.push(...(data as TipRow[]));
+    existing.push(...(data as unknown as TipRow[]));
     if (data.length < 1000) break;
   }
   const rows = new Map(existing.map((r) => [r.id, r]));
@@ -249,6 +262,21 @@ async function syncTips(
   const waiting = files.filter((f) => !liveSlugs.has(f.article));
   waiting.forEach((f) => console.warn(`! tips ${f.article}: artikel staat niet live, ${f.tips.length} tips wachten`));
 
+  // ADR-121 §7: een film gaat als draft naar de keuring, en pas na goedkeuring naar de app. Een
+  // film met fouten gaat nergens heen, maar houdt de tip zelf niet tegen.
+  const filmColumns = (f: TipFile, t: TipFile['tips'][number]): { film: unknown; film_draft: unknown } => {
+    if (!t.film) return { film: null, film_draft: null };
+    const sources = articleSourcesOf.get(f.article) ?? [];
+    const errors = lintFilm(t.film, t.kind, articleTextOf.get(f.article) ?? '', sources.length);
+    if (errors.length) {
+      console.warn(`! film ${tipId(f.article, t.key)} niet gesynct:\n    ${errors.join('\n    ')}`);
+      return { film: null, film_draft: null };
+    }
+    if (t.film.reviewed && t.film.reviewed === filmHash(t.film)) return { film: publishedFilm(t.film, sources), film_draft: null };
+    if (t.film.reviewed) console.warn(`! film ${tipId(f.article, t.key)} is na de keuring veranderd, gaat opnieuw naar de keuring`);
+    return { film: null, film_draft: draftFilm(t.film, sources) };
+  };
+
   const desired: TipRow[] = files.filter((f) => liveSlugs.has(f.article)).flatMap((f) =>
     f.tips.map((t) => ({
       id: tipId(f.article, t.key),
@@ -259,13 +287,22 @@ async function syncTips(
       emoji: t.emoji ?? f.emoji,
       texts: t.texts,
       is_published: true,
+      // ADR-131 §1: geen score is null, geen voor is iedereen, geen doel is leeg.
+      score: t.score ?? null,
+      voor: t.voor ?? 'iedereen',
+      doel: t.doel ?? [],
+      ...filmColumns(f, t),
     })),
   );
   const ids = new Set(desired.map((d) => d.id));
 
   const changed = desired.filter((d) => {
     const r = rows.get(d.id);
-    return !r || r.article_slug !== d.article_slug || r.category !== d.category || r.kind !== d.kind || r.emoji !== d.emoji || !r.is_published || !sameTexts(r.texts, d.texts);
+    return !r || r.article_slug !== d.article_slug || r.category !== d.category || r.kind !== d.kind || r.emoji !== d.emoji || !r.is_published || !sameTexts(r.texts, d.texts)
+      || (r.score ?? null) !== d.score || r.voor !== d.voor || JSON.stringify(r.doel ?? []) !== JSON.stringify(d.doel)
+      || stableJson(r.film ?? null) !== stableJson(d.film)
+      // In de proefrun is film_draft niet gelezen (undefined); dan telt hij niet mee.
+      || (r.film_draft !== undefined && stableJson(r.film_draft ?? null) !== stableJson(d.film_draft));
   });
   const retired = [...rows.values()].filter((r) => r.is_published && !ids.has(r.id));
 
@@ -283,6 +320,9 @@ async function syncTips(
     }
   }
   const total = desired.length;
+  const filmsLive = desired.filter((d) => d.film).length;
+  const filmsWaiting = desired.filter((d) => d.film_draft).length;
+  console.log(`Films: ${filmsLive} live, ${filmsWaiting} wachten op keuring.`);
   console.log(`${changed.length + retired.length} van ${total} tips ${write ? 'geschreven' : 'zouden veranderen (proefrun)'}.`);
 }
 

@@ -3,6 +3,8 @@ emoji: "🧮"
 tips:
   - key: per-gram
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "9 kcal"
       body: "Per gram of fat. Protein and carbs give 4, alcohol 7."
@@ -27,6 +29,9 @@ tips:
 
   - key: eetlepel-olie
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "120 kcal"
       body: "In one tablespoon of cooking oil. That's why fat adds up so fast."
@@ -51,6 +56,9 @@ tips:
 
   - key: tempo-afvallen
     kind: fact
+    score: 1
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "0.4 to 0.8 kg"
       body: "A week is a good pace at 80 kg to keep your muscle. That's 0.5 to 1% of your bodyweight."
@@ -75,6 +83,9 @@ tips:
 
   - key: sneller-is-niet-beter
     kind: myth
+    score: 1
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Faster"
       body: "Myth: faster fat loss is better. Lifters losing about 0.7% a week gained lean mass. The faster group didn't."
@@ -99,6 +110,9 @@ tips:
 
   - key: welk-dieet
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Low-carb"
       body: "Myth: low-carb is the way to lose fat. A deficit you keep up does it. Low-carb or low-fat matters much less."
@@ -123,6 +137,9 @@ tips:
 
   - key: afvallen-vertraagt
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Every few kilos"
       body: "Recalculate your number. As you get lighter you burn less, so the same intake gives a smaller gap."
@@ -147,6 +164,9 @@ tips:
 
   - key: onderrapporteren
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "47%"
       body: "Myth: my metabolism won't let me lose. In a study, people who said so had a normal one. They underreported food by 47%."
@@ -168,9 +188,31 @@ tips:
     tr:
       title: "%47"
       body: "Efsane: metabolizmam kilo vermeme izin vermiyor. Bir çalışmada metabolizma normaldi, yenen %47 eksik bildiriliyordu."
+    film:
+      reviewed: "79465c7866df2d80"
+      v: 2
+      nr: 11
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "My metabolism *won't let me lose weight.*", nl: "Mijn stofwisseling *laat me niet afvallen.*", de: "Mein Stoffwechsel *lässt mich nicht abnehmen.*", es: "Mi metabolismo *no me deja adelgazar.*", fr: "Mon métabolisme *m'empêche de maigrir.*", pt: "O meu metabolismo *não me deixa emagrecer.*", tr: "Metabolizmam *kilo vermeme izin vermiyor.*" }
+      dacht: { en: "a slow metabolism", nl: "trage stofwisseling", de: "langsamer Stoffwechsel", es: "metabolismo lento", fr: "métabolisme lent", pt: "metabolismo lento", tr: "yavaş metabolizma" }
+      klopt: { en: "a normal metabolism", nl: "normale stofwisseling", de: "normaler Stoffwechsel", es: "metabolismo normal", fr: "métabolisme normal", pt: "metabolismo normal", tr: "normal metabolizma" }
+      zinnen:
+        aanloop: { en: "People who couldn't lose were *measured precisely.*", nl: "Mensen die niet afvielen werden *precies gemeten.*", de: "Wer nicht abnahm, wurde *genau gemessen.*", es: "A quienes no adelgazaban los *midieron con precisión.*", fr: "Ceux qui ne maigrissaient pas ont été *mesurés précisément.*", pt: "Quem não emagrecia foi *medido com precisão.*", tr: "Kilo veremeyenler *tam olarak ölçüldü.*" }
+        uitkomst: { en: "They reported *47% too little* food.", nl: "Ze meldden *47% te weinig* eten.", de: "Sie meldeten *47 % zu wenig* Essen.", es: "Declararon *un 47 % menos* de lo que comían.", fr: "Ils ont déclaré *47 % de moins* de nourriture.", pt: "Declararam *menos 47 %* do que comiam.", tr: "Yediklerini *%47 eksik* bildirdiler." }
+      payoff: { en: "Log *everything* for two weeks, oil included.", nl: "Log twee weken *alles,* ook olie en drankjes.", de: "Protokolliere zwei Wochen *alles,* auch Öl und Getränke.", es: "Anota *todo* dos semanas, también aceite y bebidas.", fr: "Note *tout* pendant deux semaines, huile et boissons aussi.", pt: "Regista *tudo* durante duas semanas, até óleo e bebidas.", tr: "İki hafta *her şeyi* kaydet, yağ dahil." }
+      sub: { en: "Small things are the easiest to miss.", nl: "Kleine dingen zijn het makkelijkst te missen.", de: "Kleinigkeiten übersieht man am leichtesten.", es: "Lo pequeño es lo que más se pasa por alto.", fr: "Les petites choses sont les plus faciles à oublier.", pt: "As coisas pequenas são as mais fáceis de falhar.", tr: "Küçük şeyleri kaçırmak en kolay olanı." }
+      vakjes:
+        bewijs:
+          ref: 6
+          bron: "Their metabolism was normal. They had underreported what they ate by 47% on average"
 
   - key: kleine-dingen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Cooking oil"
       body: "Drinks and bites while cooking are easy to miss too. Logging every meal beats a perfect target."
@@ -195,6 +237,9 @@ tips:
 
   - key: ultrabewerkt
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "500 kcal"
       body: "More a day, eaten on ultra-processed meals when people could eat freely. They gained 0.9 kg in two weeks."
@@ -219,6 +264,8 @@ tips:
 
   - key: welke-formule
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "5% too high"
       body: "That's how far the old Harris-Benedict formula was off. Use Mifflin-St Jeor to estimate your resting burn."

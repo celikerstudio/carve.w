@@ -3,6 +3,8 @@ emoji: "😣"
 tips:
   - key: wat-het-is
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Delayed soreness"
       body: "Shows up after training, not during it. Most common after a break or when you try something new."
@@ -24,9 +26,77 @@ tips:
     tr:
       title: "Gecikmiş ağrı"
       body: "Antrenmandan sonra gelir, sırasında değil. En çok bir aradan sonra ya da yeni bir şey denediğinde."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "Why does it hurt *days later?*"
+            nl: "Waarom doet het pas *dagen later* pijn?"
+            de: "Warum tut es erst *Tage später* weh?"
+            es: "¿Por qué duele *días después?*"
+            fr: "Pourquoi ça fait mal *des jours après ?*"
+            pt: "Porque é que dói só *dias depois?*"
+            tr: "Neden *günler sonra* ağrıyor?"
+        - type: statement
+          text:
+            en: "Nobody knows the exact *cause*"
+            nl: "Niemand kent de exacte *oorzaak*"
+            de: "Niemand kennt die genaue *Ursache*"
+            es: "Nadie conoce la *causa* exacta"
+            fr: "Personne ne connaît la *cause* exacte"
+            pt: "Ninguém conhece a *causa* exata"
+            tr: "Kesin *nedeni* kimse bilmiyor"
+        - type: threshold
+          lead:
+            en: "Still measured after"
+            nl: "Nog gemeten na"
+            de: "Noch gemessen nach"
+            es: "Aún medida tras"
+            fr: "Encore mesurée après"
+            pt: "Ainda medida após"
+            tr: "Hâlâ ölçüldü:"
+          value: 96
+          unit: "h"
+          items: ["⏳"]
+          caption:
+            en: "So it can last for days, not just one night."
+            nl: "Het kan dus dagen duren, niet één nacht."
+            de: "Es kann also Tage dauern, nicht nur eine Nacht."
+            es: "Puede durar días, no solo una noche."
+            fr: "Ça peut durer des jours, pas une seule nuit."
+            pt: "Pode durar dias, não só uma noite."
+            tr: "Yani bir gece değil, günlerce sürebilir."
+          source: "Trials still measured differences in soreness four days (96 hours) after exercise"
+          ref: 1
+        - type: checklist
+          items:
+            - en: "After a break"
+              nl: "Na een pauze"
+              de: "Nach einer Pause"
+              es: "Tras un parón"
+              fr: "Après une pause"
+              pt: "Após uma pausa"
+              tr: "Aradan sonra"
+            - en: "With new moves"
+              nl: "Bij iets nieuws"
+              de: "Bei Neuem"
+              es: "Con algo nuevo"
+              fr: "Avec du neuf"
+              pt: "Com novidades"
+              tr: "Yeni harekette"
+            - en: "Rare when used"
+              nl: "Zeldzaam als gewend"
+              de: "Selten bei Gewohnheit"
+              es: "Raro si estás habituado"
+              fr: "Rare si habitué"
+              pt: "Raro se habituado"
+              tr: "Alışkınsan nadir"
 
   - key: rekken-helpt-niet
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Stretching"
       body: "Myth: stretching gets rid of soreness. Experts say there's no evidence for it. If it feels good, that's fine."
@@ -51,6 +121,8 @@ tips:
 
   - key: pijn-is-geen-maatstaf
     kind: myth
+    score: 4
+    voor: iedereen
     en:
       title: "Sore = good?"
       body: "Myth: sore means it was a good workout. Soreness marks training you're not used to. Nobody showed it means growth."
@@ -72,9 +144,30 @@ tips:
     tr:
       title: "Ağrı = iyi mi?"
       body: "Efsane: ağrı iyi antrenman demek. Alışık olmadığın yükü gösterir. Kas yaptığını kimse kanıtlamadı."
+    film:
+      reviewed: "06bd4a80e5e2335f"
+      v: 2
+      nr: 14
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Sore muscles mean *a good workout.*", nl: "Spierpijn betekent *een goede training.*", de: "Muskelkater heißt *ein gutes Training.*", es: "Las agujetas significan *un buen entreno.*", fr: "Les courbatures, c'est *une bonne séance.*", pt: "Dores musculares significam *um bom treino.*", tr: "Kas ağrısı *iyi bir antrenman* demektir." }
+      dacht: { en: "a good workout", nl: "een goede training", de: "ein gutes Training", es: "un buen entreno", fr: "une bonne séance", pt: "um bom treino", tr: "iyi bir antrenman" }
+      klopt: { en: "an unfamiliar workout", nl: "een ongewone training", de: "ein ungewohntes Training", es: "un entreno desconocido", fr: "une séance inhabituelle", pt: "um treino pouco habitual", tr: "alışılmadık bir antrenman" }
+      zinnen:
+        aanloop: { en: "Soreness mostly follows *something unfamiliar.*", nl: "Spierpijn volgt vooral op *iets ongewoons.*", de: "Muskelkater folgt vor allem auf *Ungewohntes.*", es: "Las agujetas siguen sobre todo a *algo nuevo.*", fr: "Les courbatures suivent surtout *du nouveau.*", pt: "As dores seguem sobretudo *algo novo.*", tr: "Ağrı çoğunlukla *alışılmadık* bir şeyin ardından gelir." }
+        uitkomst: { en: "That it means growth was *never shown.*", nl: "Dat het groei betekent, is *nooit aangetoond.*", de: "Dass es *Wachstum bedeutet,* zeigte keine Quelle.", es: "Ninguna fuente mostró que *signifique crecimiento.*", fr: "Aucune source n'a montré qu'elle *signifie croissance.*", pt: "Nenhuma fonte mostrou que *significa crescimento.*", tr: "Büyüme *demek olduğunu* hiçbir kaynak göstermedi." }
+      payoff: { en: "Build up new exercises *slowly.*", nl: "Bouw nieuwe oefeningen *langzaam* op.", de: "Steigere neue Übungen *langsam.*", es: "Sube los ejercicios nuevos *poco a poco.*", fr: "Introduis les nouveaux exercices *progressivement.*", pt: "Aumenta os exercícios novos *aos poucos.*", tr: "Yeni egzersizleri *yavaş yavaş* artır." }
+      sub: { en: "Over 1 to 2 weeks, the authors advise.", nl: "Over 1 tot 2 weken, adviseren de auteurs.", de: "Über 1 bis 2 Wochen, raten die Autoren.", es: "En 1 a 2 semanas, aconsejan los autores.", fr: "Sur 1 à 2 semaines, conseillent les auteurs.", pt: "Em 1 a 2 semanas, aconselham os autores.", tr: "Yazarlar 1-2 haftaya yaymayı öneriyor." }
+      vakjes:
+        bewijs:
+          ref: 2
+          bron: "introduce eccentric exercise or a new activity gradually over 1 to 2 weeks"
 
   - key: het-zakken
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "The lowering"
       body: "Eccentric work, like lowering a squat or curl, causes more micro-damage than other contractions."
@@ -99,6 +192,8 @@ tips:
 
   - key: rustig-opbouwen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "1 to 2 weeks"
       body: "To ease into a new or eccentric exercise, review authors suggest. Their advice, not a tested rule."
@@ -120,9 +215,77 @@ tips:
     tr:
       title: "1-2 hafta"
       body: "Yeni ya da eksantrik bir harekete alışmak için önerilen süre. Bir tavsiye, test edilmiş kural değil."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "How fast to add *a new exercise?*"
+            nl: "Hoe snel voeg je *een nieuwe oefening* toe?"
+            de: "Wie schnell nimmst du *eine neue Übung* auf?"
+            es: "¿Con qué rapidez sumas *un ejercicio nuevo?*"
+            fr: "À quelle vitesse ajouter *un nouvel exercice ?*"
+            pt: "Com que rapidez juntas *um exercício novo?*"
+            tr: "*Yeni bir hareketi* ne kadar hızlı eklersin?"
+        - type: threshold
+          lead:
+            en: "Build up over"
+            nl: "Bouw op over"
+            de: "Steigere über"
+            es: "Sube durante"
+            fr: "Monte en charge sur"
+            pt: "Aumenta durante"
+            tr: "Şu sürede artır:"
+          value: 2
+          unit: "wk"
+          items: ["📅"]
+          caption:
+            en: "The authors' advice for new or eccentric work, not a tested rule."
+            nl: "Het advies van de auteurs voor nieuw of excentrisch werk, geen geteste regel."
+            de: "Rat der Autoren für Neues oder Exzentrisches, keine getestete Regel."
+            es: "Consejo de los autores para lo nuevo o excéntrico, no una regla probada."
+            fr: "Conseil des auteurs pour le nouveau ou l'excentrique, pas une règle testée."
+            pt: "Conselho dos autores para o novo ou excêntrico, não uma regra testada."
+            tr: "Yazarların yeni ya da eksantrik iş için tavsiyesi, test edilmiş kural değil."
+          source: "introduce eccentric exercise or a new activity gradually over 1 to 2 weeks"
+          ref: 2
+        - type: statement
+          text:
+            en: "Eccentric means the *lowering* part"
+            nl: "Excentrisch is het *zakken*"
+            de: "Exzentrisch heißt das *Absenken*"
+            es: "Excéntrico es la *bajada*"
+            fr: "Excentrique, c'est la *descente*"
+            pt: "Excêntrico é a *descida*"
+            tr: "Eksantrik, *indirme* kısmıdır"
+        - type: checklist
+          items:
+            - en: "Start light"
+              nl: "Begin licht"
+              de: "Fang leicht an"
+              es: "Empieza ligero"
+              fr: "Commence léger"
+              pt: "Começa leve"
+              tr: "Hafif başla"
+            - en: "Add a little weekly"
+              nl: "Voeg wekelijks iets toe"
+              de: "Steigere wöchentlich leicht"
+              es: "Suma un poco por semana"
+              fr: "Ajoute un peu par semaine"
+              pt: "Junta um pouco por semana"
+              tr: "Haftalık biraz ekle"
+            - en: "No full volume"
+              nl: "Niet meteen vol"
+              de: "Nicht gleich voll"
+              es: "No a tope"
+              fr: "Pas à fond"
+              pt: "Não a fundo"
+              tr: "Tam hacimle başlama"
 
   - key: massage-placebo
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "99 studies"
       body: "Massage eased soreness most in a meta-analysis. People knew what they got, so placebo can't be ruled out."
@@ -147,6 +310,8 @@ tips:
 
   - key: schade-geen-groei
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Muscle damage"
       body: "Myth: you need muscle damage to grow. Programs causing little damage gave similar muscle and strength gains."
@@ -171,6 +336,8 @@ tips:
 
   - key: bewegen-tijdelijk
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Moving it off"
       body: "Exercise eases soreness, but only for a while, says one review. A newer one calls the evidence weak."
@@ -195,6 +362,8 @@ tips:
 
   - key: andere-spieren
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "1 to 2 days"
       body: "Ease off after an intense session, or train other muscles meanwhile, a review suggests."
@@ -216,9 +385,68 @@ tips:
     tr:
       title: "1-2 gün"
       body: "Bir derlemeye göre yoğun antrenmandan sonra yavaşla ya da bu arada başka kasları çalıştır."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "Still sore. Train *again tomorrow?*"
+            nl: "Nog stijf. Morgen *weer trainen?*"
+            de: "Noch steif. Morgen *wieder trainieren?*"
+            es: "¿Con agujetas? ¿Entrenar *mañana otra vez?*"
+            fr: "Encore courbaturé ? S'entraîner *demain ?*"
+            pt: "Ainda com dores? Treinar *amanhã?*"
+            tr: "Hâlâ ağrılı. Yarın *yine antrenman mı?*"
+        - type: threshold
+          lead:
+            en: "Ease off for up to"
+            nl: "Doe rustig aan, tot"
+            de: "Kürzertreten, bis zu"
+            es: "Baja el ritmo hasta"
+            fr: "Lève le pied jusqu'à"
+            pt: "Abranda até"
+            tr: "En fazla şu kadar yavaşla:"
+          value: 2
+          unit: "d"
+          items: ["🛋️"]
+          caption:
+            en: "After an intense session. Or train other muscles meanwhile."
+            nl: "Na een zware training. Of train intussen andere spieren."
+            de: "Nach einer harten Einheit. Oder trainiere solange andere Muskeln."
+            es: "Tras una sesión intensa. O entrena otros músculos mientras."
+            fr: "Après une séance intense. Ou travaille d'autres muscles."
+            pt: "Depois de um treino intenso. Ou treina outros músculos."
+            tr: "Yoğun antrenmandan sonra. Ya da bu arada başka kasları çalıştır."
+          source: "easing off for 1 to 2 days after an intense session, or training other muscles"
+          ref: 2
+        - type: checklist
+          items:
+            - en: "Go lighter"
+              nl: "Ga lichter"
+              de: "Geh leichter ran"
+              es: "Ve más ligero"
+              fr: "Vas-y plus léger"
+              pt: "Vai mais leve"
+              tr: "Daha hafif yap"
+            - en: "Train other muscles"
+              nl: "Train andere spieren"
+              de: "Trainiere andere Muskeln"
+              es: "Entrena otros músculos"
+              fr: "Travaille d'autres muscles"
+              pt: "Treina outros músculos"
+              tr: "Başka kasları çalıştır"
+            - en: "Stretching won't speed it"
+              nl: "Rekken versnelt niets"
+              de: "Dehnen beschleunigt nichts"
+              es: "Estirar no acelera nada"
+              fr: "S'étirer n'accélère rien"
+              pt: "Alongar não acelera"
+              tr: "Esneme hızlandırmaz"
 
   - key: naar-de-dokter
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Dark urine"
       body: "Extreme pain, a swollen muscle or dark urine after hard training isn't normal soreness. See a doctor."

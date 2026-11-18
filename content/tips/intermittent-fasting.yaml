@@ -3,6 +3,9 @@ emoji: "⏳"
 tips:
   - key: meer-vet-verbranden
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "More fat burned"
       body: "Myth: fasting burns more fat. Overall it gives no clear edge over eating a bit less every day."
@@ -27,6 +30,9 @@ tips:
 
   - key: lange-termijn
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "24 weeks"
       body: "From that point on, no form of fasting beat a normal diet, across 99 trials. Only short trials favoured it."
@@ -51,6 +57,9 @@ tips:
 
   - key: acht-tot-vier
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "8 am to 4 pm"
       body: "Eating only then for a year: 8.0 kg lost against 6.3 kg, on the same calories. Not a significant difference."
@@ -75,6 +84,9 @@ tips:
 
   - key: afhakers
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "38% quit"
       body: "Alternate-day fasting, against 29% eating 25% less daily. Weight loss over a year was the same."
@@ -99,6 +111,9 @@ tips:
 
   - key: venster-alleen
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Noon to 8 pm"
       body: "Myth: the eating window does the work. Eating only then, with nothing else changed, gave no extra weight loss."
@@ -123,6 +138,9 @@ tips:
 
   - key: minder-eten
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "175 kcal"
       body: "Less a day eaten by lifters on a time-restricted schedule. A shorter window can make eating less easier."
@@ -147,6 +165,8 @@ tips:
 
   - key: spierverlies
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "0.20 kg"
       body: "Myth: fasting eats your muscle. Fasting lost that much more fat-free mass. In lifters, muscle and strength held."
@@ -171,6 +191,8 @@ tips:
 
   - key: getrainde-vrouwen
     kind: fact
+    score: 3
+    voor: vrouw
     en:
       title: "7.5 hours"
       body: "Trained women eating in a window that long gained as much muscle and strength as normal eaters."
@@ -195,6 +217,8 @@ tips:
 
   - key: eiwit-in-venster
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "8-hour window"
       body: "Spread protein every 3 to 4 hours. That means two or three protein-rich meals."
@@ -219,6 +243,8 @@ tips:
 
   - key: niet-vasten
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Skip fasting"
       body: "If you're pregnant, breastfeeding or underweight, or have had an eating disorder."

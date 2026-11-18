@@ -3,6 +3,8 @@ emoji: "🍽️"
 tips:
   - key: geen-discipline
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Weak willpower"
       body: "Myth: hunger on a diet means weak discipline. Losing weight shifts your hunger signals. It's your body responding."
@@ -27,6 +29,8 @@ tips:
 
   - key: jaar-later
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "A year later"
       body: "After a very strict 10-week diet, hunger still hadn't returned to where it was. One group, one harsh diet."
@@ -51,6 +55,9 @@ tips:
 
   - key: eiwit-vult
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "441 kcal"
       body: "Less a day eaten when protein went from 15 to 30% of calories, in a small study. Fat dropped too."
@@ -75,6 +82,8 @@ tips:
 
   - key: stroperige-vezels
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Oats and beans"
       body: "Their thick fibre cut appetite in 59% of trial comparisons. Thinner fibre did so in 14%."
@@ -96,9 +105,29 @@ tips:
     tr:
       title: "Yulaf ve fasulye"
       body: "Koyu lifleri karşılaştırmaların %59'unda iştahı azalttı. Akışkan lifler %14'ünde."
+    film:
+      reviewed: "cf4321648f994bab"
+      v: 2
+      nr: 47
+      vorm: kort
+      categorie: training
+      haak: { en: "Fiber for hunger: pick the *sticky* kind.", nl: "Vezels tegen honger: kies de *stroperige.*", de: "Ballaststoffe gegen Hunger: nimm die *zähen.*", es: "Fibra contra el hambre: elige la *viscosa.*", fr: "Fibres contre la faim : prends les *visqueuses.*", pt: "Fibra contra a fome: escolhe a *viscosa.*", tr: "Açlığa karşı lif: *yapışkan* olanı seç." }
+      dacht: { en: "all fibers do the same", nl: "alle vezels doen hetzelfde", de: "alle Ballaststoffe wirken gleich", es: "toda la fibra hace lo mismo", fr: "toutes les fibres font pareil", pt: "toda a fibra faz o mesmo", tr: "tüm lifler aynı etkiyi yapar" }
+      klopt: { en: "sticky fibers work more often", nl: "stroperige vezels werken vaker", de: "zähe Ballaststoffe wirken öfter", es: "la fibra viscosa funciona más", fr: "les visqueuses marchent plus souvent", pt: "a fibra viscosa funciona mais", tr: "yapışkan lifler daha sık etkili" }
+      zinnen:
+        aanloop: { en: "A review counted *comparisons* where appetite dropped.", nl: "Een review telde *vergelijkingen* waarin de eetlust daalde.", de: "Ein Review zählte *Vergleiche*, in denen der Appetit sank.", es: "Una revisión contó *comparaciones* donde bajó el apetito.", fr: "Une revue a compté les *comparaisons* où l'appétit baissait.", pt: "Uma revisão contou *comparações* em que o apetite baixou.", tr: "Bir derleme iştahın düştüğü *karşılaştırmaları* saydı." }
+        uitkomst: { en: "Sticky fibers worked in *59%*, thin ones 14%.", nl: "Stroperige vezels remden in *59%*, dunnere in 14%.", de: "Zähe Ballaststoffe wirkten in *59%*, dünne in 14%.", es: "Viscosa funcionó en *59%*, fina en 14%.", fr: "Les fibres visqueuses ont marché dans *59%*, les autres 14%.", pt: "Viscosa funcionou em *59%*, fina em 14%.", tr: "Yapışkan lifler *%59*'da işe yaradı, ince lifler %14'te." }
+      payoff: { en: "Add *oats or beans* to your meals.", nl: "Eet *havermout of bonen* bij je maaltijd.", de: "Iss *Haferflocken oder Bohnen* zu deinen Mahlzeiten.", es: "Añade *avena o legumbres* a tus comidas.", fr: "Ajoute *avoine ou haricots* à tes repas.", pt: "Junta *aveia ou feijão* às tuas refeições.", tr: "Öğünlerine *yulaf veya fasulye* ekle." }
+      sub: { en: "Build it up slowly in what you already eat.", nl: "Bouw het langzaam op in wat je al eet.", de: "Bau es langsam in dein gewohntes Essen ein.", es: "Increméntalo poco a poco en lo que ya comes.", fr: "Intègre-les peu à peu à ce que tu manges déjà.", pt: "Aumenta aos poucos no que já comes.", tr: "Zaten yediklerine yavaş yavaş ekle." }
+      vakjes:
+        bewijs:
+          ref: 3
+          bron: "viscous fibers (pectins, beta-glucans and guar gum) reduced appetite in 59% of the comparisons, against 14% for less viscous fibers"
 
   - key: groot-en-licht
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Big plate"
       body: "Fruit, veg and soup give a big plate for few calories. Women eating more of them felt less hungry."
@@ -123,6 +152,8 @@ tips:
 
   - key: bewerkt-eten
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Ultra-processed"
       body: "Myth: processed food makes you hungrier. People ate 500 kcal a day more of it, yet felt no hungrier."
@@ -147,6 +178,9 @@ tips:
 
   - key: korte-nacht
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "4 hours"
       body: "Of sleep, and young men ate about 559 kcal more the next day than after 8 hours. A small study, one night."
@@ -171,6 +205,9 @@ tips:
 
   - key: vaker-eten
     kind: myth
+    score: 3
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "More meals"
       body: "Myth: eating more often speeds up fat loss. It barely affects weight loss. Use it only if it eases your hunger."
@@ -195,6 +232,9 @@ tips:
 
   - key: soep-vooraf
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Start with soup"
       body: "Hungry on a cut? Fill half your plate with veg or fruit, and open a meal with soup or salad."
@@ -216,9 +256,30 @@ tips:
     tr:
       title: "Çorbayla başla"
       body: "Cut'ta aç mısın? Tabağının yarısını sebze ya da meyveyle doldur, öğüne çorba ya da salatayla başla."
+    film:
+      reviewed: "56e3abb897076c23"
+      v: 2
+      nr: 46
+      vorm: kort
+      categorie: training
+      haak: { en: "Hungry on a cut? A *fuller plate* helps.", nl: "Honger tijdens het cutten? Een *voller bord* helpt.", de: "Hunger beim Cutten? Ein *voller Teller* hilft.", es: "¿Hambre en definición? Un *plato más lleno* ayuda.", fr: "Faim en sèche ? Une *assiette pleine* aide.", pt: "Fome no cut? Um *prato mais cheio* ajuda.", tr: "Kesimde açlık mı? *Dolu bir tabak* yardımcı olur." }
+      dacht: { en: "smaller plate, less hunger", nl: "kleiner bord, minder honger", de: "kleinerer Teller, weniger Hunger", es: "plato pequeño, menos hambre", fr: "assiette plus petite, moins de faim", pt: "prato pequeno, menos fome", tr: "küçük tabak, az açlık" }
+      klopt: { en: "fuller plate, less hunger", nl: "voller bord, minder honger", de: "vollerer Teller, weniger Hunger", es: "plato lleno, menos hambre", fr: "assiette pleine, moins de faim", pt: "prato cheio, menos fome", tr: "dolu tabak, az açlık" }
+      zinnen:
+        aanloop: { en: "*97 women* got diet advice for a year.", nl: "*97 vrouwen* kregen een jaar lang dieetadvies.", de: "*97 Frauen* bekamen ein Jahr lang Diätberatung.", es: "*97 mujeres* recibieron consejos dietéticos un año.", fr: "*97 femmes* ont reçu des conseils pendant un an.", pt: "*97 mulheres* receberam conselhos dietéticos durante um ano.", tr: "*97 kadın* bir yıl diyet tavsiyesi aldı." }
+        uitkomst: { en: "More fruit and veg meant *less hunger.*", nl: "Meer groente en fruit gaf *minder honger.*", de: "Die Gruppe mit mehr Gemüse meldete *weniger Hunger.*", es: "El grupo con más verdura contó *menos hambre.*", fr: "Le groupe avec plus de légumes disait avoir *moins faim.*", pt: "O grupo com mais legumes relatou *menos fome.*", tr: "Sebzeli grup *daha az açlık* bildirdi." }
+      payoff: { en: "Fill half your plate with *vegetables or fruit.*", nl: "Vul je bord half met *groente of fruit.*", de: "Füll den Teller halb mit *Gemüse oder Obst.*", es: "Llena medio plato de *verdura o fruta.*", fr: "Remplis la moitié de l'assiette de *légumes ou fruits.*", pt: "Enche metade do prato com *legumes ou fruta.*", tr: "Tabağın yarısını *sebze veya meyveyle* doldur." }
+      sub: { en: "Start a meal with soup or salad.", nl: "Begin een maaltijd met soep of salade.", de: "Fang mit Suppe oder Salat an.", es: "Empieza la comida con sopa o ensalada.", fr: "Commence le repas par une soupe ou une salade.", pt: "Começa a refeição com sopa ou salada.", tr: "Öğüne çorba veya salatayla başla." }
+      vakjes:
+        bewijs:
+          ref: 4
+          bron: "In a one-year trial, 97 women with obesity were advised either to cut fat, or to cut fat and eat more fruit and vegetables. Both groups lost weight. The second group ate a greater weight of food and reported less hunger"
 
   - key: kleiner-tekort
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Still hungry"
       body: "Enough protein, fibre, volume and sleep and still starving? Try a smaller deficit for a while."

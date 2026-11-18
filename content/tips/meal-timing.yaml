@@ -3,6 +3,8 @@ emoji: "⏰"
 tips:
   - key: dagtotaal-eerst
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Daily total"
       body: "Where protein timing seemed to help, people ate more protein. With equal totals the gap mostly vanished."
@@ -27,6 +29,8 @@ tips:
 
   - key: eiwit-verdelen
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Every 3 to 4 hours"
       body: "Have 20 to 40 g of protein, the ISSN suggests. Three or four decent meals get you there."
@@ -51,6 +55,8 @@ tips:
 
   - key: anabool-venster
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "Anabolic window"
       body: "Myth: protein must come right after training. 25 g right before or right after gave the same results over 10 weeks."
@@ -75,6 +81,8 @@ tips:
 
   - key: zes-maaltijden
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "6 small meals"
       body: "Myth: six small meals boost your metabolism. Eating more often doesn't seem to raise what you burn."
@@ -99,6 +107,8 @@ tips:
 
   - key: aantal-maaltijden
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "3 or 4 meals"
       body: "Meal count matters more for hunger than weight. Starving on three? Eat four. Full on two? Fine too."
@@ -123,6 +133,9 @@ tips:
 
   - key: ontbijt
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "260 kcal"
       body: "Myth: you need breakfast to lose weight. People told to eat it ate that much more a day than skippers."
@@ -144,9 +157,31 @@ tips:
     tr:
       title: "260 kcal"
       body: "Efsane: kahvaltısız kilo verilmez. Kahvaltı yapması istenenler atlayanlardan günde bu kadar fazla yedi."
+    film:
+      reviewed: "83a70032ef7e12ee"
+      v: 2
+      nr: 20
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "You need breakfast *to lose weight.*", nl: "Je hebt ontbijt nodig *om af te vallen.*", de: "Zum Abnehmen brauchst du *Frühstück.*", es: "Para adelgazar necesitas *desayunar.*", fr: "Pour maigrir, il faut *petit-déjeuner.*", pt: "Para emagrecer precisas *do pequeno-almoço.*", tr: "Zayıflamak için *kahvaltı* şart." }
+      dacht: { en: "breakfast helps weight loss", nl: "ontbijt helpt afvallen", de: "Frühstück hilft beim Abnehmen", es: "el desayuno ayuda a adelgazar", fr: "le petit-déj fait maigrir", pt: "o pequeno-almoço faz emagrecer", tr: "kahvaltı zayıflatır" }
+      klopt: { en: "breakfast didn't help", nl: "ontbijt hielp niet", de: "Frühstücker wogen mehr", es: "quien desayunaba pesaba más", fr: "pesaient plus avec petit-déj", pt: "quem comia pesava mais", tr: "kahvaltı yapanlar daha ağırdı" }
+      zinnen:
+        aanloop: { en: "In trials, adults ate breakfast or skipped it.", nl: "In trials ontbeten volwassenen of sloegen het over.", de: "In Studien frühstückten Erwachsene oder ließen es aus.", es: "En ensayos, adultos desayunaban o se lo saltaban.", fr: "Dans des essais, des adultes mangeaient ou sautaient le petit-déj.", pt: "Em ensaios, adultos tomavam ou saltavam o pequeno-almoço.", tr: "Denemelerde yetişkinler kahvaltı yaptı ya da atladı." }
+        uitkomst: { en: "Breakfast eaters ate *260 kcal a day* more.", nl: "Ontbijters aten *260 kcal per dag* meer.", de: "Frühstück half nicht: *260 kcal mehr* pro Tag.", es: "El desayuno no ayudó: *260 kcal más* al día.", fr: "Pas d'aide : *260 kcal de plus* par jour.", pt: "O pequeno-almoço não ajudou: *mais 260 kcal* por dia.", tr: "Kahvaltı yardım etmedi: günde *260 kcal fazla.*" }
+      payoff: { en: "Eat it *only if you want it.*", nl: "Ontbijt *alleen als je zin hebt.*", de: "Frühstücke *nur, wenn du magst.*", es: "Desayuna *solo si te apetece.*", fr: "Mange-le *seulement si tu veux.*", pt: "Come *só se te apetecer.*", tr: "*İstersen* ye." }
+      sub: { en: "The trials were short, so skipping isn't proven.", nl: "De trials waren kort: overslaan is niet bewezen.", de: "Die Studien waren kurz, Auslassen ist nicht belegt.", es: "Los ensayos fueron cortos: saltarlo no está probado.", fr: "Les essais étaient courts : sauter n'est pas prouvé.", pt: "Os ensaios foram curtos: saltar não está provado.", tr: "Denemeler kısaydı, atlamanın faydası kanıtlı değil." }
+      vakjes:
+        bewijs:
+          ref: 6
+          bron: "They weighed 0.44 kg more than people who skipped it and ate about 260 kcal a day more"
 
   - key: groot-ontbijt
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Big breakfast"
       body: "Or big dinner: same weight loss on the same calories. People were less hungry with the big breakfast."
@@ -171,6 +206,9 @@ tips:
 
   - key: laat-eten
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen]
     en:
       title: "Eating late"
       body: "Whether it adds fat isn't settled. It raised hunger in a lab trial. Watch if late snacks push your total up."
@@ -195,6 +233,9 @@ tips:
 
   - key: cut-vaker-eten
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [afvallen, spieropbouw]
     en:
       title: "On a cut"
       body: "Dieting athletes with enough protein may keep more lean mass eating more often. Your daily total comes first."

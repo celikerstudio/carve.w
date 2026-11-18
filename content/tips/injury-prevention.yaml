@@ -3,6 +3,8 @@ emoji: "🩹"
 tips:
   - key: geen-richtlijn
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "No guideline"
       body: "The ACSM's 2026 stand on strength training has no advice aimed at preventing injuries."
@@ -27,6 +29,8 @@ tips:
 
   - key: krachttraining-is-veilig
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Risky"
       body: "Myth: lifting is a risky sport. The ACSM calls it safe at all ages. Minor complaints matched aerobic exercise."
@@ -51,6 +55,8 @@ tips:
 
   - key: belastingbeheer
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Load management"
       body: "Poor load management is a big injury risk in elite athletes, says the IOC. How that carries to the gym is unclear."
@@ -75,6 +81,8 @@ tips:
 
   - key: geleidelijk-opbouwen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Build up slowly"
       body: "Raising intensity and volume gradually may reduce risk, says the ACSM. Controlled studies are lacking."
@@ -99,6 +107,8 @@ tips:
 
   - key: een-ding-tegelijk
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "One at a time"
       body: "Raise load, sets or reps in small steps, one at a time. No sudden jumps like doubling your sets in a week."
@@ -123,6 +133,8 @@ tips:
 
   - key: rekken-tegen-blessures
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Stretching"
       body: "Myth: stretching prevents injuries. Experts don't recommend it for that. Fewer muscle injuries may mean more joint ones."
@@ -147,6 +159,8 @@ tips:
 
   - key: krachttraining-helpt
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Strength work"
       body: "Has benefits for injury prevention in sport, notes an expert panel on stretching. A remark, with no dose given."
@@ -171,6 +185,8 @@ tips:
 
   - key: tot-falen-ouderen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Failure when older"
       body: "Lifting to failure may be unwise for older people, says the ACSM, because poor form raises injury risk."
@@ -195,6 +211,8 @@ tips:
 
   - key: techniek-niet-getoetst
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Perfect form"
       body: "Myth: good form is proven to stop injuries. No source here tested that. Learning a lift light first is still sound."
@@ -219,6 +237,8 @@ tips:
 
   - key: pijn-die-blijft
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Lasting pain"
       body: "Something hurts and won't settle? Do less and see a doctor or physio rather than training through it."

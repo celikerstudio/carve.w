@@ -3,6 +3,8 @@ emoji: "🧠"
 tips:
   - key: emg
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Focus"
       body: "Focusing on the muscle can raise its activation in EMG studies, mostly in isolation lifts at moderate loads."
@@ -27,6 +29,8 @@ tips:
 
   - key: geen-vervanging
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Feel over weight"
       body: "Myth: feeling the muscle beats adding weight. It goes alongside more load or reps. It doesn't replace them."
@@ -51,6 +55,8 @@ tips:
 
   - key: gevoel-kwijt
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Lost the feel"
       body: "Slow the lowering for a rep or two to find your technique again, then go back to your normal tempo."
@@ -75,6 +81,8 @@ tips:
 
   - key: aanwijzingen
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Elbows to hips"
       body: "A cue for rows that steers tension where you want it. On squats, try 'press through mid-foot'."
@@ -99,6 +107,8 @@ tips:
 
   - key: filmen
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "Film it"
       body: "Film your key sets to check where the tension stays, and whether joint angles and bar path look right."
@@ -123,6 +133,9 @@ tips:
 
   - key: heel-licht
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Very light"
       body: "Myth: go very light to feel the muscle. Never nearing failure is a common mistake. Aim for 1 to 3 reps in reserve."
@@ -147,6 +160,8 @@ tips:
 
   - key: stabiel
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Lock in"
       body: "Set up pads, bench and bracing before each set. Less wobble, less tension leaking from the target muscle."

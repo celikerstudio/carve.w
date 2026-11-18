@@ -3,6 +3,8 @@ emoji: "☕"
 tips:
   - key: dosis-per-kilo
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "3 to 6 mg"
       body: "Caffeine per kg of bodyweight, about an hour before training. 2 mg per kg may already work."
@@ -24,9 +26,28 @@ tips:
     tr:
       title: "3-6 mg"
       body: "Kilo başına kafein, antrenmandan yaklaşık bir saat önce. Kilo başına 2 mg bile işe yarayabilir."
+    film:
+      reviewed: "8e55da14742a3b36"
+      v: 2
+      nr: 37
+      vorm: kort
+      categorie: cafeine
+      haak: { en: "How much caffeine *before training?*", nl: "Hoeveel cafeïne *voor je training?*", de: "Wie viel Koffein *vor dem Training?*", es: "¿Cuánta cafeína *antes de entrenar?*", fr: "Combien de caféine *avant l'entraînement ?*", pt: "Quanta cafeína *antes do treino?*", tr: "Antrenmandan önce *ne kadar kafein?*" }
+      dacht: { en: "one dose for everyone", nl: "één dosis voor iedereen", de: "eine Dosis für alle", es: "una dosis para todos", fr: "une dose pour tous", pt: "uma dose para todos", tr: "herkes için tek doz" }
+      klopt: { en: "a dose per kilo", nl: "een dosis per kilo", de: "eine Dosis pro Kilo", es: "una dosis por kilo", fr: "une dose par kilo", pt: "uma dose por quilo", tr: "kilo başına bir doz" }
+      zinnen:
+        uitkomst: { en: "Studies use *3 to 6 mg* per kg.", nl: "Studies gebruiken *3 tot 6 mg* per kilo.", de: "Studien nutzen *3 bis 6 mg* pro kg.", es: "Los estudios usan *3 a 6 mg* por kg.", fr: "Les études utilisent *3 à 6 mg* par kg.", pt: "Os estudos usam *3 a 6 mg* por kg.", tr: "Çalışmalar kg başına *3-6 mg* kullanır." }
+      payoff: { en: "Dose by weight, max *200 mg* at once.", nl: "Reken per kilo, maximaal *200 mg* per keer.", de: "Rechne pro Kilo, höchstens *200 mg* auf einmal.", es: "Calcula por kilo, máximo *200 mg* de golpe.", fr: "Calcule par kilo, maximum *200 mg* d'un coup.", pt: "Calcula por quilo, máximo *200 mg* de uma vez.", tr: "Kiloya göre hesapla, en fazla *200 mg*." }
+      sub: { en: "60 minutes before. 2 mg per kg may already work.", nl: "60 minuten ervoor. 2 mg per kilo werkt misschien al.", de: "60 Minuten vorher. 2 mg pro kg wirken vielleicht schon.", es: "60 minutos antes. Quizá ya sirvan 2 mg por kg.", fr: "60 minutes avant. 2 mg par kg suffisent peut-être déjà.", pt: "60 minutos antes. Talvez 2 mg por kg já funcionem.", tr: "60 dakika önce. Kg başına 2 mg belki yeter." }
+      vakjes:
+        bewijs:
+          ref: 1
+          bron: "To improve a workout, studies use 3 to 6 mg per kg of bodyweight, usually about 60 minutes before … Take no more than 200 mg at once, whatever you weigh; 2 mg per kg may already work"
 
   - key: grens-per-keer
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "200 mg"
       body: "Is the most to take at once, whatever you weigh. Up to 400 mg a day is fine for healthy adults."
@@ -48,9 +69,88 @@ tips:
     tr:
       title: "200 mg"
       body: "Kilon ne olursa olsun tek seferde en fazla bu kadar. Sağlıklı yetişkinde günde 400 mg'a kadar sorun yok."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "Do heavier people get a *bigger dose?*"
+            nl: "Krijgen zwaardere mensen een *grotere dosis?*"
+            de: "Dürfen Schwerere eine *größere Dosis?*"
+            es: "¿Pueden los más pesados tomar una *dosis mayor?*"
+            fr: "Les plus lourds ont-ils droit à une *dose plus grosse ?*"
+            pt: "Quem pesa mais pode tomar uma *dose maior?*"
+            tr: "Kilolu olanlar *daha yüksek doz* alabilir mi?"
+        - type: compare
+          lead:
+            en: "A top dose at 70 kg"
+            nl: "Een topdosis bij 70 kg"
+            de: "Höchstdosis bei 70 kg"
+            es: "Dosis máxima con 70 kg"
+            fr: "Dose maximale à 70 kg"
+            pt: "Dose máxima com 70 kg"
+            tr: "70 kilo için üst doz"
+          unit: "mg"
+          items:
+            - value: 400
+              label:
+                en: "Daily limit"
+                nl: "Daglimiet"
+                de: "Tageslimit"
+                es: "Límite diario"
+                fr: "Limite par jour"
+                pt: "Limite diário"
+                tr: "Günlük sınır"
+            - value: 420
+              highlight: true
+              label:
+                en: "One dose"
+                nl: "Eén keer"
+                de: "Eine Dosis"
+                es: "Una toma"
+                fr: "Une prise"
+                pt: "Uma toma"
+                tr: "Tek seferde"
+          caption:
+            en: "At 6 mg per kg, one dose passes the daily limit."
+            nl: "Op 6 mg per kilo zit één dosis al boven de daglimiet."
+            de: "Bei 6 mg pro kg liegt eine Dosis schon über dem Tageslimit."
+            es: "Con 6 mg por kg, una toma ya supera el límite diario."
+            fr: "À 6 mg par kg, une seule prise dépasse déjà la limite d'une journée entière."
+            pt: "Com 6 mg por kg, uma toma já passa o limite diário."
+            tr: "Kilo başına 6 mg'da tek doz bile bütün günün sınırını aşıyor."
+          source: "At 6 mg per kg, 70 kg already means 420 mg in one go, more than the limit for a whole day … Up to 400 mg a day raises no safety concerns"
+          ref: 2
+        - type: checklist
+          items:
+            - en: "200 mg at most"
+              nl: "Maximaal 200 mg"
+              de: "Höchstens 200 mg"
+              es: "Máximo 200 mg"
+              fr: "200 mg au maximum"
+              pt: "No máximo 200 mg"
+              tr: "En fazla 200 mg"
+            - en: "Whatever you weigh"
+              nl: "Wat je ook weegt"
+              de: "Egal, was du wiegst"
+              es: "Pese lo que pese"
+              fr: "Quel que soit ton poids"
+              pt: "Seja qual for o peso"
+              tr: "Kilon ne olursa olsun"
+            - en: "Count every source"
+              nl: "Tel alles mee"
+              de: "Zähl alles mit"
+              es: "Cuenta todo"
+              fr: "Compte tout"
+              pt: "Conta tudo"
+              tr: "Hepsini say"
+          source: "So keep a single dose at 200 mg or less, whatever you weigh"
+          ref: 2
 
   - key: slaap
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "45 minutes"
       body: "Of sleep lost to caffeine, across 24 studies. Have your pre-workout at least 13.2 hours before bed."
@@ -72,9 +172,29 @@ tips:
     tr:
       title: "45 dakika"
       body: "24 çalışmada kafein bu kadar uykuya mal oldu. Pre-workout'u yatmadan en az 13,2 saat önce al."
+    film:
+      reviewed: "8bade0435a9db7f2"
+      v: 2
+      nr: 39
+      vorm: kort
+      categorie: cafeine
+      haak: { en: "What does caffeine cost *your sleep?*", nl: "Wat kost cafeïne *aan slaap?*", de: "Was kostet Koffein *an Schlaf?*", es: "¿Cuánto sueño *cuesta* la cafeína?", fr: "Combien de sommeil *coûte* la caféine ?", pt: "Quanto sono *custa* a cafeína?", tr: "Kafein *uykundan* ne götürür?" }
+      dacht: { en: "no sleep lost", nl: "geen slaap kwijt", de: "kein Schlaf verloren", es: "ningún sueño perdido", fr: "aucun sommeil perdu", pt: "nenhum sono perdido", tr: "uyku kaybı yok" }
+      klopt: { en: "45 minutes less sleep", nl: "45 minuten minder slaap", de: "45 Minuten weniger Schlaf", es: "45 minutos menos de sueño", fr: "45 minutes de sommeil en moins", pt: "menos 45 minutos de sono", tr: "45 dakika daha az uyku" }
+      zinnen:
+        aanloop: { en: "*24 studies* looked at caffeine and sleep.", nl: "*24 studies* keken naar cafeïne en slaap.", de: "*24 Studien* untersuchten Koffein und Schlaf.", es: "*24 estudios* miraron cafeína y sueño.", fr: "*24 études* ont regardé la caféine et le sommeil.", pt: "*24 estudos* analisaram cafeína e sono.", tr: "*24 çalışma* kafein ve uykuya baktı." }
+        uitkomst: { en: "On average, caffeine cost *45 minutes* of sleep.", nl: "Gemiddeld kostte cafeïne *45 minuten* slaap.", de: "Im Schnitt kostete Koffein *45 Minuten* Schlaf.", es: "De media, la cafeína restó *45 minutos* de sueño.", fr: "En moyenne, la caféine a coûté *45 minutes* de sommeil.", pt: "Em média, a cafeína custou *45 minutos* de sono.", tr: "Ortalama olarak kafein *45 dakika* uyku kaybettirdi." }
+      payoff: { en: "Keep your pre-workout *far from bedtime.*", nl: "Zet je pre-workout *ver van bedtijd.*", de: "Nimm dein Pre-Workout *weit vor dem Schlafen.*", es: "Toma tu pre-entreno *lejos de la hora de dormir.*", fr: "Prends ton pré-workout *loin du coucher.*", pt: "Toma o pré-treino *longe da hora de deitar.*", tr: "Pre-workout'u *yatma saatinden uzak* tut." }
+      sub: { en: "The bigger the dose, the earlier.", nl: "Hoe groter de dosis, hoe eerder.", de: "Je größer die Dosis, desto früher.", es: "Cuanto mayor la dosis, antes.", fr: "Plus la dose est grande, plus tôt.", pt: "Quanto maior a dose, mais cedo.", tr: "Doz büyüdükçe daha erken." }
+      vakjes:
+        bewijs:
+          ref: 5
+          bron: "Across 24 studies, caffeine cut total sleep by 45 minutes"
 
   - key: halfwaardetijd
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "4 to 6 hours"
       body: "Half the caffeine is gone by then. 200 mg at 6 pm still leaves about 100 mg at 11 pm."
@@ -96,9 +216,98 @@ tips:
     tr:
       title: "4-6 saat"
       body: "Kafeinin yarısı bu sürede gider. 18:00'de 200 mg, 23:00'te hâlâ yaklaşık 100 mg demek."
+    film:
+      reviewed: "9827df080b5f41ed"
+      v: 2
+      vorm: mechanisme
+      categorie: cafeine
+      prop: shaker
+      haak:
+        en: "Your 6 pm pre-workout is *still up* at bedtime."
+        nl: "Je pre-workout van 18:00 drinkt *vannacht* nog mee."
+        de: "Dein Pre-Workout um 18 Uhr ist *nachts* noch aktiv."
+        es: "Tu pre-entreno de las 18:00 sigue *activo* al dormir."
+        fr: "Ton pré-workout de 18 h est *encore là* au coucher."
+        pt: "O teu pré-treino das 18h ainda está *ativo* ao deitar."
+        tr: "18:00 pre-workout'un yatarken *hâlâ* etkili."
+      zinnen:
+        werkt:
+          en: "Your dose goes *into your blood.*"
+          nl: "Je dosis gaat je *bloed* in."
+          de: "Die Dosis geht in dein *Blut.*"
+          es: "La dosis pasa a tu *sangre.*"
+          fr: "La dose passe dans ton *sang.*"
+          pt: "A dose passa para o teu *sangue.*"
+          tr: "Doz *kanına* karışır."
+        halveert:
+          en: "After *5 hours,* half is gone."
+          nl: "Na *5 uur* is de helft eruit."
+          de: "Nach *5 Stunden* ist die Hälfte weg."
+          es: "Tras *5 horas,* se va la mitad."
+          fr: "Après *5 h,* la moitié est partie."
+          pt: "Após *5 horas,* metade desapareceu."
+          tr: "*5 saat* sonra yarısı gider."
+        moment:
+          en: "Bedtime: still *{moment} mg* in you."
+          nl: "Bedtijd: nog *{moment} mg* in je bloed."
+          de: "Schlafenszeit: noch *{moment} mg* im Blut."
+          es: "A dormir: aún *{moment} mg* en sangre."
+          fr: "Au coucher : encore *{moment} mg* dans le sang."
+          pt: "Ao deitar: ainda *{moment} mg* no sangue."
+          tr: "Yatarken: kanında hâlâ *{moment} mg*."
+        draai:
+          en: "Take it at 10 am? Then *{draai} mg.*"
+          nl: "Neem je hem om 10:00? Dan *{draai} mg.*"
+          de: "Um 10:00 genommen? Dann *{draai} mg.*"
+          es: "¿A las 10:00? Entonces *{draai} mg.*"
+          fr: "Prise à 10 h ? Alors *{draai} mg.*"
+          pt: "Às 10:00? Aí são *{draai} mg.*"
+          tr: "Saat 10:00'da al: *{draai} mg* kalır."
+      vakjes:
+        start:
+          waarde: 200
+          eenheid: mg
+          ref: 1
+          bron: "A half-life of 5 hours means that a 200 mg pre-workout at 6 pm still leaves about 100 mg in your blood at 11 pm"
+        curve:
+          soort: halfwaarde
+          uur: 5
+          ref: 1
+          bron: "A half-life of 5 hours means that a 200 mg pre-workout at 6 pm still leaves about 100 mg in your blood at 11 pm"
+        van: "18:00"
+        moment:
+          om: "23:00"
+          label:
+            en: "bedtime"
+            nl: "bedtijd"
+            de: "Schlafenszeit"
+            es: "al dormir"
+            fr: "coucher"
+            pt: "ao deitar"
+            tr: "yatış"
+        draai:
+          van: "10:00"
+      payoff:
+        en: "Stop *13 hours* before bed."
+        nl: "Stop *13 uur* voor je slaapt."
+        de: "Stopp *13 Stunden* vor dem Schlafen."
+        es: "Para *13 horas* antes de dormir."
+        fr: "Arrête *13 h* avant le coucher."
+        pt: "Pára *13 horas* antes de dormir."
+        tr: "Yatmadan *13 saat* önce bırak."
+      sub:
+        en: "That is the gap for a standard pre-workout."
+        nl: "Dat is de afstand voor een standaard pre-workout."
+        de: "So viel Abstand braucht ein Standard-Pre-Workout."
+        es: "Es la distancia para un pre-entreno estándar."
+        fr: "C'est la marge pour un pré-workout standard."
+        pt: "É a margem para um pré-treino padrão."
+        tr: "Standart bir pre-workout için gereken süre bu."
 
   - key: uitdrogen
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Dehydration"
       body: "Myth: caffeine dries you out. At training doses it doesn't meaningfully change how hydrated you are."
@@ -123,6 +332,8 @@ tips:
 
   - key: meer-is-beter
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "9 mg per kg"
       body: "Myth: more caffeine works better. Doses this high bring lots of side effects and aren't needed."
@@ -144,9 +355,86 @@ tips:
     tr:
       title: "Kilo başına 9 mg"
       body: "Efsane: daha çok kafein daha iyi çalışır. Bu kadar yüksek doz çok yan etki yapar ve gereksizdir."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "More caffeine *works better*"
+            nl: "Meer cafeïne *werkt beter*"
+            de: "Mehr Koffein *wirkt besser*"
+            es: "Más cafeína *funciona mejor*"
+            fr: "Plus de caféine, *plus d'effet*"
+            pt: "Mais cafeína *funciona melhor*"
+            tr: "Daha çok kafein *daha iyi çalışır*"
+        - type: compare
+          lead:
+            en: "Per kg of bodyweight"
+            nl: "Per kilo lichaamsgewicht"
+            de: "Pro kg Körpergewicht"
+            es: "Por kg de peso"
+            fr: "Par kg de poids"
+            pt: "Por kg de peso"
+            tr: "Kilo başına"
+          unit: "mg"
+          items:
+            - value: 6
+              label:
+                en: "Top of range"
+                nl: "Bovenkant bereik"
+                de: "Obergrenze"
+                es: "Tope del rango"
+                fr: "Haut de fourchette"
+                pt: "Topo do intervalo"
+                tr: "Üst sınır"
+            - value: 9
+              highlight: true
+              label:
+                en: "Very high"
+                nl: "Heel hoog"
+                de: "Sehr hoch"
+                es: "Muy alta"
+                fr: "Très élevée"
+                pt: "Muito alta"
+                tr: "Çok yüksek"
+          caption:
+            en: "Nine brings many side effects and is not needed for the effect."
+            nl: "Negen geeft veel bijwerkingen en is niet nodig voor het effect."
+            de: "Neun bringt viele Nebenwirkungen und ist für die Wirkung nicht nötig."
+            es: "Nueve da muchos efectos secundarios y no hace falta para el efecto."
+            fr: "Neuf donne beaucoup d'effets secondaires et n'est pas nécessaire."
+            pt: "Nove traz muitos efeitos secundários e não é preciso para o efeito."
+            tr: "Dokuz çok yan etki verir ve etki için gerekmez."
+          source: "The ISSN gives 3 to 6 mg per kg of bodyweight … Very high doses such as 9 mg per kg give many side effects"
+          ref: 1
+        - type: checklist
+          items:
+            - en: "Stay in the range"
+              nl: "Blijf in het bereik"
+              de: "Bleib im Bereich"
+              es: "Quédate en el rango"
+              fr: "Reste dans la fourchette"
+              pt: "Fica no intervalo"
+              tr: "Aralıkta kal"
+            - en: "Start with less"
+              nl: "Begin met minder"
+              de: "Fang mit weniger an"
+              es: "Empieza con menos"
+              fr: "Commence par moins"
+              pt: "Começa com menos"
+              tr: "Azla başla"
+            - en: "Skip the extremes"
+              nl: "Laat extremen liggen"
+              de: "Lass Extreme weg"
+              es: "Evita los extremos"
+              fr: "Évite les extrêmes"
+              pt: "Evita extremos"
+              tr: "Uçlardan kaçın"
 
   - key: vetverbranding
     kind: myth
+    score: 1
+    voor: iedereen
     en:
       title: "Fat burning"
       body: "Myth: caffeine works by burning more fat. Low doses help without changing fat burning. It works on your brain."
@@ -171,6 +459,8 @@ tips:
 
   - key: vrouwen
     kind: fact
+    score: 2
+    voor: vrouw
     en:
       title: "8 studies"
       body: "In women, caffeine improved strength and muscular endurance about as much as in the men studied."
@@ -195,6 +485,8 @@ tips:
 
   - key: koffie-verschilt
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "8 to 9 times"
       body: "More caffeine was measured in some cups than in others from similar shops. Count your morning coffee too."
@@ -216,9 +508,29 @@ tips:
     tr:
       title: "8-9 kat"
       body: "Benzer kafelerden bazı bardaklarda diğerlerinden bu kadar fazla kafein ölçüldü. Sabah kahveni de say."
+    film:
+      reviewed: "c62c32f8350690bb"
+      v: 2
+      nr: 38
+      vorm: kort
+      categorie: cafeine
+      haak: { en: "How much caffeine is *in a cup?*", nl: "Hoeveel cafeïne zit er *in een kop?*", de: "Wie viel Koffein steckt *in einer Tasse?*", es: "¿Cuánta cafeína hay *en una taza?*", fr: "Combien de caféine y a-t-il *dans une tasse ?*", pt: "Quanta cafeína há *numa chávena?*", tr: "Bir fincanda *ne kadar kafein* var?" }
+      dacht: { en: "every cup is equal", nl: "elke kop is gelijk", de: "jede Tasse ist gleich", es: "todas las tazas son iguales", fr: "toutes les tasses se valent", pt: "todas as chávenas são iguais", tr: "her fincan aynıdır" }
+      klopt: { en: "8 to 9 times apart", nl: "8 tot 9 keer verschil", de: "8 bis 9 Mal Unterschied", es: "8 a 9 veces de diferencia", fr: "8 à 9 fois d'écart", pt: "8 a 9 vezes de diferença", tr: "8-9 kat fark" }
+      zinnen:
+        aanloop: { en: "Coffee from *similar shops* was measured.", nl: "Koffie van *vergelijkbare zaken* werd gemeten.", de: "Kaffee aus *ähnlichen Läden* wurde gemessen.", es: "Se midió café de *tiendas parecidas.*", fr: "On a mesuré du café de *boutiques similaires.*", pt: "Mediu-se café de *lojas parecidas.*", tr: "Benzer *dükkânlardaki* kahveler ölçüldü." }
+        uitkomst: { en: "Some cups had *8 to 9 times* more.", nl: "Sommige koppen hadden *8 tot 9 keer* meer.", de: "Eine Tasse hatte *8 bis 9 Mal* mehr Koffein.", es: "Una taza tenía *8 a 9 veces* más cafeína.", fr: "Une tasse avait *8 à 9 fois* plus de caféine.", pt: "Uma chávena tinha *8 a 9 vezes* mais cafeína.", tr: "Bir fincanda *8-9 kat* daha fazla kafein vardı." }
+      payoff: { en: "Count *every coffee,* the morning one too.", nl: "Tel *elke koffie* mee, ook 's ochtends.", de: "Zähl *jeden Kaffee* mit, auch morgens.", es: "Cuenta *cada café,* también el de la mañana.", fr: "Compte *chaque café,* celui du matin aussi.", pt: "Conta *cada café,* também o da manhã.", tr: "*Her kahveyi* say, sabahkini de." }
+      sub: { en: "Pre-workouts vary just as much.", nl: "Een pre-workout schommelt net zo sterk.", de: "Pre-Workouts schwanken genauso stark.", es: "Los pre-entrenos varían igual de mucho.", fr: "Les pré-workouts varient autant.", pt: "Os pré-treinos variam tanto como isso.", tr: "Pre-workout ürünleri de aynı kadar değişir." }
+      vakjes:
+        bewijs:
+          ref: 1
+          bron: "Coffee bought at similar shops has been measured with 8 to 9 times more caffeine in one cup than in another, and pre-workout products vary just as much"
 
   - key: zwanger
     kind: fact
+    score: 2
+    voor: vrouw
     en:
       title: "Pregnant"
       body: "Or breastfeeding? EFSA says up to 200 mg a day from all sources, coffee and pre-workout together."
@@ -240,3 +552,78 @@ tips:
     tr:
       title: "Hamile"
       body: "Ya da emziriyor musun? EFSA tüm kaynaklardan günde 200 mg'a kadar diyor, kahve ve pre-workout dahil."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "How much caffeine *in pregnancy?*"
+            nl: "Hoeveel cafeïne *tijdens je zwangerschap?*"
+            de: "Wie viel Koffein *in der Schwangerschaft?*"
+            es: "¿Cuánta cafeína *en el embarazo?*"
+            fr: "Combien de caféine *pendant la grossesse ?*"
+            pt: "Quanta cafeína *na gravidez?*"
+            tr: "Hamilelikte *ne kadar kafein?*"
+        - type: compare
+          lead:
+            en: "Daily limit, all sources"
+            nl: "Daglimiet, alle bronnen"
+            de: "Tageslimit, alle Quellen"
+            es: "Límite diario, todo"
+            fr: "Limite par jour, tout"
+            pt: "Limite diário, tudo"
+            tr: "Günlük sınır, hepsi"
+          unit: "mg"
+          items:
+            - value: 200
+              highlight: true
+              label:
+                en: "Pregnant or nursing"
+                nl: "Zwanger of voeding"
+                de: "Schwanger, stillend"
+                es: "Embarazo o lactancia"
+                fr: "Enceinte, allaitante"
+                pt: "Grávida, a amamentar"
+                tr: "Hamile, emziren"
+            - value: 400
+              label:
+                en: "Other adults"
+                nl: "Andere volwassenen"
+                de: "Andere Erwachsene"
+                es: "Otros adultos"
+                fr: "Autres adultes"
+                pt: "Outros adultos"
+                tr: "Diğer yetişkinler"
+          caption:
+            en: "Half the limit of other adults, and it counts every cup, can and scoop."
+            nl: "De helft van de rest, en elke kop, blik en schep telt mee."
+            de: "Die Hälfte dessen, was andere Erwachsene dürfen, und jede Tasse, Dose und Portion zählt."
+            es: "La mitad que otros adultos, y cuenta cada taza, lata y cacito."
+            fr: "La moitié de ce que peuvent les autres adultes, et chaque tasse, canette et dose compte."
+            pt: "Metade do que outros adultos podem, e cada chávena, lata e dose conta."
+            tr: "Diğer yetişkinlerin yarısı kadar, ve her fincan, kutu ve ölçek sayılır."
+          source: "Pregnant or breastfeeding: up to 200 mg a day from all sources … Up to 400 mg a day raises no safety concerns for adults who are not pregnant"
+          ref: 2
+        - type: checklist
+          items:
+            - en: "Add up every source"
+              nl: "Tel alles bij elkaar"
+              de: "Rechne alles zusammen"
+              es: "Suma todas las fuentes"
+              fr: "Additionne tout"
+              pt: "Soma todas as fontes"
+              tr: "Hepsini topla"
+            - en: "Coffee, tea, cola"
+              nl: "Koffie, thee, cola"
+              de: "Kaffee, Tee, Cola"
+              es: "Café, té, cola"
+              fr: "Café, thé, cola"
+              pt: "Café, chá, cola"
+              tr: "Kahve, çay, kola"
+            - en: "Pre-workout counts too"
+              nl: "Pre-workout telt mee"
+              de: "Pre-Workout zählt mit"
+              es: "El pre-entreno cuenta"
+              fr: "Le pré-workout compte"
+              pt: "O pré-treino conta"
+              tr: "Pre-workout da sayılır"

@@ -3,6 +3,9 @@ emoji: "📚"
 tips:
   - key: wat-telt
     kind: fact
+    score: 4
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Hard sets"
       body: "Count them per muscle per week. Ten sets of squats, leg press and lunges in a week is ten sets for your quads."
@@ -27,6 +30,9 @@ tips:
 
   - key: twee-sets-per-oefening
     kind: fact
+    score: 2
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "2 sets"
       body: "Per exercise at least. In the ACSM's analysis, strength gains levelled off beyond about 2 to 3 sets."
@@ -48,9 +54,62 @@ tips:
     tr:
       title: "2 set"
       body: "Hareket başına en az. ACSM analizinde güç kazancı yaklaşık 2-3 setten sonra düzleşti."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "Why only *two or three* sets per exercise?"
+            nl: "Waarom maar *twee of drie* sets per oefening?"
+            de: "Warum nur *zwei oder drei* Sätze pro Übung?"
+            es: "¿Por qué solo *dos o tres* series por ejercicio?"
+            fr: "Pourquoi seulement *deux ou trois* séries par exercice ?"
+            pt: "Porque só *duas ou três* séries por exercício?"
+            tr: "Hareket başına neden sadece *iki üç* set?"
+        - type: threshold
+          lead:
+            en: "Strength levels off past"
+            nl: "Kracht vlakt af boven"
+            de: "Kraft flacht ab über"
+            es: "La fuerza se estanca tras"
+            fr: "La force plafonne après"
+            pt: "A força estabiliza após"
+            tr: "Güç şundan sonra düzleşir"
+          value: 3
+          unit: "sets"
+          items: ["🏋️"]
+          caption:
+            en: "Per exercise. A third set may add a little, but less than the second."
+            nl: "Per oefening. Een derde set levert misschien iets op, maar minder dan de tweede."
+            de: "Pro Übung. Ein dritter Satz bringt vielleicht etwas, aber weniger als der zweite."
+            es: "Por ejercicio. Una tercera serie quizá aporta algo, pero menos que la segunda."
+            fr: "Par exercice. Une troisième série apporte peut-être un peu, mais moins que la deuxième."
+            pt: "Por exercício. Uma terceira série talvez ajude, mas menos do que a segunda."
+            tr: "Hareket başına. Üçüncü set biraz katabilir ama ikincisinden az."
+          source: "beyond roughly 2 to 3 sets per exercise"
+          ref: 1
+        - type: checklist
+          items:
+            - en: "Two sets, at least"
+              nl: "Minstens twee sets"
+              de: "Mindestens zwei Sätze"
+              es: "Mínimo dos series"
+              fr: "Deux séries minimum"
+              pt: "Duas séries, no mínimo"
+              tr: "En az iki set"
+            - en: "Third set: bonus"
+              nl: "Derde set: extra"
+              de: "Dritter Satz ist Bonus"
+              es: "La tercera es extra"
+              fr: "La troisième est un bonus"
+              pt: "A terceira é extra"
+              tr: "Üçüncü set bonus"
 
   - key: tien-sets-per-week
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "10 sets"
       body: "Or more per muscle group a week gave more growth, in the reviews the ACSM analysed."
@@ -72,9 +131,62 @@ tips:
     tr:
       title: "10 set"
       body: "ACSM'nin incelediği derlemelerde kas grubu başına haftada bu kadar ya da fazlası daha çok büyüme verdi."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "How many sets does a muscle need *a week?*"
+            nl: "Hoeveel sets heeft een spier nodig *per week?*"
+            de: "Wie viele Sätze braucht ein Muskel *pro Woche?*"
+            es: "¿Cuántas series necesita un músculo *a la semana?*"
+            fr: "Combien de séries faut-il à un muscle *par semaine ?*"
+            pt: "Quantas séries precisa um músculo *por semana?*"
+            tr: "Bir kasın *haftada* kaç sete ihtiyacı var?"
+        - type: threshold
+          lead:
+            en: "Per muscle group"
+            nl: "Per spiergroep"
+            de: "Pro Muskelgruppe"
+            es: "Por grupo muscular"
+            fr: "Par groupe musculaire"
+            pt: "Por grupo muscular"
+            tr: "Kas grubu başına"
+          value: 10
+          unit: "sets"
+          items: ["🏋️"]
+          caption:
+            en: "From about this many a week, growth was higher in the reviews."
+            nl: "Vanaf zo'n aantal per week was de groei hoger in de reviews."
+            de: "Ab etwa so vielen pro Woche war das Wachstum in den Übersichten höher."
+            es: "Desde unas tantas por semana, el crecimiento fue mayor en las revisiones."
+            fr: "Dès environ ce nombre par semaine, la croissance était plus forte dans les revues."
+            pt: "A partir de cerca de tantas por semana, o crescimento foi maior nas revisões."
+            tr: "Haftada yaklaşık bu kadardan itibaren derlemelerde büyüme daha yüksekti."
+          source: "muscle growth was higher with 10 or more sets per muscle group per week"
+          ref: 1
+        - type: checklist
+          items:
+            - en: "Count sets per muscle"
+              nl: "Tel sets per spier"
+              de: "Sätze pro Muskel zählen"
+              es: "Cuenta series por músculo"
+              fr: "Compte par muscle"
+              pt: "Conta séries por músculo"
+              tr: "Kas başına say"
+            - en: "Aim for ten"
+              nl: "Mik op tien"
+              de: "Zehn anpeilen"
+              es: "Apunta a diez"
+              fr: "Vise dix"
+              pt: "Aponta a dez"
+              tr: "Ona ulaş"
 
   - key: twintig-sets-geen-doel
     kind: myth
+    score: 2
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "18 to 20 sets"
       body: "Myth: that's the weekly target. It's where each extra set started adding less in one analysis. Not a goal."
@@ -96,9 +208,92 @@ tips:
     tr:
       title: "18-20 set"
       body: "Efsane: haftalık hedef budur. Bir analizde her ek set burada daha az katkı sağlamaya başladı. Hedef değil."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "*18 to 20 sets* a week is the target."
+            nl: "*18 tot 20 sets* per week is het doel."
+            de: "*18 bis 20 Sätze* pro Woche sind das Ziel."
+            es: "*18 a 20 series* a la semana es la meta."
+            fr: "*18 à 20 séries* par semaine, c'est l'objectif."
+            pt: "*18 a 20 séries* por semana é a meta."
+            tr: "Haftada *18-20 set* hedeftir."
+          source: "about 18 to 20 weekly sets"
+          ref: 1
+        - type: threshold
+          lead:
+            en: "Per muscle, per week"
+            nl: "Per spier, per week"
+            de: "Pro Muskel und Woche"
+            es: "Por músculo y semana"
+            fr: "Par muscle et semaine"
+            pt: "Por músculo e semana"
+            tr: "Kas başına haftalık"
+          value: 18
+          unit: "sets"
+          items: ["🏋️"]
+          caption:
+            en: "Around here, each extra set added less. Not a goal."
+            nl: "Rond dit punt leverde elke extra set minder op. Geen doel."
+            de: "Ab hier brachte jeder weitere Satz weniger. Kein Ziel."
+            es: "Hacia aquí, cada serie extra aportaba menos. No es una meta."
+            fr: "Vers ce point, chaque série en plus rapportait moins. Pas un but."
+            pt: "Por aqui, cada série extra dava menos. Não é uma meta."
+            tr: "Buradan sonra her ek set daha az katkı verdi. Hedef değil."
+          source: "about 18 to 20 weekly sets"
+          ref: 1
+        - type: figure
+          lead:
+            en: "Few studies went past"
+            nl: "Weinig studies gingen verder dan"
+            de: "Wenige Studien gingen über"
+            es: "Pocos estudios pasaron de"
+            fr: "Peu d'études dépassaient"
+            pt: "Poucos estudos passaram de"
+            tr: "Çok az çalışma aştı:"
+          value: "25"
+          label:
+            en: "weekly sets"
+            nl: "sets per week"
+            de: "Sätze pro Woche"
+            es: "series por semana"
+            fr: "séries par semaine"
+            pt: "séries por semana"
+            tr: "haftalık set"
+          caption:
+            en: "So nobody knows where the real ceiling is, if there is one."
+            nl: "Dus niemand weet waar het echte plafond ligt, als dat er is."
+            de: "Niemand weiß also, wo die Decke liegt, falls es eine gibt."
+            es: "Así que nadie sabe dónde está el techo, si existe."
+            fr: "Personne ne sait donc où est le plafond, s'il existe."
+            pt: "Por isso ninguém sabe onde está o teto, se existir."
+            tr: "Yani tavanın nerede olduğunu, varsa, kimse bilmiyor."
+          source: "as few studies had gone beyond about 25 weekly sets"
+          ref: 4
+        - type: checklist
+          items:
+            - en: "Start at ten"
+              nl: "Begin bij tien"
+              de: "Mit zehn starten"
+              es: "Empieza con diez"
+              fr: "Pars de dix"
+              pt: "Começa em dez"
+              tr: "Onla başla"
+            - en: "Adjust to recovery"
+              nl: "Pas aan op herstel"
+              de: "An Erholung anpassen"
+              es: "Ajusta a tu recuperación"
+              fr: "Ajuste à ta récup"
+              pt: "Ajusta à recuperação"
+              tr: "Toparlanmaya göre ayarla"
 
   - key: halve-set
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "Half a set"
       body: "An indirect set, like bench press for your triceps, counted as half a set in one large analysis."
@@ -123,6 +318,9 @@ tips:
 
   - key: beginner-twee-sets
     kind: myth
+    score: 4
+    voor: iedereen
+    doel: [beginner]
     en:
       title: "One set"
       body: "Myth: beginners should start with one set. The 2026 ACSM advice of two sets per exercise applies to them too."
@@ -144,9 +342,31 @@ tips:
     tr:
       title: "Tek set"
       body: "Efsane: yeni başlayan tek setle başlar. ACSM'nin 2026'daki hareket başına en az iki set önerisi onlar için de geçerli."
+    film:
+      reviewed: "925657022e601852"
+      v: 2
+      nr: 33
+      vorm: kort
+      categorie: training
+      mythe: true
+      haak: { en: "Beginners should start with *one set.*", nl: "Beginners starten met *één set.*", de: "Anfänger starten mit *einem Satz.*", es: "Los principiantes empiezan con *una serie.*", fr: "Les débutants commencent par *une série.*", pt: "Os iniciantes começam com *uma série.*", tr: "Yeni başlayanlar *tek setle* başlar." }
+      dacht: { en: "one set", nl: "één set", de: "ein Satz", es: "una serie", fr: "une série", pt: "uma série", tr: "tek set" }
+      klopt: { en: "at least 2 sets", nl: "minstens 2 sets", de: "mindestens 2 Sätze", es: "al menos 2 series", fr: "au moins 2 séries", pt: "pelo menos 2 séries", tr: "en az 2 set" }
+      zinnen:
+        aanloop: { en: "The *ACSM* advice covers beginners too.", nl: "Het *ACSM-advies* geldt ook voor beginners.", de: "Der *ACSM-Rat* gilt auch für Anfänger.", es: "El consejo del *ACSM* vale también para principiantes.", fr: "Le conseil de l'*ACSM* vaut aussi pour les débutants.", pt: "O conselho do *ACSM* vale também para iniciantes.", tr: "*ACSM* tavsiyesi yeni başlayanlar için de geçerli." }
+        uitkomst: { en: "Beginners too need *at least 2 sets.*", nl: "Ook beginners doen *minstens 2 sets.*", de: "Auch Anfänger machen *mindestens 2 Sätze.*", es: "Los principiantes también hacen *al menos 2 series.*", fr: "Les débutants font aussi *au moins 2 séries.*", pt: "Os iniciantes também fazem *pelo menos 2 séries.*", tr: "Yeni başlayanlar da *en az 2 set* yapar." }
+      payoff: { en: "Do *2 sets* per exercise from day one.", nl: "Doe *2 sets* per oefening, vanaf dag één.", de: "Mach *2 Sätze* pro Übung, ab Tag eins.", es: "Haz *2 series* por ejercicio desde el día uno.", fr: "Fais *2 séries* par exercice dès le premier jour.", pt: "Faz *2 séries* por exercício desde o primeiro dia.", tr: "İlk günden *2 set* yap, her egzersiz için." }
+      sub: { en: "A single set drops out of the advice.", nl: "Een enkele set valt weg uit het advies.", de: "Der einzelne Satz fällt aus dem Rat.", es: "La serie única ya no está en el consejo.", fr: "La série unique disparaît du conseil.", pt: "A série única saiu do conselho.", tr: "Tek set tavsiyeden çıktı." }
+      vakjes:
+        bewijs:
+          ref: 1
+          bron: "The 2026 position stand applies from complete novices to experienced trainees … Do at least 2 sets per exercise"
 
   - key: sets-opbouwen
     kind: fact
+    score: 3
+    voor: iedereen
+    doel: [spieropbouw]
     en:
       title: "20%"
       body: "More sets per four weeks at most, an expert consensus for athletes suggests. From 10 sets, that's 2 more a month."
@@ -168,9 +388,62 @@ tips:
     tr:
       title: "%20"
       body: "Uzman görüş birliğine göre dört haftada en fazla bu kadar set artışı. 10 setten başlayınca ayda 2 set."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "How fast can you *add sets?*"
+            nl: "Hoe snel kun je *sets toevoegen?*"
+            de: "Wie schnell kannst du *Sätze steigern?*"
+            es: "¿Qué tan rápido puedes *añadir series?*"
+            fr: "À quelle vitesse ajouter *des séries ?*"
+            pt: "Com que rapidez podes *juntar séries?*"
+            tr: "Ne kadar hızlı *set ekleyebilirsin?*"
+        - type: threshold
+          lead:
+            en: "At most"
+            nl: "Maximaal"
+            de: "Höchstens"
+            es: "Como mucho"
+            fr: "Au maximum"
+            pt: "No máximo"
+            tr: "En fazla"
+          value: 20
+          unit: "%"
+          items: ["📈"]
+          caption:
+            en: "More sets per four weeks. From ten sets, that is two a month."
+            nl: "Meer sets per vier weken. Vanaf tien sets zijn dat er twee per maand."
+            de: "Mehr Sätze pro vier Wochen. Ab zehn Sätzen sind das zwei im Monat."
+            es: "Más series cada cuatro semanas. Desde diez, son dos al mes."
+            fr: "De séries en plus par quatre semaines. Depuis dix, ça fait deux par mois."
+            pt: "Mais séries a cada quatro semanas. A partir de dez, são duas por mês."
+            tr: "Dört haftada ek set. On setten başlayınca ayda iki set eder."
+          source: "no more than 20% of the previous volume per training cycle of about four weeks"
+          ref: 3
+        - type: checklist
+          items:
+            - en: "Add a few sets"
+              nl: "Voeg sets toe"
+              de: "Ein paar Sätze mehr"
+              es: "Añade unas pocas series"
+              fr: "Ajoute quelques séries"
+              pt: "Junta poucas séries"
+              tr: "Birkaç set ekle"
+            - en: "Then reassess"
+              nl: "Kijk dan opnieuw"
+              de: "Dann neu prüfen"
+              es: "Luego reevalúa"
+              fr: "Puis réévalue"
+              pt: "Depois reavalia"
+              tr: "Sonra yeniden bak"
 
   - key: kracht-vlakt-af
     kind: myth
+    score: 2
+    voor: iedereen
+    doel: [kracht]
     en:
       title: "Extra sets"
       body: "Myth: more sets keep adding strength. The gain per extra set flattened much faster for strength than size."
@@ -195,6 +468,8 @@ tips:
 
   - key: geen-duidelijk-plafond
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "25 sets"
       body: "Few studies went past that a week, so it's unclear whether muscle growth has a ceiling. One analysis found none."
@@ -216,9 +491,89 @@ tips:
     tr:
       title: "25 set"
       body: "Haftada bundan fazlasına bakan çalışma az, büyümenin tavanı belirsiz. Bir analiz tavan bulmadı."
+    film:
+      v: 1
+      scenes:
+        - type: statement
+          text:
+            en: "Is there a *ceiling* on muscle growth?"
+            nl: "Heeft spiergroei een *plafond?*"
+            de: "Gibt es eine *Decke* für Muskelwachstum?"
+            es: "¿Tiene el crecimiento muscular un *techo?*"
+            fr: "La croissance musculaire a-t-elle un *plafond ?*"
+            pt: "O crescimento muscular tem um *teto?*"
+            tr: "Kas büyümesinin bir *tavanı* var mı?"
+        - type: threshold
+          lead:
+            en: "Few studies went past"
+            nl: "Weinig studies gingen verder dan"
+            de: "Wenige Studien gingen über"
+            es: "Pocos estudios pasaron de"
+            fr: "Peu d'études dépassaient"
+            pt: "Poucos estudos passaram de"
+            tr: "Çok az çalışma aştı:"
+          value: 25
+          unit: "sets"
+          items: ["📈"]
+          caption:
+            en: "Per week. Beyond that, nobody has really looked."
+            nl: "Per week. Daarboven heeft bijna niemand echt gekeken."
+            de: "Pro Woche. Darüber hat kaum jemand wirklich geschaut."
+            es: "Por semana. Más allá, casi nadie ha mirado de verdad."
+            fr: "Par semaine. Au-delà, presque personne n'a vraiment regardé."
+            pt: "Por semana. Para lá disso, quase ninguém olhou a sério."
+            tr: "Haftalık. Ötesine neredeyse kimse gerçekten bakmadı."
+          source: "as few studies had gone beyond about 25 weekly sets"
+          ref: 4
+        - type: figure
+          lead:
+            en: "Pelland combined"
+            nl: "Pelland bundelde"
+            de: "Pelland fasste zusammen"
+            es: "Pelland reunió"
+            fr: "Pelland a réuni"
+            pt: "Pelland reuniu"
+            tr: "Pelland birleştirdi"
+          value: "2,058"
+          label:
+            en: "people, 67 studies"
+            nl: "mensen, 67 studies"
+            de: "Personen, 67 Studien"
+            es: "personas, 67 estudios"
+            fr: "personnes, 67 études"
+            pt: "pessoas, 67 estudos"
+            tr: "kişi, 67 çalışma"
+          caption:
+            en: "Mostly young men. For muscle size the authors saw no clear plateau."
+            nl: "Vooral jonge mannen. Voor spiergroei zagen de auteurs geen duidelijk plateau."
+            de: "Meist junge Männer. Beim Muskelwachstum sahen die Autoren kein klares Plateau."
+            es: "Sobre todo hombres jóvenes. En tamaño muscular no vieron meseta clara."
+            fr: "Surtout de jeunes hommes. Pour le volume, pas de plateau net."
+            pt: "Sobretudo homens jovens. No tamanho muscular não viram patamar claro."
+            tr: "Çoğu genç erkek. Kas hacminde net bir plato görülmedi."
+          source: "67 studies (2,058 participants, 79% men, average age 25) … no clear plateau"
+          ref: 4
+        - type: checklist
+          items:
+            - en: "Start around ten"
+              nl: "Begin rond tien"
+              de: "Bei etwa zehn starten"
+              es: "Empieza hacia diez"
+              fr: "Pars vers dix"
+              pt: "Começa por dez"
+              tr: "Ona yakın başla"
+            - en: "Add slowly"
+              nl: "Bouw langzaam op"
+              de: "Langsam steigern"
+              es: "Sube despacio"
+              fr: "Monte doucement"
+              pt: "Sobe devagar"
+              tr: "Yavaş artır"
 
   - key: groepsgemiddelden
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Group averages"
       body: "All these set numbers come from groups of people. Use them as a start and adjust to how you recover."

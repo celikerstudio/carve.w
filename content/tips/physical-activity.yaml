@@ -3,6 +3,8 @@ emoji: "🏃"
 tips:
   - key: minuten-per-week
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "150 to 300 minutes"
       body: "Of moderate activity a week, or 75 to 150 minutes of vigorous. You can mix the two."
@@ -27,6 +29,8 @@ tips:
 
   - key: wandelen
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "5 or 6 out of 10"
       body: "If your walk feels that hard, it's moderate. 30 minutes on five days gives you 150 minutes."
@@ -51,6 +55,8 @@ tips:
 
   - key: kracht-erbij
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "2 days a week"
       body: "Of strength work for all major muscle groups, on top of your minutes, the WHO asks."
@@ -75,6 +81,8 @@ tips:
 
   - key: kracht-30-60-minuten
     kind: fact
+    score: 4
+    voor: iedereen
     en:
       title: "30 to 60 minutes"
       body: "Of strength work a week went with the biggest drop in risk of death, 10 to 20%, in observational studies."
@@ -99,6 +107,8 @@ tips:
 
   - key: tienduizend-stappen
     kind: myth
+    score: 5
+    voor: iedereen
     en:
       title: "10,000 steps"
       body: "Myth: you need 10,000 a day. Risk kept falling up to 6,000 to 8,000 at 60 and over, 8,000 to 10,000 if younger."
@@ -123,6 +133,8 @@ tips:
 
   - key: korte-stukjes
     kind: myth
+    score: 5
+    voor: iedereen
     en:
       title: "Under 10 minutes"
       body: "Myth: short bouts don't count. Since 2020 the WHO counts any length. Three 5-minute walks equal one of 15."
@@ -144,9 +156,30 @@ tips:
     tr:
       title: "10 dakikadan kısa"
       body: "Efsane: kısa hareketler sayılmaz. DSÖ 2020'den beri her süreyi sayıyor. Üç kez 5 dakika, bir kez 15 gibi."
+    film:
+      reviewed: "b501062b89e5c59b"
+      v: 2
+      nr: 3
+      vorm: kort
+      categorie: stappen
+      mythe: true
+      haak: { en: "Short bouts of exercise *don't count.*", nl: "Korte stukjes bewegen *tellen niet mee.*", de: "Kurze Bewegungseinheiten *zählen nicht.*", es: "Los ratos cortos de ejercicio *no cuentan.*", fr: "Les courtes séances *ne comptent pas.*", pt: "Os treinos curtos *não contam.*", tr: "Kısa hareketler *sayılmaz.*" }
+      dacht: { en: "only from 10 minutes", nl: "pas vanaf 10 minuten", de: "erst ab 10 Minuten", es: "solo desde 10 minutos", fr: "dès 10 minutes seulement", pt: "só a partir de 10 minutos", tr: "ancak 10 dakikadan sonra" }
+      klopt: { en: "any length counts", nl: "elke duur telt", de: "jede Dauer zählt", es: "cualquier duración cuenta", fr: "toute durée compte", pt: "qualquer duração conta", tr: "her süre sayılır" }
+      zinnen:
+        aanloop: { en: "In *2020* the WHO dropped that minimum.", nl: "In *2020* schrapte de WHO het minimum.", de: "Die WHO strich das Minimum *2020.*", es: "En *2020* la OMS quitó ese mínimo.", fr: "En *2020*, l'OMS a supprimé ce minimum.", pt: "Em *2020* a OMS retirou esse mínimo.", tr: "DSÖ bu alt sınırı *2020'de* kaldırdı." }
+        uitkomst: { en: "Three 5-minute walks count *as 15 minutes.*", nl: "Drie keer 5 minuten telt *als 15 minuten.*", de: "Dreimal 5 Minuten zählt *wie 15 Minuten.*", es: "Tres de 5 minutos cuentan *como 15 minutos.*", fr: "Trois fois 5 minutes comptent *comme 15 minutes.*", pt: "Três de 5 minutos contam *como 15 minutos.*", tr: "Üç kez 5 dakika *15 dakika* sayılır." }
+      payoff: { en: "Take the stairs or walk *a quick lap.*", nl: "Neem de trap of loop *een snel rondje.*", de: "Nimm die Treppe oder geh *eine schnelle Runde.*", es: "Sube por la escalera o da *una vuelta rápida.*", fr: "Prends l'escalier ou fais *un tour rapide.*", pt: "Sobe as escadas ou dá *uma volta rápida.*", tr: "Merdiveni kullan ya da *hızlı bir tur* at." }
+      sub: { en: "Keep it brisk: a 5 or 6 out of 10.", nl: "Houd het tempo stevig, 5 of 6 uit 10.", de: "Zügig bleiben: 5 oder 6 von 10.", es: "A buen ritmo: un 5 o 6 sobre 10.", fr: "Reste soutenu : 5 ou 6 sur 10.", pt: "Mantém o ritmo: 5 ou 6 em 10.", tr: "Tempoyu yüksek tut: 10 üzerinden 5-6." }
+      vakjes:
+        bewijs:
+          ref: 1
+          bron: "activity only counted in bouts of at least 10 minutes. The 2020 guideline dropped that rule … three 5-minute brisk walks count the same toward your weekly minutes as one 15-minute walk … around a 5 or 6 out of 10"
 
   - key: minder-zitten
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Sit less"
       body: "Swapping sitting for any movement, light included, has health benefits. Take that call on foot."
@@ -171,6 +204,8 @@ tips:
 
   - key: veel-zitten
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Lots of sitting"
       body: "The WHO couldn't name a safe number of hours. Going past 150 to 300 active minutes helps offset it."
@@ -195,6 +230,8 @@ tips:
 
   - key: beetje-telt
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "A little"
       body: "Some activity beats none. Benefits start below the targets, and the extra gain shrinks at higher amounts."
@@ -219,6 +256,8 @@ tips:
 
   - key: keuring-vooraf
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Medical check"
       body: "Myth: get a check-up before you start. Not for most healthy adults. Heart condition or chest pain? Ask first."

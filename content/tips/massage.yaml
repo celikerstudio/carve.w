@@ -3,6 +3,8 @@ emoji: "💆"
 tips:
   - key: wat-het-doet
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Relax"
       body: "Massage can ease tension and help you relax. It adds to sleep, food and smart training, it doesn't replace them."
@@ -27,6 +29,8 @@ tips:
 
   - key: geen-melkzuur
     kind: myth
+    score: 2
+    voor: iedereen
     en:
       title: "Lactic acid"
       body: "Myth: massage flushes out lactic acid. It doesn't, but it may ease discomfort."
@@ -51,6 +55,8 @@ tips:
 
   - key: pijn-is-niet-beter
     kind: myth
+    score: 3
+    voor: iedereen
     en:
       title: "Painful pressure"
       body: "Myth: a massage should hurt to work. Painful pressure can make soreness worse. Say how much you want."
@@ -75,6 +81,8 @@ tips:
 
   - key: wanneer-plannen
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "When to book"
       body: "After a hard training block, or when tension builds up and starts to limit how you move."
@@ -99,6 +107,8 @@ tips:
 
   - key: blijvende-pijnplek
     kind: fact
+    score: 3
+    voor: iedereen
     en:
       title: "Recurring sore spot"
       body: "Keeps coming back? Adjust your training load and technique instead of relying on massage alone."
@@ -123,6 +133,8 @@ tips:
 
   - key: vooral-gevoel
     kind: fact
+    score: 1
+    voor: iedereen
     en:
       title: "Mostly a feeling"
       body: "Massage benefits are often subjective. Still, it can help you relax and feel ready to train."
@@ -147,6 +159,8 @@ tips:
 
   - key: zelfmassage
     kind: fact
+    score: 2
+    voor: iedereen
     en:
       title: "Between sessions"
       body: "Use self-massage tools. Drink enough before and after, and keep moving afterwards."

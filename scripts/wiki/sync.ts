@@ -212,7 +212,7 @@ function sameTexts(a: unknown, b: unknown): boolean {
 
 type TipRow = {
   id: string; article_slug: string; category: string; kind: string; emoji: string | null; texts: unknown; is_published: boolean;
-  score: number | null; voor: string; doel: string[] | null;
+  score: number | null; voor: string; doel: string[] | null; has_article: boolean;
   film: unknown; film_draft?: unknown;
 };
 
@@ -223,7 +223,8 @@ type TipRow = {
  *   verwijderd. De app vervangt een ingeplande tip die niet meer gepubliceerd is bij de volgende
  *   planning; een verwijderde rij zou hetzelfde doen, maar dan is hij niet terug te zetten.
  * @ai-gotcha: Faalt zolang migratie `20261109120000_wiki_tips_score_voor_doel` niet live staat: de
- *   select en de upsert noemen `score`, `voor` en `doel`, en die kolommen bestaan dan nog niet.
+ *   select en de upsert noemen `score`, `voor` en `doel`, en die kolommen bestaan dan nog niet. Idem
+ *   `has_article` en Carve-AI-migratie `20261118130000_wiki_tips_has_article`.
  * @ai-gotcha: De proefrun leest met de anon-sleutel en ziet dus geen ongepubliceerde tips. Een "+"
  *   kan met --write een bestaande verborgen tip weer publiceren; dat is precies wat het moet doen.
  */
@@ -244,7 +245,7 @@ async function syncTips(
       .from('wiki_tips')
       // @ai-gotcha: `film_draft` mag de anon-sleutel van de proefrun niet lezen (ADR-121 §7). De
       //   proefrun vergelijkt hem daarom niet; --write leest hem met de service-sleutel wel.
-      .select(write ? 'id, article_slug, category, kind, emoji, texts, is_published, score, voor, doel, film, film_draft' : 'id, article_slug, category, kind, emoji, texts, is_published, score, voor, doel, film')
+      .select(write ? 'id, article_slug, category, kind, emoji, texts, is_published, score, voor, doel, has_article, film, film_draft' : 'id, article_slug, category, kind, emoji, texts, is_published, score, voor, doel, has_article, film')
       .order('id')
       .range(from, from + 999);
     if (error) throw error;
@@ -253,14 +254,16 @@ async function syncTips(
   }
   const rows = new Map(existing.map((r) => [r.id, r]));
 
-  // @ai-why: Een tip opent zijn artikel in de app. Staat dat artikel (nog) niet gepubliceerd in
-  //   wiki_articles, bijvoorbeeld omdat het met --tips niet meeging, dan eindigt de tik in "artikel
-  //   bestaat niet". Zulke tips wachten tot het artikel er is.
+  // @ai-why: Een tip hoeft niet op zijn artikel te wachten (Furkan 2026-11-18: "ze hoeven niet per se
+  //   een artikel te hebben"). Staat het artikel nog niet live, dan gaat de tip met `has_article =
+  //   false` en laat de app "Lees het artikel" weg; anders eindigt die tik in "artikel bestaat niet".
+  //   Tot 2026-11-18 hield de sync zulke tips tegen, en wachtten ze op de keuring van het artikel.
+  // @ai-sync: ../Carve-AI/Carve AI/App/Models/Wiki/WikiTip.swift (hasArticle)
   const { data: live, error: liveError } = await sb.from('wiki_articles').select('slug').eq('language', 'en').eq('is_published', true);
   if (liveError) throw liveError;
   const liveSlugs = new Set((live as { slug: string }[]).map((a) => a.slug));
-  const waiting = files.filter((f) => !liveSlugs.has(f.article));
-  waiting.forEach((f) => console.warn(`! tips ${f.article}: artikel staat niet live, ${f.tips.length} tips wachten`));
+  files.filter((f) => !liveSlugs.has(f.article))
+    .forEach((f) => console.log(`… tips ${f.article}: artikel staat niet live, ${f.tips.length} tips zonder knop naar het artikel`));
 
   // ADR-121 §7: een film gaat als draft naar de keuring, en pas na goedkeuring naar de app. Een
   // film met fouten gaat nergens heen, maar houdt de tip zelf niet tegen.
@@ -282,7 +285,7 @@ async function syncTips(
     return { film: live ?? null, film_draft: draftFilm(t.film, sources) };
   };
 
-  const desired: TipRow[] = files.filter((f) => liveSlugs.has(f.article)).flatMap((f) =>
+  const desired: TipRow[] = files.flatMap((f) =>
     f.tips.map((t) => ({
       id: tipId(f.article, t.key),
       article_slug: f.article,
@@ -296,6 +299,7 @@ async function syncTips(
       score: t.score ?? null,
       voor: t.voor ?? 'iedereen',
       doel: t.doel ?? [],
+      has_article: liveSlugs.has(f.article),
       ...filmColumns(f, t, rows.get(tipId(f.article, t.key))?.film),
     })),
   );
@@ -305,6 +309,7 @@ async function syncTips(
     const r = rows.get(d.id);
     return !r || r.article_slug !== d.article_slug || r.category !== d.category || r.kind !== d.kind || r.emoji !== d.emoji || !r.is_published || !sameTexts(r.texts, d.texts)
       || (r.score ?? null) !== d.score || r.voor !== d.voor || JSON.stringify(r.doel ?? []) !== JSON.stringify(d.doel)
+      || r.has_article !== d.has_article
       || stableJson(r.film ?? null) !== stableJson(d.film)
       // In de proefrun is film_draft niet gelezen (undefined); dan telt hij niet mee.
       || (r.film_draft !== undefined && stableJson(r.film_draft ?? null) !== stableJson(d.film_draft));

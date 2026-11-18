@@ -51,6 +51,8 @@ describe('filmHash', () => {
     expect(filmHash(a)).toBe(filmHash(b));
     expect(filmHash({ ...a, reviewed: 'x' })).toBe(filmHash(a));
     expect(filmHash({ ...a, payoff: { en: 'Other' } })).not.toBe(filmHash(a));
+    // Een nieuw volgnummer is geen nieuwe inhoud: hernummeren mag een keuring niet ongeldig maken.
+    expect(filmHash({ ...a, nr: 9 })).toBe(filmHash({ ...a, nr: 1 }));
     expect(stableJson({ b: 1, a: [2] })).toBe('{"a":[2],"b":1}');
   });
 });

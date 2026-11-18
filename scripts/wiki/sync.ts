@@ -264,17 +264,22 @@ async function syncTips(
 
   // ADR-121 §7: een film gaat als draft naar de keuring, en pas na goedkeuring naar de app. Een
   // film met fouten gaat nergens heen, maar houdt de tip zelf niet tegen.
-  const filmColumns = (f: TipFile, t: TipFile['tips'][number]): { film: unknown; film_draft: unknown } => {
+  // @ai-why: Een nieuwe versie die nog niet gekeurd is, laat de gekeurde versie die live staat
+  //   staan (`live`), in plaats van de film uit de app te halen. Tot 2026-11-18 werd `film` dan null,
+  //   en verdween een tip uit de app tot de herschreven versie gekeurd was. Bij de herbouw naar
+  //   `verhaal` (Carve-AI ADR-128, aanvulling 2026-11-18) kan dat pas na de app-update.
+  // @ai-gotcha: Weghalen kan nog steeds: een tip zonder `film:` in de YAML haalt de film uit de app.
+  const filmColumns = (f: TipFile, t: TipFile['tips'][number], live: unknown): { film: unknown; film_draft: unknown } => {
     if (!t.film) return { film: null, film_draft: null };
     const sources = articleSourcesOf.get(f.article) ?? [];
     const errors = lintFilm(t.film, t.kind, articleTextOf.get(f.article) ?? '', sources.length);
     if (errors.length) {
       console.warn(`! film ${tipId(f.article, t.key)} niet gesynct:\n    ${errors.join('\n    ')}`);
-      return { film: null, film_draft: null };
+      return { film: live ?? null, film_draft: null };
     }
     if (t.film.reviewed && t.film.reviewed === filmHash(t.film)) return { film: publishedFilm(t.film, sources), film_draft: null };
     if (t.film.reviewed) console.warn(`! film ${tipId(f.article, t.key)} is na de keuring veranderd, gaat opnieuw naar de keuring`);
-    return { film: null, film_draft: draftFilm(t.film, sources) };
+    return { film: live ?? null, film_draft: draftFilm(t.film, sources) };
   };
 
   const desired: TipRow[] = files.filter((f) => liveSlugs.has(f.article)).flatMap((f) =>
@@ -291,7 +296,7 @@ async function syncTips(
       score: t.score ?? null,
       voor: t.voor ?? 'iedereen',
       doel: t.doel ?? [],
-      ...filmColumns(f, t),
+      ...filmColumns(f, t, rows.get(tipId(f.article, t.key))?.film),
     })),
   );
   const ids = new Set(desired.map((d) => d.id));

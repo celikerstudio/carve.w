@@ -464,3 +464,161 @@ describe('hulpjes', () => {
     expect(normalize('**20–40 g** per\nmeal [3]')).toBe('20-40 g per meal');
   });
 });
+
+// MARK: - Vorm verhaal (Carve-AI ADR-128, aanvulling 2026-11-18)
+
+const storyArticle = 'Strength gains were comparable, deficit or not [1]. A review of 24 studies found that caffeine cut total sleep by 45 minutes on average, and at least 8.8 hours for a cup of coffee [1]. Since 2020 three 5-minute brisk walks count the same as one 15-minute walk [1]. Gains stopped rising above about 1.6 g per kg, so eat 1.6 to 2.2 g per kg; the allowance is 0.8 g [1].';
+const lintStory = (f: Film, kind: 'fact' | 'myth' = 'myth') => lintFilm(f, kind, storyArticle, 1);
+
+const goodStory = (): Film => ({
+  v: 2,
+  vorm: 'verhaal',
+  categorie: 'training',
+  haak: all('Can you get stronger while cutting?'),
+  regels: [all('Short answer: *yes.*'), all('When you cut, your strength *still goes up.*'), all('Your muscle does *grow slower.*')],
+  payoff: all('So I\'d *keep lifting heavy* while you cut.'),
+  vakjes: { bewijs: { ref: 1, bron: 'Strength gains were comparable, deficit or not' } },
+  scene: {
+    sjabloon: 'tijdlijn',
+    as: { label: all('time'), van: 0, tot: 10 },
+    lijn: { soort: 'stijgt' },
+    moment: { op: 4, label: all('you start cutting'), regel: 2 },
+    stip: { label: all('your strength'), regel: 2 },
+    puls: 'payoff',
+  },
+});
+
+describe('lintFilm: vorm verhaal', () => {
+  it('keurt tip 1 goed, ook als mythe-tip zonder mythe: true (de haak is een vraag, geen bewering)', () => {
+    expect(lintStory(goodStory())).toEqual([]);
+  });
+
+  it('wil een vraag als haak, in elke taal', () => {
+    const f = goodStory();
+    f.haak = { ...all('Can you get stronger while cutting?'), de: 'Im Defizit wirst du stärker.' };
+    expect(has(lintStory(f), 'haak de: geen vraag')).toBe(true);
+  });
+
+  it('wil 2 tot 5 regels, elk een hele zin binnen 8 woorden', () => {
+    const one = goodStory();
+    one.regels = [all('Short answer: *yes.*')];
+    expect(has(lintStory(one), '2 tot 5 regels')).toBe(true);
+    const half = goodStory();
+    half.regels = [all('Short answer: *yes.*'), all('Eat less, and your strength *still goes up*')];
+    expect(has(lintStory(half), 'regel 2 en: geen hele zin')).toBe(true);
+    const long = goodStory();
+    long.regels = [all('Short answer: *yes.*'), all('When you cut your strength will *still go up* every week.')];
+    expect(has(lintStory(long), 'regel 2 en: 11 woorden')).toBe(true);
+  });
+
+  it('weigert dacht, klopt en zinnen bij verhaal', () => {
+    const f = goodStory();
+    f.dacht = all('no gain');
+    f.zinnen = { uitkomst: all('Comparable *gains.*') };
+    const e = lintStory(f);
+    expect(has(e, 'dacht en klopt horen alleen bij vorm kort')).toBe(true);
+    expect(has(e, 'zinnen horen niet bij vorm verhaal')).toBe(true);
+  });
+
+  it('eist een scène met een sjabloon dat de app kent', () => {
+    const none = goodStory();
+    delete none.scene;
+    expect(has(lintStory(none), 'scene ontbreekt')).toBe(true);
+    const odd = goodStory();
+    odd.scene = { sjabloon: 'wip' } as never;
+    expect(has(lintStory(odd), 'sjabloon "wip"')).toBe(true);
+  });
+
+  it('weigert een scène-veld dat het sjabloon niet heeft', () => {
+    const f = goodStory();
+    (f.scene as unknown as Record<string, unknown>).kleur = 'geel';
+    expect(has(lintStory(f), 'scene: onbekend veld kleur')).toBe(true);
+  });
+
+  it('wil dat elke beweging aan een bestaande regel hangt', () => {
+    const f = goodStory();
+    f.scene!.moment!.regel = 7;
+    expect(has(lintStory(f), 'scene.moment.regel 7 bestaat niet')).toBe(true);
+  });
+
+  it('wil posities binnen de as', () => {
+    const f = goodStory();
+    f.scene!.moment!.op = 12;
+    expect(has(lintStory(f), 'scene.moment.op 12 valt buiten de as (0 tot 10)')).toBe(true);
+  });
+
+  it('telt labels in de scène als korte tekst in alle talen', () => {
+    const f = goodStory();
+    f.scene!.stip!.label = { ...all('your strength'), nl: '' };
+    expect(has(lintStory(f), 'scene.stip.label nl: ontbreekt')).toBe(true);
+  });
+
+  it('kent het verschuiven met kloktijden, en die tijden tellen als uitgelegde getallen', () => {
+    const f: Film = {
+      ...goodStory(),
+      categorie: 'slaap',
+      haak: all('When should you have your last coffee?'),
+      regels: [all('Short answer: *about 9 hours* before bed.'), all('Coffee at 16:00 is *still there at bedtime.*'), all('It costs you about *45 minutes* of sleep.')],
+      payoff: all('In bed at 23:00? *Stop by 14:00.*'),
+      vakjes: { bewijs: { ref: 1, bron: 'caffeine cut total sleep by 45 minutes on average, and at least 8.8 hours for a cup of coffee' } },
+      scene: {
+        sjabloon: 'tijdlijn',
+        as: { label: all('time'), van: '13:00', tot: '24:00', streepjes: [{ op: '14:00', label: '14:00' }, { op: '16:00', label: '16:00' }, { op: '23:00', label: '23:00' }] },
+        lijn: { soort: 'halfwaarde', uur: 5, begin: '16:00' },
+        moment: { op: '23:00', label: all('bed'), regel: 2 },
+        stip: { label: all('still in you'), regel: 2, na: all('much less') },
+        verschuif: { naar: '14:00', regel: 'payoff' },
+      },
+    };
+    expect(lintStory(f, 'fact')).toEqual([]);
+  });
+
+  it('staat "about 9" toe als afronding van een geciteerde 8,8, maar geen verzonnen 10', () => {
+    const f = goodStory();
+    f.vakjes = { bewijs: { ref: 1, bron: 'at least 8.8 hours for a cup of coffee' } };
+    f.regels = [all('Short answer: *about 9 hours.*'), all('Not *10 hours* at all.')];
+    const e = lintStory(f);
+    expect(has(e, 'verzonnen getal 9')).toBe(false);
+    expect(has(e, 'verzonnen getal 10')).toBe(true);
+  });
+
+  it('kent het plafond met een punt en banden', () => {
+    const f: Film = {
+      ...goodStory(),
+      categorie: 'eiwit',
+      haak: all('Is 0.8 g of protein per kg enough?'),
+      regels: [all('Short answer: *not if you train.*'), all('Muscle gains keep rising *up to 1.6 grams.*'), all('0.8 grams is *only halfway there.*')],
+      payoff: all('I\'d eat *1.6 to 2.2 g* per kilo.'),
+      vakjes: { bewijs: { ref: 1, bron: 'Gains stopped rising above about 1.6 g per kg, so eat 1.6 to 2.2 g per kg; the allowance is 0.8 g' } },
+      scene: {
+        sjabloon: 'plafond',
+        as: { label: all('protein per kg'), van: 0, tot: 2.4, streepjes: [{ op: 0.8 }, { op: 1.6 }, { op: 2.2 }] },
+        lijn: { knik: 1.6, label: all('muscle gains'), regel: 2 },
+        punt: { op: 0.8, label: all('halfway'), regel: 3 },
+        banden: [{ van: 1.6, tot: 2.2, regel: 'payoff' }],
+      },
+    };
+    expect(lintStory(f, 'fact')).toEqual([]);
+  });
+
+  it('controleert ook het getal van een streepje zonder label', () => {
+    const f = goodStory();
+    f.scene!.as = { van: 0, tot: 10, streepjes: [{ op: 7 }] };
+    expect(has(lintStory(f), 'verzonnen getal 7 in een streepje')).toBe(true);
+  });
+
+  it('kent optellen met een voorwerp uit de krijtbibliotheek', () => {
+    const f: Film = {
+      ...goodStory(),
+      categorie: 'stappen',
+      haak: all('Do short walks count?'),
+      regels: [all('Short answer: *yes.*'), all('Three 5-minute walks *equal one of 15.*')],
+      payoff: all('So I\'d take *the stairs* whenever I can.'),
+      vakjes: { bewijs: { ref: 1, bron: 'three 5-minute brisk walks count the same as one 15-minute walk' } },
+      scene: { sjabloon: 'optellen', voorwerp: 'figure-run', aantal: 3, stuk: all('5 min'), som: all('15 min'), regel: 2 },
+    };
+    expect(lintStory(f, 'fact')).toEqual([]);
+    f.scene!.voorwerp = 'unicorn';
+    expect(has(lintStory(f, 'fact'), 'voorwerp "unicorn"')).toBe(true);
+  });
+});

@@ -10,9 +10,12 @@ import { draftFilm, type Film } from '../../lib/wiki/film';
  *   `node:crypto` hoort niet in een browserbundel.
  * @ai-why: Met gesorteerde sleutels. Postgres (`jsonb`) en YAML geven sleutels in een andere
  *   volgorde terug; zonder sortering zou dezelfde film twee vingerafdrukken hebben.
+ * @ai-why: Zonder `nr`. Het volgnummer is een label voor admin en geen inhoud; tot 2026-11-18 telde
+ *   het mee, en de hernummering van die dag maakte daardoor alle 51 keuringen ongeldig.
  */
 export function filmHash(film: Film): string {
-  return createHash('sha256').update(stableJson(draftFilm(film))).digest('hex').slice(0, 16);
+  const { nr: _nr, ...content } = draftFilm(film);
+  return createHash('sha256').update(stableJson(content)).digest('hex').slice(0, 16);
 }
 
 export function stableJson(value: unknown): string {

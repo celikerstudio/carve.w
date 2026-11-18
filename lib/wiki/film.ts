@@ -19,8 +19,13 @@ import { TIP_LANGUAGES, type TipKind } from './tips';
 
 export const FILM_VERSION = 2;
 
-/** De vormen die de app nu tekent; alles anders speelt daar als `kort` en is hier een fout (ADR-128 §2). */
-export const FORMS = ['mechanisme', 'kort'] as const;
+/**
+ * De vormen die de app tekent; alles anders speelt daar als `kort` en is hier een fout (ADR-128 §2).
+ * @ai-context: `verhaal` (aanvulling 2026-11-18) kent de app pas na de update met de nieuwe speler.
+ *   Tot die live staat speelt een `verhaal`-film in de app als `kort` (haak en payoff). Dat is geen
+ *   probleem zolang hij niet gekeurd wordt: keuren gebeurt op het toestel, en daar zie je het verschil.
+ */
+export const FORMS = ['mechanisme', 'kort', 'verhaal'] as const;
 export type Form = (typeof FORMS)[number];
 
 export const CATEGORIES = ['cafeine', 'slaap', 'eiwit', 'training', 'stappen'] as const;
@@ -57,6 +62,47 @@ export interface Vakjes {
   bewijs?: Evidence;
 }
 
+/** Een plek op de as: een getal in de eenheid van de as, of een kloktijd "HH:MM". */
+export type Pos = number | string;
+/** Bij welke regel een beweging hoort (vanaf 1), of `payoff`. Het beeld start na die regel (ADR-128 §2a). */
+export type RegelRef = number | 'payoff';
+
+/**
+ * De scène van een `verhaal`-film: één sjabloon met een paar invulvelden (ADR-128, aanvulling
+ * 2026-11-18 §5). Geen kleuren, seconden of posities in punten: dat beslist de app.
+ * @ai-sync: ../Carve-AI/Scripts/film_props/prototype/tip1.html (de referentie van tijdlijn)
+ */
+export interface Scene {
+  sjabloon: string;
+  as?: { label?: Localized; van: Pos; tot: Pos; streepjes?: { op: Pos; label?: string }[] };
+  lijn?: { soort?: string; uur?: number; begin?: Pos; knik?: Pos; label?: Localized; regel?: RegelRef };
+  moment?: { op: Pos; label: Localized; regel: RegelRef };
+  stip?: { label: Localized; regel: RegelRef; na?: Localized };
+  verschuif?: { naar: Pos; regel: RegelRef };
+  punt?: { op: Pos; label: Localized; regel: RegelRef };
+  banden?: { van: Pos; tot: Pos; label?: Localized; regel: RegelRef }[];
+  puls?: RegelRef;
+  voorwerp?: string;
+  aantal?: number;
+  stuk?: Localized;
+  som?: Localized;
+  regel?: RegelRef;
+}
+
+export const SCENE_TEMPLATES = ['tijdlijn', 'plafond', 'optellen'] as const;
+const SCENE_KEYS: Record<(typeof SCENE_TEMPLATES)[number], string[]> = {
+  tijdlijn: ['sjabloon', 'as', 'lijn', 'moment', 'stip', 'verschuif', 'puls'],
+  plafond: ['sjabloon', 'as', 'lijn', 'punt', 'banden', 'puls'],
+  optellen: ['sjabloon', 'voorwerp', 'aantal', 'stuk', 'som', 'regel'],
+};
+const LINE_KINDS = ['stijgt', 'daalt', 'halfwaarde'];
+
+/**
+ * De krijtbibliotheek: voorwerpen die een scène mag tekenen.
+ * @ai-sync: ../Carve-AI/Scripts/film_props/out/chalk (één PNG per naam; komt een voorwerp erbij, dan hier ook)
+ */
+export const CHALK_PROPS = ['alarm-clock', 'arm-flex', 'barbell', 'bathroom-scale', 'bed', 'belly', 'bench', 'blood-tube', 'brain', 'bread', 'broccoli', 'calendar', 'clock', 'coffee-cup', 'drumstick', 'dumbbell', 'egg', 'figure', 'figure-back', 'figure-lift', 'figure-plate', 'figure-run', 'figure-sit', 'figure-sleep', 'flame', 'food-scale', 'group', 'heart', 'hourglass', 'ice-cube', 'kettlebell', 'measuring-tape', 'moon', 'notebook', 'oatmeal', 'pill', 'plate', 'price-tag', 'rice-bowl', 'scoop', 'shaker', 'sneaker', 'stopwatch', 'sun', 'water-drop', 'water-glass', 'weight-plate', 'wine-glass'];
+
 export interface Film {
   v: number;
   /**
@@ -91,6 +137,13 @@ export interface Film {
   dacht?: Localized;
   /** Korte vorm: wat klopt ("59 tot 66 dagen"). */
   klopt?: Localized;
+  /**
+   * Vorm verhaal: de regels die Furkan zegt, in volgorde, elk een hele zin (ADR-128 §2b). De payoff
+   * komt erna en staat apart, zoals bij elke vorm.
+   */
+  regels?: Localized[];
+  /** Vorm verhaal: het beeld (ADR-128 §5). */
+  scene?: Scene;
   /** Alleen om een v1-film te herkennen; v2 heeft geen scènes. */
   scenes?: unknown;
 }
@@ -111,6 +164,10 @@ export const LIMITS = {
   momentLabelWords: 2,
   /** "Wat je dacht: 21 dagen" moet op één regel passen, ook in het Duits. */
   contrastWords: 5,
+  /** Een label in de scène ("you start cutting") staat naast een lijn en moet kort blijven. */
+  sceneLabelWords: 3,
+  regelsMin: 2,
+  regelsMax: 5,
 } as const;
 
 /** De zin-plekken van het mechanisme, in beeldvolgorde (ADR-128 §5a). */
@@ -128,10 +185,11 @@ export const SHORT_SLOTS = ['aanloop', 'uitkomst'] as const;
  * Het velden-contract met de app (`TipFilm2` en `Vakjes`). Een veld dat hier niet staat weigert
  * `lintFilm`, zodat er via de YAML nooit iets over vorm in een film komt en een typefout opvalt.
  */
-const FILM_KEYS = ['v', 'reviewed', 'review_note', 'nr', 'vorm', 'categorie', 'haak', 'payoff', 'sub', 'prop', 'mythe', 'zinnen', 'vakjes', 'dacht', 'klopt'];
+const FILM_KEYS = ['v', 'reviewed', 'review_note', 'nr', 'vorm', 'categorie', 'haak', 'payoff', 'sub', 'prop', 'mythe', 'zinnen', 'vakjes', 'dacht', 'klopt', 'regels', 'scene'];
 const VAKJES_KEYS: Record<Form, string[]> = {
   mechanisme: ['start', 'curve', 'van', 'moment', 'draai'],
   kort: ['bewijs'],
+  verhaal: ['bewijs'],
 };
 
 /**
@@ -236,7 +294,8 @@ export function lintFilm(film: Film, kind: TipKind, articleText: string, sourceC
   if (!(CATEGORIES as readonly string[]).includes(film.categorie ?? '')) errors.push(`categorie "${film.categorie}" onbekend; kies uit ${CATEGORIES.join(', ')}`);
   if (film.mythe !== undefined && typeof film.mythe !== 'boolean') errors.push('mythe moet true of false zijn');
   if (film.nr !== undefined && !(Number.isInteger(film.nr) && film.nr > 0)) errors.push(`nr ${film.nr} moet een heel getal boven 0 zijn`);
-  if (kind === 'myth' && film.mythe !== true) errors.push('een mythe-tip heeft `mythe: true` (de haak is de bewering)');
+  // @ai-why: Bij verhaal is de haak een vraag en nooit de mythe als bewering (ADR-128 aanvulling 2026-11-18 §3).
+  if (kind === 'myth' && form !== 'verhaal' && film.mythe !== true) errors.push('een mythe-tip heeft `mythe: true` (de haak is de bewering)');
 
   const vakjes = film.vakjes ?? {};
   if (knownForm) {
@@ -371,15 +430,157 @@ export function lintFilm(film: Film, kind: TipKind, articleText: string, sourceC
     }
   }
 
+  // Kloktijden en labels van de scène, voor de getallencontrole hieronder.
+  const sceneClock: number[] = [];
+  const sceneTexts: string[] = [];
+
+  if (form === 'verhaal') {
+    if (film.dacht !== undefined || film.klopt !== undefined) errors.push('dacht en klopt horen alleen bij vorm kort');
+    if (film.zinnen !== undefined) errors.push('zinnen horen niet bij vorm verhaal; de tekst staat in regels');
+    if (vakjes.bewijs) checkSource('bewijs', vakjes.bewijs.ref, vakjes.bewijs.bron);
+
+    // De haak is de vraag die de kijker zich stelt (ADR-128 aanvulling 2026-11-18 §3).
+    for (const lang of TIP_LANGUAGES) {
+      const q = (film.haak?.[lang] ?? '').replace(/\*/g, '').trim();
+      if (q && !q.endsWith('?')) errors.push(`haak ${lang}: geen vraag (vorm verhaal opent met de vraag)`);
+    }
+
+    const regels = Array.isArray(film.regels) ? film.regels : [];
+    if (regels.length < LIMITS.regelsMin || regels.length > LIMITS.regelsMax) {
+      errors.push(`vorm verhaal heeft ${LIMITS.regelsMin} tot ${LIMITS.regelsMax} regels, niet ${regels.length}`);
+    }
+    regels.forEach((loc, i) => {
+      localized(loc, `regel ${i + 1}`, LIMITS.sentenceWords);
+      textsForNumbers.push(loc);
+      // §2b: een regel is een hele zin, zodat het beeld nooit midden in een zin start.
+      for (const lang of TIP_LANGUAGES) {
+        const t = (loc?.[lang] ?? '').replace(/\*/g, '').trim();
+        if (t && !/[.!?…]$/.test(t)) errors.push(`regel ${i + 1} ${lang}: geen hele zin (eindigt niet op . ! of ?; ADR-128 §2b)`);
+      }
+    });
+
+    lintScene(film.scene, regels.length);
+  }
+
+  /** De scène van een verhaal: sjabloon, velden, regels, posities, labels (ADR-128 §5). */
+  function lintScene(scene: Scene | undefined, regelCount: number) {
+    if (!scene || typeof scene !== 'object') {
+      errors.push('scene ontbreekt (vorm verhaal heeft een scène, ADR-128 §5)');
+      return;
+    }
+    const tpl = scene.sjabloon as (typeof SCENE_TEMPLATES)[number];
+    if (!(SCENE_TEMPLATES as readonly string[]).includes(tpl)) {
+      errors.push(`scene: sjabloon "${scene.sjabloon}" bestaat niet in de app; kies uit ${SCENE_TEMPLATES.join(', ')}`);
+      return;
+    }
+    const extra = Object.keys(scene).filter((k) => !SCENE_KEYS[tpl].includes(k));
+    if (extra.length) errors.push(`scene: onbekend veld ${extra.join(', ')} (sjabloon ${tpl} kent ${SCENE_KEYS[tpl].join(', ')})`);
+
+    const regel = (at: string, r: unknown) => {
+      if (r === 'payoff') return;
+      if (!(Number.isInteger(r) && (r as number) >= 1 && (r as number) <= regelCount)) errors.push(`${at} ${r ?? '(leeg)'} bestaat niet (1 tot ${regelCount}, of payoff)`);
+    };
+    const label = (at: string, loc: unknown, optional = false) => {
+      if (optional && loc === undefined) return;
+      localized(loc, at, LIMITS.sceneLabelWords);
+      if (loc) textsForNumbers.push(loc as Localized);
+    };
+    const value = (p: unknown): number | undefined => (typeof p === 'number' ? p : hourOf(p));
+    const noteClock = (p: unknown) => {
+      if (typeof p === 'string') sceneClock.push(...clockNumbers(p));
+    };
+
+    if (tpl === 'optellen') {
+      if (!scene.voorwerp || !CHALK_PROPS.includes(scene.voorwerp)) errors.push(`scene: voorwerp "${scene.voorwerp}" staat niet in de krijtbibliotheek`);
+      if (!(Number.isInteger(scene.aantal) && scene.aantal! >= 2 && scene.aantal! <= 5)) errors.push('scene.aantal moet een heel getal van 2 tot 5 zijn');
+      label('scene.stuk', scene.stuk);
+      label('scene.som', scene.som);
+      regel('scene.regel', scene.regel);
+      return;
+    }
+
+    const as = scene.as;
+    const lo = value(as?.van);
+    const hi = value(as?.tot);
+    if (!as || lo === undefined || hi === undefined || !(hi > lo)) {
+      errors.push('scene.as wil een van en een tot (getal of HH:MM), met tot na van');
+    } else {
+      noteClock(as.van);
+      noteClock(as.tot);
+    }
+    if (as) label('scene.as.label', as.label, true);
+    const inAxis = (at: string, p: unknown) => {
+      const v = value(p);
+      if (v === undefined) errors.push(`${at} "${p}" is geen getal of HH:MM`);
+      else if (lo !== undefined && hi !== undefined && (v < lo || v > hi)) errors.push(`${at} ${p} valt buiten de as (${as!.van} tot ${as!.tot})`);
+      noteClock(p);
+    };
+    for (const [i, st] of (as?.streepjes ?? []).entries()) {
+      inAxis(`scene.as.streepjes ${i + 1}`, st.op);
+      // Zonder label zet de app het getal of de kloktijd zelf neer, in de notatie van de taal ("0,8").
+      if (st.label === undefined) {
+        if (typeof st.op === 'number') sceneTexts.push(String(st.op));
+      } else if (typeof st.label !== 'string' || !st.label) errors.push(`scene.as.streepjes ${i + 1}: label moet tekst zijn`);
+      else sceneTexts.push(st.label);
+    }
+
+    if (tpl === 'tijdlijn') {
+      const l = scene.lijn ?? {};
+      if (!LINE_KINDS.includes(l.soort ?? '')) errors.push(`scene.lijn.soort "${l.soort}" onbekend; kies uit ${LINE_KINDS.join(', ')}`);
+      if (l.soort === 'halfwaarde') {
+        if (!(Number(l.uur) > 0)) errors.push('scene.lijn.uur moet bij halfwaarde een getal boven 0 zijn');
+        if (l.begin === undefined) errors.push('scene.lijn.begin ontbreekt bij halfwaarde');
+      }
+      if (l.begin !== undefined) inAxis('scene.lijn.begin', l.begin);
+      if (scene.moment) {
+        inAxis('scene.moment.op', scene.moment.op);
+        label('scene.moment.label', scene.moment.label);
+        regel('scene.moment.regel', scene.moment.regel);
+      }
+      if (!scene.stip) errors.push('scene.stip ontbreekt (de stip op de punt van de lijn draagt het label)');
+      else {
+        label('scene.stip.label', scene.stip.label);
+        label('scene.stip.na', scene.stip.na, true);
+        regel('scene.stip.regel', scene.stip.regel);
+      }
+      if (scene.verschuif) {
+        inAxis('scene.verschuif.naar', scene.verschuif.naar);
+        regel('scene.verschuif.regel', scene.verschuif.regel);
+        if (l.begin === undefined) errors.push('scene.verschuif wil een lijn.begin om vanaf te schuiven');
+      }
+    }
+
+    if (tpl === 'plafond') {
+      const l = scene.lijn ?? {};
+      if (l.knik === undefined) errors.push('scene.lijn.knik ontbreekt (waar de lijn afvlakt)');
+      else inAxis('scene.lijn.knik', l.knik);
+      label('scene.lijn.label', l.label, true);
+      if (l.regel !== undefined) regel('scene.lijn.regel', l.regel);
+      if (scene.punt) {
+        inAxis('scene.punt.op', scene.punt.op);
+        label('scene.punt.label', scene.punt.label);
+        regel('scene.punt.regel', scene.punt.regel);
+      }
+      for (const [i, b] of (scene.banden ?? []).entries()) {
+        inAxis(`scene.banden ${i + 1}.van`, b.van);
+        inAxis(`scene.banden ${i + 1}.tot`, b.tot);
+        label(`scene.banden ${i + 1}.label`, b.label, true);
+        regel(`scene.banden ${i + 1}.regel`, b.regel);
+      }
+    }
+    if (scene.puls !== undefined) regel('scene.puls', scene.puls);
+  }
+
   // ADR-128 §6: een getal in beeld is een vakje, een afgeleide waarde, een kloktijd, of staat in een citaat.
-  const allowed: number[] = citations.flatMap(numbersIn);
+  const allowed: number[] = [...citations.flatMap(numbersIn), ...sceneClock, 0];
   if (form === 'mechanisme') {
     if (typeof vakjes.start?.waarde === 'number') allowed.push(vakjes.start.waarde);
     if (Number(vakjes.curve?.uur) > 0) allowed.push(Number(vakjes.curve!.uur));
     allowed.push(...clockNumbers(vakjes.van), ...clockNumbers(vakjes.moment?.om), ...clockNumbers(vakjes.draai?.van));
     if (values) allowed.push(values.atMoment, values.atMomentAfterTwist, values.hoursBeforeMoment, Math.round(values.atMoment), Math.round(values.atMomentAfterTwist));
   }
-  const explained = (n: number) => allowed.some((a) => Math.abs(a - n) < 0.05);
+  // "About 9 hours" uit een geciteerde 8,8: een heel getal mag de afronding van een geciteerd getal zijn.
+  const explained = (n: number) => allowed.some((a) => Math.abs(a - n) < 0.05 || (Number.isInteger(n) && Math.round(a) === n));
   const seen = new Set<string>();
   for (const loc of textsForNumbers) {
     for (const lang of TIP_LANGUAGES) {
@@ -390,6 +591,11 @@ export function lintFilm(film: Film, kind: TipKind, articleText: string, sourceC
         seen.add(key);
         errors.push(`verzonnen getal ${n} (${lang}): niet een vakje, een afgeleide waarde, een kloktijd of te vinden in een citaat`);
       }
+    }
+  }
+  for (const text of sceneTexts) {
+    for (const n of numbersIn(text)) {
+      if (!explained(n)) errors.push(`verzonnen getal ${n} in een streepje van de as ("${text}")`);
     }
   }
   return errors;

@@ -28,6 +28,7 @@ tips:
       body: "Efsane: antrenmandan sonraki bir saatte protein ye. Kaslar 24 saate kadar daha duyarlı kalır, giderek azalarak."
     film:
       v: 2
+      reviewed: "ffe316f46806f0ad"
       nr: 3
       vorm: "verhaal"
       categorie: "eiwit"

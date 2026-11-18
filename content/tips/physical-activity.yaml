@@ -132,6 +132,7 @@ tips:
       body: "Efsane: günde 10.000 adım şart. Risk 60 yaş üstünde 6.000-8.000'e, gençlerde 8.000-10.000'e kadar düştü."
     film:
       v: 2
+      reviewed: "4aa7efa730a7ff8b"
       nr: 5
       vorm: "verhaal"
       categorie: "stappen"
@@ -200,6 +201,7 @@ tips:
       body: "Efsane: kısa hareketler sayılmaz. DSÖ 2020'den beri her süreyi sayıyor. Üç kez 5 dakika, bir kez 15 gibi."
     film:
       v: 2
+      reviewed: "e030f6b18f552adb"
       nr: 6
       vorm: "verhaal"
       categorie: "stappen"

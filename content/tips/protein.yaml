@@ -160,6 +160,7 @@ tips:
       body: "Efsane: kilo başına 0,8 g yeter. 80 kiloda bu, antrenman yapıyorsan ihtiyacının yarısı."
     film:
       v: 2
+      reviewed: "51c5739c31152cd4"
       nr: 4
       vorm: "verhaal"
       categorie: "eiwit"
